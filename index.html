@@ -267,14 +267,9 @@
 
       <!-- 4 Pillars Architecture Grid (Direct from Handwritten Notes Pages 2 & 3) -->
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
-          <div>
-            <div class="text-xs font-mono text-mint-400 uppercase tracking-widest mb-1">Civic Website Architecture</div>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Four Pillars of the Republic</h2>
-          </div>
-          <p class="text-sm text-slate-400 max-w-md">
-            Simple, scannable, community-focused sections replacing traditional corporate finance jargon.
-          </p>
+        <div class="mb-8">
+          <div class="text-xs font-mono text-mint-400 uppercase tracking-widest mb-1">Civic Website Architecture</div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Four Pillars of the Republic</h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -452,16 +447,18 @@
 
           <!-- Right Column: Selected Holding Thesis + Chart -->
           <div class="lg:col-span-4 space-y-5">
-            <div id="holding-detail-card" class="bg-charcoal-900 border border-mint-400/40 rounded-2xl p-5 transition-all duration-300">
-              <div class="text-xs font-mono text-mint-400 uppercase">Selected Treasury Thesis</div>
-              <h3 id="detail-name" class="text-xl font-bold text-white mt-1">Freehold Royalties Ltd. (FRU.TO)</h3>
-              <div id="detail-badges" class="flex flex-wrap gap-2 my-2.5 font-mono text-xs">
-                <span class="px-2 py-0.5 rounded bg-charcoal-800 text-mint-400">9 shares • C$16.82 avg</span>
-                <span class="px-2 py-0.5 rounded bg-charcoal-800 text-slate-300">C$0.09/sh Monthly • Tax-Free TFSA</span>
+            <div id="holding-detail-card" class="bg-charcoal-900 border border-mint-400/40 rounded-2xl p-5 transition-all duration-300 grid">
+              <div id="holding-detail-active" class="col-start-1 row-start-1 min-w-0">
+                <div class="text-xs font-mono text-mint-400 uppercase">Selected Treasury Thesis</div>
+                <h3 id="detail-name" class="text-xl font-bold text-white mt-1">Freehold Royalties Ltd. (FRU.TO)</h3>
+                <div id="detail-badges" class="flex flex-wrap gap-2 my-2.5 font-mono text-xs">
+                  <span class="px-2 py-0.5 rounded bg-charcoal-800 text-mint-400">9 shares • C$16.82 avg</span>
+                  <span class="px-2 py-0.5 rounded bg-charcoal-800 text-slate-300">C$0.09/sh Monthly • Tax-Free TFSA</span>
+                </div>
+                <p id="detail-thesis" class="text-sm text-slate-300 leading-relaxed">
+                  Our new anchor Canadian Dairy Cow: a debt-light North American oil and gas royalty collector with zero drilling capex and 100% tax-free monthly milk (C$0.09/share = C$9.72/yr) inside a Canadian TFSA with zero FX drag.
+                </p>
               </div>
-              <p id="detail-thesis" class="text-sm text-slate-300 leading-relaxed">
-                Our new anchor Canadian Dairy Cow: a debt-light North American oil and gas royalty collector with zero drilling capex and 100% tax-free monthly milk (C$0.09/share = C$9.72/yr) inside a Canadian TFSA with zero FX drag.
-              </p>
             </div>
 
             <div class="bg-charcoal-900 border border-charcoal-800 rounded-2xl p-5">
@@ -497,9 +494,9 @@
           <div class="bg-charcoal-900 border border-mint-400/40 rounded-2xl p-5 flex flex-col justify-between">
             <div>
               <div class="w-8 h-8 rounded-lg bg-mint-400/15 text-mint-400 font-mono font-bold flex items-center justify-center text-sm mb-3">01</div>
-              <h3 class="font-bold text-white text-base mb-1.5">Open a Zero-Fee Tax Shelter</h3>
+              <h3 class="font-bold text-white text-base mb-1.5">Open a Low-Fee Tax Shelter</h3>
               <p class="text-sm text-slate-300 leading-relaxed mb-3">
-                Never pay a 2% bank mutual fund toll. Use a zero-commission TFSA/RRSP on <a href="https://www.wealthsimple.com/invite/MOPFYX" target="_blank" rel="noopener noreferrer" class="text-mint-400 font-semibold underline hover:text-mint-300">Wealthsimple</a> for stocks, and stick to regulated front doors like <a href="https://coinbase.com/join/FGP2JND?src=android-link" target="_blank" rel="noopener noreferrer" class="text-mint-400 font-semibold underline hover:text-mint-300">Coinbase</a> for digital assets.
+                Never pay a 2% bank mutual fund toll. Use a self-directed TFSA/RRSP on <a href="https://www.wealthsimple.com/invite/MOPFYX" target="_blank" rel="noopener noreferrer" class="text-mint-400 font-semibold underline hover:text-mint-300">Wealthsimple</a> (commission-free CAD stock/ETF trades; FX fees apply to USD), and regulated platforms like <a href="https://coinbase.com/join/FGP2JND?src=android-link" target="_blank" rel="noopener noreferrer" class="text-mint-400 font-semibold underline hover:text-mint-300">Coinbase</a> for digital assets.
               </p>
             </div>
             <div class="space-y-1.5">
@@ -509,6 +506,9 @@
               <a href="https://coinbase.com/join/FGP2JND?src=android-link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full py-1.5 px-3 rounded-lg bg-charcoal-950 hover:bg-mint-400 hover:text-charcoal-950 text-slate-200 border border-charcoal-700 font-mono font-semibold text-[11px] transition-all">
                 Safe Crypto Entry: Coinbase (FGP2JND) ↗
               </a>
+              <p class="text-[10px] text-slate-400 leading-snug pt-1">
+                Referral links: we may earn a bonus at no cost to you. Views are our own, not Wealthsimple’s (a Canadian fintech/dealer, not a bank).
+              </p>
             </div>
           </div>
           <div class="bg-charcoal-900 border border-charcoal-800 rounded-2xl p-5">
@@ -898,13 +898,16 @@
 
               <div class="space-y-2 text-xs font-mono">
                 <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950 border border-mint-400/30">
-                  <span class="text-slate-200">Zero-Fee Investing Partner</span>
+                  <span class="text-slate-200">Canadian Investing Referral</span>
                   <a href="https://www.wealthsimple.com/invite/MOPFYX" target="_blank" rel="noopener noreferrer" class="ml-auto text-right text-mint-400 font-bold hover:underline">Wealthsimple (MOPFYX) ↗</a>
                 </div>
                 <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950 border border-mint-400/30">
-                  <span class="text-slate-200">Trusted Crypto Front Door</span>
+                  <span class="text-slate-200">Crypto Exchange Referral</span>
                   <a href="https://coinbase.com/join/FGP2JND?src=android-link" target="_blank" rel="noopener noreferrer" class="ml-auto text-right text-mint-400 font-bold hover:underline">Coinbase (FGP2JND) ↗</a>
                 </div>
+                <p class="text-[10px] font-sans text-slate-400 leading-snug px-1 pb-1">
+                  Referral links above may earn us a bonus at no extra cost to you. Opinions are our own, not Wealthsimple’s (a Canadian fintech &amp; investment dealer, not a bank; CAD stock/ETF trades are commission-free, USD FX fees apply).
+                </p>
                 <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950 border border-charcoal-800">
                   <span class="text-slate-300">Primary Web &amp; Official Domains</span>
                   <a href="https://republicofwe.com" target="_blank" rel="noopener noreferrer" class="ml-auto text-right text-mint-400 hover:underline">republicofwe.com / .ca ↗</a>
@@ -1070,43 +1073,48 @@
 
           <!-- Interactive Script Reader & Show Notes Preview -->
           <div id="episode-reader-card" class="lg:col-span-7 bg-charcoal-900 border border-charcoal-800 rounded-2xl p-5 sm:p-8 flex flex-col justify-between scroll-mt-20 transition-all duration-300">
-            <div class="flex-1 flex flex-col">
-              <div class="shrink-0 flex flex-wrap items-center justify-between gap-2 border-b border-charcoal-800 pb-4 mb-5">
-                <div>
-                  <span id="ep-badge" class="text-xs font-mono text-mint-400 uppercase">EPISODE 01 SCRIPT &amp; SHOW NOTES</span>
-                  <h2 id="ep-title" class="text-xl sm:text-2xl font-black text-white mt-0.5">Don't Eat the Trading Sardines</h2>
+            <div id="episode-top-grid" class="flex-1 grid min-w-0">
+              <div id="episode-top-active" class="col-start-1 row-start-1 min-w-0 flex flex-col">
+                <div class="shrink-0 flex flex-wrap items-center justify-between gap-2 border-b border-charcoal-800 pb-4 mb-5">
+                  <div class="min-w-0">
+                    <span id="ep-badge" class="text-xs font-mono text-mint-400 uppercase">EPISODE 01 SCRIPT &amp; SHOW NOTES</span>
+                    <h2 id="ep-title" class="text-xl sm:text-2xl font-black text-white mt-0.5">Don't Eat the Trading Sardines</h2>
+                  </div>
+                  <button type="button" id="play-sfx-btn" class="px-3.5 py-2 rounded-lg bg-mint-400/15 hover:bg-mint-400/25 text-mint-400 border border-mint-400/40 font-mono text-xs font-bold transition-all">
+                    ▶ Play Typewriter Intro Cue
+                  </button>
                 </div>
-                <button type="button" id="play-sfx-btn" class="px-3.5 py-2 rounded-lg bg-mint-400/15 hover:bg-mint-400/25 text-mint-400 border border-mint-400/40 font-mono text-xs font-bold transition-all">
-                  ▶ Play Typewriter Intro Cue
-                </button>
-              </div>
 
-              <div id="ep-takeaways" class="shrink-0 space-y-2.5 mb-6 text-sm text-slate-300">
-                <!-- Populated by JS -->
-              </div>
+                <div id="ep-takeaways" class="shrink-0 space-y-2.5 mb-6 text-sm text-slate-300">
+                  <!-- Populated by JS -->
+                </div>
 
-              <div class="flex-1 bg-charcoal-950 border border-charcoal-800 rounded-xl p-5 font-mono text-xs sm:text-sm space-y-3 min-h-[260px] max-h-[380px] overflow-y-auto" id="ep-transcript-box">
-                <!-- Populated by JS -->
+                <div class="relative flex-1 min-h-[260px] sm:min-h-[280px]">
+                  <div class="absolute inset-0 bg-charcoal-950 border border-charcoal-800 rounded-xl p-5 font-mono text-xs sm:text-sm space-y-3 overflow-y-auto" id="ep-transcript-box">
+                    <!-- Populated by JS -->
+                  </div>
+                </div>
               </div>
             </div>
 
-            <div class="mt-5 pt-4 border-t border-charcoal-800 space-y-3">
-              <div id="ep-book-affiliate-box" class="p-4 rounded-xl bg-charcoal-950 border border-mint-400/30 flex flex-col gap-3">
-                <div class="space-y-1">
-                  <div class="text-[11px] font-mono text-mint-400 uppercase tracking-wider font-semibold">Book / Resource Discussed</div>
-                  <div id="ep-book-title" class="text-xs sm:text-sm font-bold text-white leading-snug break-words">Margin of Safety — Seth A. Klarman (1991 Out-of-Print Cult Classic)</div>
-                </div>
-                <div class="flex flex-wrap items-center gap-2">
-                  <a id="ep-book-link" href="https://www.amazon.ca/s?k=Margin+of+Safety+Seth+Klarman&amp;tag=republicofwe-20" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-lg bg-mint-400/15 hover:bg-mint-400 hover:text-charcoal-950 text-mint-400 border border-mint-400/40 font-mono font-bold text-xs text-center transition-all whitespace-nowrap">
-                    Buy on Amazon ↗
-                  </a>
-                  <a id="ep-book-link-2" href="https://www.babypips.com/" target="_blank" rel="noopener noreferrer" class="hidden px-3.5 py-1.5 rounded-lg bg-charcoal-900 hover:bg-mint-400 hover:text-charcoal-950 text-slate-200 border border-charcoal-700 font-mono font-bold text-xs text-center transition-all whitespace-nowrap">
-                    Explore BabyPips ↗
-                  </a>
+            <div class="shrink-0 mt-5 pt-4 border-t border-charcoal-800 space-y-3">
+              <div id="ep-book-affiliate-box" class="p-4 rounded-xl bg-charcoal-950 border border-mint-400/30 grid">
+                <div id="ep-book-active" class="col-start-1 row-start-1 min-w-0 flex flex-col justify-between gap-3">
+                  <div class="space-y-1">
+                    <div class="text-[11px] font-mono text-mint-400 uppercase tracking-wider font-semibold">Book / Resource Discussed</div>
+                    <div id="ep-book-title" class="text-xs sm:text-sm font-bold text-white leading-snug break-words">Margin of Safety — Seth A. Klarman (1991 Out-of-Print Cult Classic)</div>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <a id="ep-book-link" href="https://www.amazon.ca/s?k=Margin+of+Safety+Seth+Klarman&amp;tag=republicofwe-20" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-lg bg-mint-400/15 hover:bg-mint-400 hover:text-charcoal-950 text-mint-400 border border-mint-400/40 font-mono font-bold text-xs text-center transition-all whitespace-nowrap">
+                      Buy on Amazon ↗
+                    </a>
+                    <a id="ep-book-link-2" href="https://www.babypips.com/" target="_blank" rel="noopener noreferrer" class="hidden px-3.5 py-1.5 rounded-lg bg-charcoal-900 hover:bg-mint-400 hover:text-charcoal-950 text-slate-200 border border-charcoal-700 font-mono font-bold text-xs text-center transition-all whitespace-nowrap">
+                      Explore BabyPips ↗
+                    </a>
+                  </div>
                 </div>
               </div>
-              <div class="flex flex-wrap items-center justify-between gap-3 text-xs text-slate-400">
-                <span>Audio Player Cue: Ready for full MP3/Spotify embed swap on launch.</span>
+              <div class="flex items-center justify-end text-xs">
                 <span class="px-2.5 py-1 rounded bg-mint-400/15 border border-mint-400/30 text-mint-400 font-mono font-bold">Spotify: Soon™</span>
               </div>
             </div>
@@ -1190,15 +1198,15 @@
           <!-- Populated by JS -->
         </div>
 
-        <!-- Transparent Dragon Vector Showcase Banner -->
+        <!-- Founding Citizen First-Drop Banner -->
         <div class="bg-charcoal-900 border border-mint-400/40 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div class="flex items-center gap-5">
-            <img src="./republicofwe-dragon-logo.png" alt="Republic of We Transparent Dragon Vector" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl bg-charcoal-950 p-2 border border-mint-400/40 object-contain shrink-0" />
+            <img src="./republicofwe-dragon-logo.png" alt="Republic of We Dragon Crest" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl bg-charcoal-950 p-2 border border-mint-400/40 object-contain shrink-0" />
             <div>
-              <span class="text-xs font-mono text-mint-400 uppercase font-bold">100% Owned Official Crest • Print-Ready Vector</span>
-              <h2 class="text-xl font-black text-white mt-0.5">Custom Dragon Emblem Ready for Screen Printing &amp; DTG</h2>
+              <span class="text-xs font-mono text-mint-400 uppercase font-bold">The Republic Crest • First Drop Incoming</span>
+              <h2 class="text-xl font-black text-white mt-0.5">Founding Citizens Get First Dibs When the Mint Doors Open</h2>
               <p class="text-xs sm:text-sm text-slate-300 mt-1 max-w-xl">
-                Designed from the ground up with zero background—ready to drop straight onto charcoal hoodies, tees, and studio mugs via your connected Shopify store.
+                Our dragon crest is getting its final polish before the first run of hoodies, tees, studio mugs, and Founding Citizen Nifts goes live. Join The We Accord for first-wave drop alerts—zero spam, ever.
               </p>
             </div>
           </div>
@@ -1310,7 +1318,13 @@
           <span>⚖️ THE NO SH**, SHERLOCK LEGAL DISCLAIMER</span>
         </div>
         <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-          We’re two voices with microphones, a cartoon dragon, and a stack of finance books—<strong class="text-white">not your financial advisors, your accountants, your lawyers, or your psychic mediums.</strong> Everything in the Republic of We is strictly for comedy, book criticism, and plain-English education. You are the captain of your own wallet: do your own homework, make your own decisions, and if you bet your rent money because a podcast made a Scrooge McDuck or whoopee cushion joke, that is between you and the universe. <em>(Affiliate disclosure: Some links, like our <a href="https://www.wealthsimple.com/invite/MOPFYX" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Wealthsimple</a> and <a href="https://coinbase.com/join/FGP2JND?src=android-link" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Coinbase</a> referrals and <a href="https://www.amazon.ca/b?node=916520&amp;tag=republicofwe-20" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Amazon</a> Associate book links [ID: republicofwe-20]—as an Amazon Associate we earn from qualifying purchases at zero extra cost to you.)</em>
+          We’re two voices with microphones, a cartoon dragon, and a stack of finance books—<strong class="text-white">not your financial advisors, your accountants, your lawyers, or your psychic mediums.</strong> Everything in the Republic of We is strictly for comedy, book criticism, and plain-English education. You are the captain of your own wallet: do your own homework, make your own decisions, and if you bet your rent money because a podcast made a Scrooge McDuck or whoopee cushion joke, that is between you and the universe.
+        </p>
+        <p class="text-xs text-slate-400 italic leading-relaxed pt-2.5 mt-2.5 border-t border-charcoal-800">
+          <strong class="text-slate-200">Affiliate &amp; Referral Disclosure:</strong> We may earn a bonus or commission from referral links like <a href="https://www.wealthsimple.com/invite/MOPFYX" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline hover:text-mint-300">Wealthsimple</a> and <a href="https://coinbase.com/join/FGP2JND?src=android-link" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline hover:text-mint-300">Coinbase</a> at <strong class="text-slate-200">zero extra cost to you</strong>. As an Amazon Associate, we earn from qualifying purchases via our <a href="https://www.amazon.ca/b?node=916520&amp;tag=republicofwe-20" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline hover:text-mint-300">Amazon</a> book links.
+        </p>
+        <p class="text-[11px] text-slate-400 italic leading-relaxed pt-1.5">
+          <strong class="text-slate-300">Wealthsimple Notice:</strong> All opinions here are solely our own and do not represent the views of Wealthsimple. Wealthsimple is a regulated Canadian fintech and investment dealer, not a bank. Commission-free trading applies to Canadian-dollar stocks and ETFs; foreign-exchange fees apply to U.S.-dollar trades (always check their current fee schedule before investing).
         </p>
       </div>
     </div>
@@ -2202,15 +2216,20 @@
         container.appendChild(btn);
       });
 
-      if (seasonNum === 2) {
-        const roadmapCard = document.createElement('div');
-        roadmapCard.className = 'p-3.5 rounded-xl bg-charcoal-950/60 border border-dashed border-mint-400/30 text-xs text-slate-400 space-y-1';
+      const roadmapCard = document.createElement('div');
+      roadmapCard.className = 'p-3.5 rounded-xl bg-charcoal-950/60 border border-dashed border-mint-400/30 text-xs text-slate-400 space-y-1';
+      if (seasonNum === 1) {
+        roadmapCard.innerHTML = `
+          <div class="font-mono text-mint-400 font-bold uppercase">Season 1 Locked (Ep 1–8) • Recording Room Open</div>
+          <p>We’re tuning <strong>THE MACHINE</strong> right now to keep every episode sounding spiffy and consistent. Have a gatekept book from the vault you want Nick &amp; Bex to unpack in Season 3? Drop it in <strong>/the-assembly</strong>!</p>
+        `;
+      } else {
         roadmapCard.innerHTML = `
           <div class="font-mono text-mint-400 font-bold uppercase">Season 2 Locked (Ep 9–15 Finale) • Season 3 Writing Room Open</div>
           <p>All 15 episodes across Seasons 1 &amp; 2 are scripted and locked ahead of launch. Have a gatekept book from the vault you want Nick &amp; Bex to unpack in Season 3? Drop it in <strong>/the-assembly</strong>!</p>
         `;
-        container.appendChild(roadmapCard);
       }
+      container.appendChild(roadmapCard);
 
       const prevBtn = document.getElementById('mobile-ep-prev');
       const nextBtn = document.getElementById('mobile-ep-next');
@@ -2871,9 +2890,90 @@
       });
     });
 
+    // ==================== AUTO-MATCH HEIGHT SIZERS (ZERO LAYOUT JUMP) ====================
+    function renderTreasuryThesisSizers() {
+      const card = document.getElementById('holding-detail-card');
+      if (!card) return;
+      card.querySelectorAll('.treasury-thesis-sizer').forEach(el => el.remove());
+      treasuryHoldings.forEach(item => {
+        const sizer = document.createElement('div');
+        sizer.className = 'treasury-thesis-sizer col-start-1 row-start-1 min-w-0 invisible pointer-events-none select-none';
+        sizer.setAttribute('aria-hidden', 'true');
+        sizer.innerHTML = `
+          <div class="text-xs font-mono text-mint-400 uppercase">Selected Treasury Thesis</div>
+          <h3 class="text-xl font-bold text-white mt-1">${item.name} (${item.ticker})</h3>
+          <div class="flex flex-wrap gap-2 my-2.5 font-mono text-xs">
+            <span class="px-2 py-0.5 rounded bg-charcoal-800 text-mint-400">${item.sharesDisplay}</span>
+            <span class="px-2 py-0.5 rounded bg-charcoal-800 text-slate-300">${item.growthStreak}</span>
+          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">${item.thesis}</p>
+        `;
+        card.appendChild(sizer);
+      });
+    }
+
+    function renderEpisodeReaderSizers() {
+      const topGrid = document.getElementById('episode-top-grid');
+      const bookBox = document.getElementById('ep-book-affiliate-box');
+
+      if (topGrid) {
+        topGrid.querySelectorAll('.episode-top-sizer').forEach(el => el.remove());
+        episodes.forEach(ep => {
+          const sizer = document.createElement('div');
+          sizer.className = 'episode-top-sizer col-start-1 row-start-1 min-w-0 invisible pointer-events-none select-none flex flex-col';
+          sizer.setAttribute('aria-hidden', 'true');
+          const takeawaysHtml = ep.takeaways.map(t => `
+            <div class="flex items-start gap-2">
+              <span class="text-mint-400 font-mono font-bold">→</span>
+              <span>${t}</span>
+            </div>
+          `).join('');
+          sizer.innerHTML = `
+            <div class="shrink-0 flex flex-wrap items-center justify-between gap-2 border-b border-charcoal-800 pb-4 mb-5">
+              <div class="min-w-0">
+                <span class="text-xs font-mono text-mint-400 uppercase">${ep.badge}</span>
+                <h2 class="text-xl sm:text-2xl font-black text-white mt-0.5">${ep.title}</h2>
+              </div>
+              <span class="px-3.5 py-2 rounded-lg bg-mint-400/15 text-mint-400 border border-mint-400/40 font-mono text-xs font-bold">
+                ▶ Play Typewriter Intro Cue
+              </span>
+            </div>
+            <div class="shrink-0 space-y-2.5 mb-6 text-sm text-slate-300">${takeawaysHtml}</div>
+            <div class="h-[260px] sm:h-[280px] shrink-0"></div>
+          `;
+          topGrid.appendChild(sizer);
+        });
+      }
+
+      if (bookBox) {
+        bookBox.querySelectorAll('.ep-book-sizer').forEach(el => el.remove());
+        episodes.forEach(ep => {
+          const sizer = document.createElement('div');
+          sizer.className = 'ep-book-sizer col-start-1 row-start-1 min-w-0 invisible pointer-events-none select-none flex flex-col justify-between gap-3';
+          sizer.setAttribute('aria-hidden', 'true');
+          const secondLinkHtml = (ep.bookCta2 && ep.bookUrl2)
+            ? `<span class="px-3.5 py-1.5 rounded-lg bg-charcoal-900 text-slate-200 border border-charcoal-700 font-mono font-bold text-xs text-center whitespace-nowrap">${ep.bookCta2}</span>`
+            : '';
+          sizer.innerHTML = `
+            <div class="space-y-1">
+              <div class="text-[11px] font-mono text-mint-400 uppercase tracking-wider font-semibold">Book / Resource Discussed</div>
+              <div class="text-xs sm:text-sm font-bold text-white leading-snug break-words">${ep.bookTitle}</div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-3.5 py-1.5 rounded-lg bg-mint-400/15 text-mint-400 border border-mint-400/40 font-mono font-bold text-xs text-center whitespace-nowrap">${ep.bookCta}</span>
+              ${secondLinkHtml}
+            </div>
+          `;
+          bookBox.appendChild(sizer);
+        });
+      }
+    }
+
     // Initial render
+    renderTreasuryThesisSizers();
     renderTreasuryTable('ALL');
     renderAssemblyFeed();
+    renderEpisodeReaderSizers();
     selectEpisode(0);
     updateGhostMoney();
     selectTransmission(1);
