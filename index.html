@@ -1006,10 +1006,44 @@
           </p>
         </div>
 
-        <!-- Season 1 (8 Episodes Locked In) & Season 2 (In Production) Selector -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:items-stretch">
-          <div class="lg:col-span-5 bg-charcoal-900 border border-charcoal-800 rounded-2xl p-5 sm:p-6 flex flex-col">
-            <div class="shrink-0 flex flex-wrap items-center justify-between gap-2 border-b border-charcoal-800 pb-3 mb-3">
+        <!-- Mobile Compact Episode Picker (Instant Switch Above the Fold on < 1024px) -->
+        <div id="mobile-episode-controls" class="lg:hidden bg-charcoal-900 border border-charcoal-800 rounded-2xl p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2 font-mono text-xs">
+            <div class="grid grid-cols-2 gap-1.5 w-full">
+              <button type="button" data-season="1" class="season-tab-btn px-2.5 py-2 rounded-lg bg-mint-400 text-charcoal-950 font-extrabold transition-all text-center">
+                Season 1 (Ep 1–8)
+              </button>
+              <button type="button" data-season="2" class="season-tab-btn px-2.5 py-2 rounded-lg bg-charcoal-800 text-slate-300 hover:text-white transition-all text-center">
+                Season 2 (Ep 9–15)
+              </button>
+            </div>
+          </div>
+
+          <div class="space-y-1.5">
+            <label for="mobile-ep-select" class="block text-[11px] font-mono text-mint-400 uppercase tracking-wider font-bold">Jump to Episode</label>
+            <select id="mobile-ep-select" class="w-full px-3.5 py-2.5 rounded-xl bg-charcoal-950 border border-mint-400/50 text-sm font-bold text-white focus:outline-none focus:border-mint-400">
+              <!-- Populated dynamically by JS -->
+            </select>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2 font-mono text-xs">
+            <button type="button" id="mobile-ep-prev" class="px-2.5 py-2 rounded-lg bg-charcoal-950 border border-charcoal-700 text-slate-200 hover:border-mint-400/50 disabled:opacity-40 disabled:cursor-not-allowed transition-all">
+              ← Prev
+            </button>
+            <button type="button" id="mobile-ep-drawer-toggle" aria-expanded="false" class="px-2.5 py-2 rounded-lg bg-charcoal-800 border border-mint-400/40 text-mint-400 font-bold hover:bg-charcoal-700 transition-all whitespace-nowrap">
+              List (8) ▾
+            </button>
+            <button type="button" id="mobile-ep-next" class="px-2.5 py-2 rounded-lg bg-charcoal-950 border border-charcoal-700 text-slate-200 hover:border-mint-400/50 disabled:opacity-40 disabled:cursor-not-allowed transition-all">
+              Next →
+            </button>
+          </div>
+        </div>
+
+        <!-- Season 1 (8 Episodes Locked In) & Season 2 (Ep 9–15 Locked) Selector + Reader -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 lg:items-stretch">
+          <div id="episode-list-panel" class="hidden lg:flex lg:col-span-5 bg-charcoal-900 border border-charcoal-800 rounded-2xl p-5 sm:p-6 flex-col">
+            <!-- Desktop Season Tabs Header -->
+            <div class="hidden lg:flex shrink-0 flex-wrap items-center justify-between gap-2 border-b border-charcoal-800 pb-3 mb-3">
               <div class="flex items-center gap-1.5 font-mono text-xs">
                 <button type="button" data-season="1" class="season-tab-btn px-3 py-1.5 rounded-lg bg-mint-400 text-charcoal-950 font-extrabold transition-all">
                   Season 1 (Ep 1–8 Locked)
@@ -1020,15 +1054,22 @@
               </div>
               <span id="season-status-label" class="text-[11px] font-mono text-mint-400">8 Episodes Locked In</span>
             </div>
-            <div class="relative flex-1 min-h-[480px]">
-              <div id="episode-list-container" class="lg:absolute lg:inset-0 overflow-y-auto space-y-2.5 pr-1.5">
-                <!-- Populated dynamically by JS for Season 1 (8 eps) and Season 2 (3 eps + upcoming slate) -->
+            <!-- Mobile Drawer Header -->
+            <div class="flex lg:hidden items-center justify-between gap-2 border-b border-charcoal-800 pb-2.5 mb-3 font-mono text-xs">
+              <span class="text-mint-400 font-bold uppercase">Tap an Episode to Load Below</span>
+              <button type="button" id="mobile-ep-drawer-close" class="px-2.5 py-1 rounded bg-charcoal-800 text-slate-300 hover:text-white">
+                Close ✕
+              </button>
+            </div>
+            <div class="relative lg:flex-1 lg:min-h-[480px]">
+              <div id="episode-list-container" class="max-h-[55vh] lg:max-h-none lg:absolute lg:inset-0 overflow-y-auto space-y-2.5 pr-1.5">
+                <!-- Populated dynamically by JS for Season 1 (8 eps) and Season 2 (7 eps) -->
               </div>
             </div>
           </div>
 
           <!-- Interactive Script Reader & Show Notes Preview -->
-          <div class="lg:col-span-7 bg-charcoal-900 border border-charcoal-800 rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+          <div id="episode-reader-card" class="lg:col-span-7 bg-charcoal-900 border border-charcoal-800 rounded-2xl p-5 sm:p-8 flex flex-col justify-between scroll-mt-20 transition-all duration-300">
             <div class="flex-1 flex flex-col">
               <div class="shrink-0 flex flex-wrap items-center justify-between gap-2 border-b border-charcoal-800 pb-4 mb-5">
                 <div>
@@ -2079,30 +2120,70 @@
     // ==================== PODCAST SEASON & EPISODE SELECTOR ====================
     let activeSeason = 1;
     let activeEpisodeIdx = 0;
+    let mobileEpisodeDrawerOpen = false;
+
+    function setMobileEpisodeDrawer(open) {
+      mobileEpisodeDrawerOpen = open;
+      const panel = document.getElementById('episode-list-panel');
+      const toggleBtn = document.getElementById('mobile-ep-drawer-toggle');
+      const seasonCount = episodes.filter(e => e.season === activeSeason).length;
+      if (panel) {
+        panel.classList.toggle('hidden', !open);
+        panel.classList.toggle('flex', open);
+      }
+      if (toggleBtn) {
+        toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggleBtn.textContent = open ? `Hide List ▴` : `List (${seasonCount}) ▾`;
+      }
+    }
 
     function renderSeasonList(seasonNum) {
       activeSeason = seasonNum;
       const container = document.getElementById('episode-list-container');
       const statusLabel = document.getElementById('season-status-label');
+      const mobileSelect = document.getElementById('mobile-ep-select');
+      const toggleBtn = document.getElementById('mobile-ep-drawer-toggle');
       if (!container) return;
 
-      statusLabel.textContent = seasonNum === 1
-        ? '8 Episodes Locked In'
-        : '7 Episodes Locked (Ep 9–15 Finale)';
+      const seasonCount = episodes.filter(e => e.season === seasonNum).length;
+
+      if (statusLabel) {
+        statusLabel.textContent = seasonNum === 1
+          ? '8 Episodes Locked In'
+          : '7 Episodes Locked (Ep 9–15 Finale)';
+      }
+
+      if (toggleBtn) {
+        toggleBtn.textContent = mobileEpisodeDrawerOpen ? `Hide List ▴` : `List (${seasonCount}) ▾`;
+      }
 
       document.querySelectorAll('.season-tab-btn').forEach(btn => {
         const s = parseInt(btn.getAttribute('data-season'), 10);
+        const isMobileTab = btn.closest('#mobile-episode-controls') !== null;
+        const basePad = isMobileTab ? 'px-2.5 py-2 text-center' : 'px-3 py-1.5';
         if (s === seasonNum) {
-          btn.className = 'season-tab-btn px-3 py-1.5 rounded-lg bg-mint-400 text-charcoal-950 font-extrabold transition-all';
+          btn.className = `season-tab-btn ${basePad} rounded-lg bg-mint-400 text-charcoal-950 font-extrabold transition-all`;
         } else {
-          btn.className = 'season-tab-btn px-3 py-1.5 rounded-lg bg-charcoal-800 text-slate-300 hover:text-white transition-all';
+          btn.className = `season-tab-btn ${basePad} rounded-lg bg-charcoal-800 text-slate-300 hover:text-white transition-all`;
         }
       });
 
       container.innerHTML = '';
+      if (mobileSelect) mobileSelect.innerHTML = '';
+
       episodes.forEach((ep, idx) => {
         if (ep.season !== seasonNum) return;
         const isSelected = idx === activeEpisodeIdx;
+        const epNumShort = `Ep ${String(idx + 1).padStart(2, '0')}`;
+
+        if (mobileSelect) {
+          const opt = document.createElement('option');
+          opt.value = idx;
+          opt.textContent = `${epNumShort} — ${ep.shortTitle}`;
+          if (isSelected) opt.selected = true;
+          mobileSelect.appendChild(opt);
+        }
+
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.setAttribute('data-ep', idx);
@@ -2117,7 +2198,7 @@
           <h3 class="text-sm font-bold text-white">${ep.shortTitle}</h3>
           <p class="text-xs text-slate-400 mt-0.5 whitespace-normal break-words leading-relaxed">${ep.shortDesc}</p>
         `;
-        btn.addEventListener('click', () => selectEpisode(idx));
+        btn.addEventListener('click', () => selectEpisode(idx, { fromList: true }));
         container.appendChild(btn);
       });
 
@@ -2130,11 +2211,17 @@
         `;
         container.appendChild(roadmapCard);
       }
+
+      const prevBtn = document.getElementById('mobile-ep-prev');
+      const nextBtn = document.getElementById('mobile-ep-next');
+      if (prevBtn) prevBtn.disabled = activeEpisodeIdx <= 0;
+      if (nextBtn) nextBtn.disabled = activeEpisodeIdx >= episodes.length - 1;
     }
 
-    function selectEpisode(idx) {
+    function selectEpisode(idx, opts = {}) {
       activeEpisodeIdx = idx;
       const ep = episodes[idx];
+      if (!ep) return;
       if (ep.season !== activeSeason) {
         activeSeason = ep.season;
       }
@@ -2153,6 +2240,7 @@
 
       const transcriptEl = document.getElementById('ep-transcript-box');
       transcriptEl.innerHTML = ep.transcript.map(line => `<p class="text-slate-300 leading-relaxed">${line}</p>`).join('');
+      transcriptEl.scrollTop = 0;
 
       document.getElementById('ep-book-title').textContent = ep.bookTitle;
       const bookLink = document.getElementById('ep-book-link');
@@ -2169,6 +2257,20 @@
           bookLink2.classList.add('hidden');
         }
       }
+
+      const readerCard = document.getElementById('episode-reader-card');
+      if (opts.userAction || opts.fromList) {
+        if (window.innerWidth < 1024 && mobileEpisodeDrawerOpen) {
+          setMobileEpisodeDrawer(false);
+        }
+        if (readerCard) {
+          readerCard.classList.add('border-mint-400', 'mint-glow');
+          setTimeout(() => readerCard.classList.remove('border-mint-400', 'mint-glow'), 650);
+          if (opts.fromList && window.innerWidth < 1024) {
+            readerCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      }
     }
 
     document.querySelectorAll('.season-tab-btn').forEach(btn => {
@@ -2176,10 +2278,42 @@
         const s = parseInt(btn.getAttribute('data-season'), 10);
         const firstEpIdx = episodes.findIndex(e => e.season === s);
         if (firstEpIdx !== -1) {
-          selectEpisode(firstEpIdx);
+          selectEpisode(firstEpIdx, { userAction: true });
         }
       });
     });
+
+    const mobileEpSelect = document.getElementById('mobile-ep-select');
+    if (mobileEpSelect) {
+      mobileEpSelect.addEventListener('change', e => {
+        const idx = parseInt(e.target.value, 10);
+        if (!Number.isNaN(idx)) selectEpisode(idx, { userAction: true });
+      });
+    }
+
+    const mobileEpPrev = document.getElementById('mobile-ep-prev');
+    if (mobileEpPrev) {
+      mobileEpPrev.addEventListener('click', () => {
+        if (activeEpisodeIdx > 0) selectEpisode(activeEpisodeIdx - 1, { userAction: true });
+      });
+    }
+
+    const mobileEpNext = document.getElementById('mobile-ep-next');
+    if (mobileEpNext) {
+      mobileEpNext.addEventListener('click', () => {
+        if (activeEpisodeIdx < episodes.length - 1) selectEpisode(activeEpisodeIdx + 1, { userAction: true });
+      });
+    }
+
+    const mobileDrawerToggle = document.getElementById('mobile-ep-drawer-toggle');
+    if (mobileDrawerToggle) {
+      mobileDrawerToggle.addEventListener('click', () => setMobileEpisodeDrawer(!mobileEpisodeDrawerOpen));
+    }
+
+    const mobileDrawerClose = document.getElementById('mobile-ep-drawer-close');
+    if (mobileDrawerClose) {
+      mobileDrawerClose.addEventListener('click', () => setMobileEpisodeDrawer(false));
+    }
 
     // Web Audio API Typewriter + Upright Bass Jazz Chord Intro Cue
     document.getElementById('play-sfx-btn').addEventListener('click', () => {
