@@ -589,7 +589,7 @@
           </div>
         </div>
 
-        <!-- Interactive Dividend Snowball Simulator -->
+        <!-- Interactive Dividend Farm Simulator -->
         <div class="bg-charcoal-900 border border-charcoal-800 rounded-2xl p-6 sm:p-8">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-5 space-y-5">
@@ -654,7 +654,7 @@
                   <span class="text-mint-400">7% Total Annual Return Assumed</span>
                 </div>
                 <div class="relative h-72">
-                  <canvas id="snowballChart"></canvas>
+                  <canvas id="dividendFarmChart"></canvas>
                 </div>
               </div>
             </div>
@@ -681,7 +681,7 @@
             </div>
           </div>
 
-          <!-- 4-Part Snowball Engine -->
+          <!-- 4-Part Milk & Magic Beans Engine -->
           <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
             <div class="bg-charcoal-950 border border-charcoal-800 rounded-xl p-5 space-y-2.5">
               <div class="flex items-center justify-between gap-2 border-b border-charcoal-800/80 pb-2.5 font-mono">
@@ -1269,7 +1269,7 @@
           <span>⚖️ THE NO SH**, SHERLOCK LEGAL DISCLAIMER</span>
         </div>
         <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-          We’re two voices with microphones, a cartoon dragon, and a stack of finance books—<strong class="text-white">not your financial advisors, your accountants, your lawyers, or your psychic mediums.</strong> Everything in the Republic of We is strictly for comedy, book criticism, and plain-English education. You are the captain of your own wallet: do your own homework, make your own decisions, and if you bet your rent money because a podcast made a Scrooge McDuck or whoopee cushion joke, that is between you and the universe. <em>(Affiliate disclosure: Some links, like our <a href="https://www.wealthsimple.com/invite/MOPFYX" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Wealthsimple</a> and <a href="https://coinbase.com/join/FGP2JND?src=android-link" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Coinbase</a> referrals and <a href="https://www.amazon.ca/b?node=916520&amp;tag=republicofwe-20" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Amazon Associate book links [ID: republicofwe-20]</a>—as an Amazon Associate we earn from qualifying purchases at zero extra cost to you.)</em>
+          We’re two voices with microphones, a cartoon dragon, and a stack of finance books—<strong class="text-white">not your financial advisors, your accountants, your lawyers, or your psychic mediums.</strong> Everything in the Republic of We is strictly for comedy, book criticism, and plain-English education. You are the captain of your own wallet: do your own homework, make your own decisions, and if you bet your rent money because a podcast made a Scrooge McDuck or whoopee cushion joke, that is between you and the universe. <em>(Affiliate disclosure: Some links, like our <a href="https://www.wealthsimple.com/invite/MOPFYX" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Wealthsimple</a> and <a href="https://coinbase.com/join/FGP2JND?src=android-link" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Coinbase</a> referrals and <a href="https://www.amazon.ca/b?node=916520&amp;tag=republicofwe-20" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Amazon</a> Associate book links [ID: republicofwe-20]—as an Amazon Associate we earn from qualifying purchases at zero extra cost to you.)</em>
         </p>
       </div>
     </div>
@@ -1642,11 +1642,11 @@
       {
         season: 2,
         epNum: 'EPISODE 13 (S2E5) • ~9–10 MIN',
-        seriesTag: '4-PART SNOWBALL',
+        seriesTag: 'MILK & MAGIC BEANS',
         shortTitle: 'Milk the Cow and Grow Magic Beans',
         shortDesc: 'Unveiling our signature 4-part compounding engine: Healthy Dairy Cows, House-Money Magic Beans, Beanstalk Gold & Fat Golden Geese (plus our Nov 30 TFSA fills).',
         badge: 'SEASON 2 • EPISODE 13 (S2E5) SCRIPT & SHOW NOTES',
-        title: 'Milk the Cow and Grow Magic Beans (The 4-Part Snowball Blueprint)',
+        title: 'Milk the Cow and Grow Magic Beans (The 4-Part Dividend Farm Blueprint)',
         bookTitle: 'Republic of We Core Blueprint: Dairy Herd + Magic Beans + Beanstalk Gold + Fat Golden Geese',
         bookCta: 'Read Dispatches on Substack ↗',
         bookUrl: 'https://republicofwe.substack.com',
@@ -1658,9 +1658,9 @@
         ],
         transcript: [
           'BEX: Either you fall asleep at the wheel, or you drive off a cliff! How does Milk the Cow and Grow Magic Beans solve both problems at once—and what happens once you actually climb that beanstalk?!',
-          'NICK: By splitting your portfolio into a self-feeding, four-part snowball where each bucket has one clear job—and your original principal stays protected while the milk funds the magic beans, and the beanstalk gold buys you a flock of fat Golden Geese!',
+          'NICK: By splitting your portfolio into a self-feeding, four-part Dividend Farm where each bucket has one clear job—and your original principal stays protected while the milk funds the magic beans, and the beanstalk gold buys you a flock of fat Golden Geese!',
           'BEX: And here’s the key rule to remember: Fat Golden Geese are the ONLY stocks in the entire strategy where we ever turn Auto-DRIP ON!',
-          'NICK: Right now, our live Nov 30 TFSA ledger puts all four gears in plain sight: FRU.TO as our new anchor Canadian cow, OXLC as our honest Episode 12 cautionary receipt, and ARG.TO, DR.TO, and SNDL planted in the Magic Bean garden while cash pools for mid-December tax-loss bargains.'
+          'NICK: Right now, our live Nov 30 TFSA ledger puts all four gears in plain sight: FRU.TO as our new anchor Canadian cow, OXLC as our Episode 12 cautionary receipt, and ARG.TO, DR.TO, and SNDL planted in the Magic Bean garden while cash pools for mid-December tax-loss bargains.'
         ]
       },
       {
@@ -1737,7 +1737,7 @@
     // ==================== NAVIGATION ====================
     const views = ['home', 'treasury', 'the-blueprint', 'manifesto', 'the-assembly', 'podcast-accord', 'the-mint'];
     let treasuryChartInstance = null;
-    let snowballChartInstance = null;
+    let dividendFarmChartInstance = null;
 
     function switchRoute(route) {
       views.forEach(v => {
@@ -1760,7 +1760,7 @@
       if (route === 'treasury') {
         renderTreasuryChart();
       } else if (route === 'the-blueprint') {
-        updateSnowballSimulation();
+        updateDividendFarmSimulation();
       }
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -1926,8 +1926,8 @@
       });
     }
 
-    // ==================== DIVIDEND SNOWBALL SIMULATOR ====================
-    function updateSnowballSimulation() {
+    // ==================== DIVIDEND FARM SIMULATOR ====================
+    function updateDividendFarmSimulation() {
       const initial = parseFloat(document.getElementById('sim-initial').value);
       const monthly = parseFloat(document.getElementById('sim-monthly').value);
       const divYield = parseFloat(document.getElementById('sim-yield').value);
@@ -1963,10 +1963,10 @@
       document.getElementById('sim-end-balance').textContent = '$' + finalBalance.toLocaleString();
       document.getElementById('sim-monthly-payout').textContent = '$' + finalMonthlyDividend.toLocaleString() + ' / mo';
 
-      const ctx = document.getElementById('snowballChart');
+      const ctx = document.getElementById('dividendFarmChart');
       if (!ctx) return;
-      if (snowballChartInstance) snowballChartInstance.destroy();
-      snowballChartInstance = new Chart(ctx, {
+      if (dividendFarmChartInstance) dividendFarmChartInstance.destroy();
+      dividendFarmChartInstance = new Chart(ctx, {
         type: 'line',
         data: {
           labels,
@@ -2012,7 +2012,7 @@
     }
 
     ['sim-initial', 'sim-monthly', 'sim-yield', 'sim-years'].forEach(id => {
-      document.getElementById(id).addEventListener('input', updateSnowballSimulation);
+      document.getElementById(id).addEventListener('input', updateDividendFarmSimulation);
     });
 
     // ==================== ASSEMBLY FEED ====================
@@ -2427,8 +2427,8 @@
       const clamped = Math.max(10, Math.min(3000, Math.round(total / 5) * 5));
       const monthlySlider = document.getElementById('sim-monthly');
       monthlySlider.value = clamped;
-      updateSnowballSimulation();
-      document.getElementById('snowballChart').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      updateDividendFarmSimulation();
+      document.getElementById('dividendFarmChart').scrollIntoView({ behavior: 'smooth', block: 'center' });
     });
 
     // ==================== THE WE ACCORD TRANSMISSIONS ====================
@@ -2530,18 +2530,18 @@
                     </tr>
                     <tr>
                       <td class="py-2.5 px-3 font-bold text-slate-300">CAD CASH</td>
-                      <td class="py-2.5 px-3 font-sans text-slate-200">Bargain Reserve</td>
+                      <td class="py-2.5 px-3 font-sans text-slate-200">TFSA Cash Reserve</td>
                       <td class="py-2.5 px-3 text-right text-slate-500">—</td>
                       <td class="py-2.5 px-3 text-right text-slate-500">—</td>
                       <td class="py-2.5 px-3 text-right font-bold text-white">~C$2.00</td>
-                      <td class="py-2.5 px-3 text-right text-slate-300">~2.50%</td>
-                      <td class="py-2.5 px-3 text-right text-slate-400">C$0.05</td>
+                      <td class="py-2.5 px-3 text-right text-slate-400">0.00%</td>
+                      <td class="py-2.5 px-3 text-right text-slate-400">C$0.00</td>
                     </tr>
                     <tr class="bg-charcoal-950 font-bold">
                       <td colspan="4" class="py-2.5 px-3 text-white">TOTAL (AUTO-DRIP: OFF)</td>
                       <td class="py-2.5 px-3 text-right text-mint-400">C$396.86</td>
-                      <td class="py-2.5 px-3 text-right text-white">5.51%</td>
-                      <td class="py-2.5 px-3 text-right text-mint-400">C$21.87+</td>
+                      <td class="py-2.5 px-3 text-right text-white">5.50%</td>
+                      <td class="py-2.5 px-3 text-right text-mint-400">C$21.82+</td>
                     </tr>
                   </tbody>
                 </table>
@@ -2552,7 +2552,7 @@
               </p>
 
               <div class="p-4 rounded-xl bg-charcoal-900 border-l-4 border-mint-400 text-xs sm:text-sm text-slate-300">
-                <strong class="text-white">A Candid Note on Oxford Lane (OXLC):</strong> Transparency cuts both ways. We added 2 shares of OXLC at US$5.04 right at the $5 mark before catching the news that Oxford Lane is cutting its monthly distribution in half—from US$0.20 to US$0.10 starting in January 2027 (final US$0.20 pays Dec 31). OXLC was the very first dividend stock in our personal history and kept paying cash straight through COVID when household names froze payouts completely. Rather than hiding the blemish, we are keeping it right on the ledger as a living Episode 12 receipt showing why we pair high-yield checks with stronger FCF coverage like FRU.TO and leave <strong>Auto-DRIP OFF</strong>.
+                <strong class="text-white">Why Oxford Lane (OXLC) Is Still on the Ledger:</strong> Transparency cuts both ways. We added 2 shares of OXLC at US$5.04 right at the $5 mark before catching the news that Oxford Lane is cutting its monthly distribution in half—from US$0.20 to US$0.10 starting in January 2027 (final US$0.20 pays Dec 31). OXLC was the very first dividend stock in our personal history and kept paying cash straight through COVID when household names froze payouts completely. Rather than hiding the blemish, we are keeping it right on the ledger as a living Episode 12 receipt showing why we pair high-yield checks with stronger FCF coverage like FRU.TO and leave <strong>Auto-DRIP OFF</strong>.
               </div>
             </div>
 
@@ -2672,7 +2672,7 @@
         options: ['11 oz Standard Studio Mug', '15 oz Large Caffeinated Mug', 'Matte Black + Mint Interior', '2-Mug Studio Bundle', 'White Text Dragon Crest', 'Standalone Dragon Icon']
       },
       {
-        id: 'snowball-tracker-sheet',
+        id: 'milk-beans-master-sheet',
         title: 'Milk & Magic Beans Master Sheet',
         category: 'Digital Blueprints',
         price: 'FREE / $5 TIP',
