@@ -79,9 +79,10 @@
       box-shadow: 0 0 10px rgba(0, 229, 153, 0.6);
     }
     .route-tab-active {
-      color: #00E599;
-      background-color: rgba(0, 229, 153, 0.1);
-      border-color: rgba(0, 229, 153, 0.4);
+      color: #00E599 !important;
+      background-color: rgba(0, 229, 153, 0.12) !important;
+      border-color: rgba(0, 229, 153, 0.45) !important;
+      font-weight: 700 !important;
     }
   </style>
 </head>
@@ -156,14 +157,14 @@
     </div>
 
     <!-- Mobile Navigation Drawer -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-charcoal-900 border-b border-charcoal-800 px-4 pt-2 pb-4 space-y-1 font-mono text-xs">
-      <button type="button" data-nav="home" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-charcoal-800 block">/home — Overview &amp; Flagship Hook</button>
-      <button type="button" data-nav="treasury" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-charcoal-800 block">/treasury — Live Dividend Holdings</button>
-      <button type="button" data-nav="the-blueprint" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-charcoal-800 block">/the-blueprint — Hands-Off Dividend Snowball</button>
-      <button type="button" data-nav="manifesto" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-charcoal-800 block">/manifesto — Why We Exist</button>
-      <button type="button" data-nav="the-assembly" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-charcoal-800 block">/the-assembly — Citizen Community &amp; Payouts</button>
-      <button type="button" data-nav="podcast-accord" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-charcoal-800 block">/podcast-&amp;-accord — Show Scripts &amp; Newsletter</button>
-      <button type="button" data-nav="the-mint" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg text-mint-400 font-bold hover:bg-charcoal-800 block">/the-mint — Official Merch, Nifts &amp; Perks</button>
+    <div id="mobile-menu" class="hidden lg:hidden bg-charcoal-900 border-b border-charcoal-800 px-4 pt-2 pb-4 space-y-1.5 font-mono text-xs">
+      <button type="button" data-nav="home" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block route-tab-active">/home — Overview &amp; Flagship Hook</button>
+      <button type="button" data-nav="treasury" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/treasury — Live Dividend Holdings</button>
+      <button type="button" data-nav="the-blueprint" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/the-blueprint — Hands-Off Dividend Farm</button>
+      <button type="button" data-nav="manifesto" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/manifesto — Why We Exist</button>
+      <button type="button" data-nav="the-assembly" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/the-assembly — Citizen Community &amp; Payouts</button>
+      <button type="button" data-nav="podcast-accord" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/podcast-&amp;-accord — Show Scripts &amp; Newsletter</button>
+      <button type="button" data-nav="the-mint" class="nav-trigger w-full text-left px-3 py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/the-mint — Official Merch, Nifts &amp; Perks</button>
     </div>
   </header>
 
@@ -229,7 +230,7 @@
                   Why the 40-year hustle is dead, and how the Republic builds passive income instead.
                 </h2>
                 <p class="text-sm text-slate-300 leading-relaxed mb-4">
-                  You were told to trade 40 years of your life for a gold watch and pray the market doesn't crash the week you retire. Here is how everyday citizens are building an automated dividend snowball instead.
+                  You were told to trade 40 years of your life for a gold watch and pray the market doesn't crash the week you retire. Here is how everyday citizens are building an automated Dividend Farm instead.
                 </p>
                 <div class="flex flex-wrap items-center gap-3">
                   <button type="button" id="read-flagship-btn" class="px-4 py-2 rounded-lg bg-mint-400/15 hover:bg-mint-400/25 text-mint-400 border border-mint-400/40 font-mono font-semibold text-xs transition-all">
@@ -303,7 +304,7 @@
               </div>
               <h3 class="text-lg font-bold text-white mb-2">The Dividend Blueprint</h3>
               <p class="text-sm text-slate-300 leading-relaxed">
-                A step-by-step, jargon-free walkthrough on how to set up your own hands-off dividend snowball—plus an interactive calculator.
+                A step-by-step, jargon-free walkthrough on how to set up your own hands-off dividend farm—plus an interactive calculator.
               </p>
             </div>
             <button type="button" data-nav="the-blueprint" class="nav-trigger mt-6 w-full py-2.5 rounded-lg bg-charcoal-800 hover:bg-mint-400 hover:text-charcoal-950 text-mint-400 font-mono font-semibold text-xs transition-all">
@@ -353,14 +354,13 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-charcoal-800 pb-6">
           <div>
-            <div class="inline-flex items-center gap-2 font-mono text-xs text-mint-400 mb-2">
-              <span>ROUTE: /treasury</span>
-              <span>•</span>
-              <span>REAL-WORLD SEED PORTFOLIO • UPDATED MONTHLY</span>
+            <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs mb-2.5">
+              <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/treasury</span>
+              <span class="text-slate-400 tracking-wide">REAL-WORLD SEED PORTFOLIO • UPDATED MONTHLY</span>
             </div>
             <h1 class="text-3xl sm:text-4xl font-black text-white">The Republic Treasury</h1>
             <p class="text-slate-300 text-sm sm:text-base mt-1 max-w-2xl">
-              A transparent, ground-level look at the real dividend stocks funding the Republic—built brick by brick so you can watch the snowball grow from the very beginning.
+              A transparent, ground-level look at the real dividend stocks funding the Republic—built brick by brick so you can watch the Dividend Farm grow from the very beginning.
             </p>
           </div>
           <div class="flex flex-wrap gap-2 font-mono text-xs">
@@ -406,7 +406,7 @@
             <div class="text-xs text-mint-400 font-mono mt-1">C$407.96 TFSA + C$109.56 Dry Powder</div>
           </div>
           <div class="bg-charcoal-900 border border-charcoal-800 rounded-xl p-5">
-            <div class="text-xs font-mono text-slate-400">SNOWBALL ALLOCATION SPLIT</div>
+            <div class="text-xs font-mono text-slate-400">FARM ALLOCATION SPLIT</div>
             <div class="text-2xl font-black text-mint-400 font-mono mt-1">39% / 39.4%</div>
             <div class="text-xs text-slate-400 font-mono mt-1">Cows C$202.01 • Beans C$203.96 • Cash 21.6%</div>
           </div>
@@ -452,7 +452,7 @@
 
           <!-- Right Column: Selected Holding Thesis + Chart -->
           <div class="lg:col-span-4 space-y-5">
-            <div id="holding-detail-card" class="bg-charcoal-900 border border-mint-400/40 rounded-2xl p-5">
+            <div id="holding-detail-card" class="bg-charcoal-900 border border-mint-400/40 rounded-2xl p-5 transition-all duration-300">
               <div class="text-xs font-mono text-mint-400 uppercase">Selected Treasury Thesis</div>
               <h3 id="detail-name" class="text-xl font-bold text-white mt-1">Freehold Royalties Ltd. (FRU.TO)</h3>
               <div id="detail-badges" class="flex flex-wrap gap-2 my-2.5 font-mono text-xs">
@@ -465,9 +465,12 @@
             </div>
 
             <div class="bg-charcoal-900 border border-charcoal-800 rounded-2xl p-5">
-              <h3 class="text-sm font-mono font-bold text-slate-200 uppercase mb-3">Sector Cashflow Breakdown</h3>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <h3 class="text-sm font-mono font-bold text-slate-200 uppercase">Treasury Weight Breakdown</h3>
+                <span class="text-[11px] font-mono text-mint-400">Tap slice for thesis</span>
+              </div>
               <div class="relative h-60">
-                <canvas id="treasuryChart"></canvas>
+                <canvas id="treasuryChart" class="cursor-pointer"></canvas>
               </div>
             </div>
           </div>
@@ -479,12 +482,11 @@
     <section id="view-the-blueprint" class="route-view hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
         <div class="border-b border-charcoal-800 pb-6">
-          <div class="inline-flex items-center gap-2 font-mono text-xs text-mint-400 mb-2">
-            <span>ROUTE: /the-blueprint</span>
-            <span>•</span>
-            <span>JARGON-FREE WALKTHROUGH &amp; SNOWBALL SIMULATOR</span>
+          <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs mb-2.5">
+            <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/the-blueprint</span>
+            <span class="text-slate-400 tracking-wide">JARGON-FREE WALKTHROUGH &amp; DIVIDEND FARM</span>
           </div>
-          <h1 class="text-3xl sm:text-4xl font-black text-white">The Hands-Off Dividend Snowball</h1>
+          <h1 class="text-3xl sm:text-4xl font-black text-white">The Hands-Off Dividend Farm</h1>
           <p class="text-slate-300 text-sm sm:text-base mt-1 max-w-2xl">
             Step-by-step, plain-language blueprints on how to turn your savings into an automated wealth-building machine that pays you every month.
           </p>
@@ -527,7 +529,7 @@
             <div class="w-8 h-8 rounded-lg bg-mint-400/15 text-mint-400 font-mono font-bold flex items-center justify-center text-sm mb-3">04</div>
             <h3 class="font-bold text-white text-base mb-1.5">Let Mr. Market Tantrum</h3>
             <p class="text-sm text-slate-300 leading-relaxed">
-              When Mr. Market panics and puts great companies on sale for 50 cents on the dollar, you can scoop up twice as many shares.
+              When Mr. Market panics and puts great companies on sale for 50 cents on the dollar, you can scoop up twice as many shares!
             </p>
           </div>
         </div>
@@ -539,14 +541,14 @@
               <span class="px-2.5 py-0.5 rounded bg-mint-400 text-charcoal-950 font-mono font-bold text-xs uppercase">Transmission 001: The Pocket Liberation</span>
               <h2 class="text-2xl font-black text-white mt-2">How to Invest When You Have $0: Find Your Ghost Money</h2>
               <p class="text-sm text-slate-300 mt-1 max-w-3xl">
-                All the investment strategies in the world won't help if your pockets feel empty. Before we talk about stocks, use our 3-step audit to reclaim the ghost money already vanishing into corporate pockets—and send it straight into the Snowball Simulator below.
+                All the investment strategies in the world won't help if your pockets feel empty. Before we talk about stocks, use our 3-step audit to reclaim the ghost money already vanishing into corporate pockets—and send it straight into the Dividend Farm Simulator below.
               </p>
             </div>
             <div class="bg-charcoal-950 border border-mint-400/40 rounded-xl px-5 py-3.5 text-right shrink-0">
               <div class="text-[11px] font-mono text-slate-400 uppercase">Reclaimed Seed Capital</div>
               <div id="ghost-total-readout" class="text-2xl sm:text-3xl font-black text-mint-400 font-mono">$145 / mo</div>
               <button type="button" id="apply-ghost-to-sim-btn" class="mt-1.5 text-xs font-mono font-bold text-charcoal-950 bg-mint-400 hover:bg-mint-300 px-3 py-1 rounded transition-all">
-                Send to Snowball Simulator ↓
+                Send to Farm Simulator ↓
               </button>
             </div>
           </div>
@@ -593,7 +595,7 @@
             <div class="lg:col-span-5 space-y-5">
               <div>
                 <span class="text-xs font-mono text-mint-400 uppercase">Interactive Calculator</span>
-                <h2 class="text-2xl font-extrabold text-white mt-0.5">Simulate Your Dividend Snowball</h2>
+                <h2 class="text-2xl font-extrabold text-white mt-0.5">Watch Your Dividend Farm Grow</h2>
                 <p class="text-xs text-slate-400 mt-1">Adjust the sliders to see how automated monthly deposits + reinvested dividends compound over time.</p>
               </div>
 
@@ -648,7 +650,7 @@
             <div class="lg:col-span-7">
               <div class="bg-charcoal-950 border border-charcoal-800 rounded-xl p-4">
                 <div class="flex items-center justify-between text-xs font-mono text-slate-400 mb-3">
-                  <span>SNOWBALL TRAJECTORY (PRINCIPAL VS. COMPOUNDED VALUE)</span>
+                  <span>DIVIDEND FARM TRAJECTORY (PRINCIPAL VS. COMPOUNDED VALUE)</span>
                   <span class="text-mint-400">7% Total Annual Return Assumed</span>
                 </div>
                 <div class="relative h-72">
@@ -666,7 +668,7 @@
               <span class="px-2.5 py-0.5 rounded bg-mint-400 text-charcoal-950 font-mono font-bold text-xs uppercase">Core Strategy • Season 2 Arc (Episodes 12–15)</span>
               <h2 class="text-2xl sm:text-3xl font-black text-white mt-2">Milk the Cow &amp; Grow Magic Beans</h2>
               <p class="text-sm text-slate-300 mt-1 max-w-3xl">
-                Our 4-part snowball engine solves both investing traps—watching slow blue-chips like paint dry or blowing up your savings on risky moonshots—by keeping your core principal safe while monthly milk plants undervalued Magic Beans and beanstalk gold buys fortress-grade Golden Geese.
+                Our 4-part Milk &amp; Magic Beans engine solves both investing traps—watching slow blue-chips like paint dry or blowing up your savings on risky moonshots—by keeping your core principal safe while monthly milk plants undervalued Magic Beans and beanstalk gold buys fortress-grade Golden Geese.
               </p>
             </div>
             <div class="flex flex-wrap gap-2 shrink-0">
@@ -721,7 +723,7 @@
               </div>
               <h3 class="text-base font-bold text-white">Fat Blue-Chip Growers</h3>
               <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Rotate harvested gold into more Dairy Cows <em>and</em> wide-moat Dividend Aristocrats (Ep. 15) that raise payouts every year. This is the <strong>ONLY</strong> bucket where Auto-DRIP turns ON.
+                Rotate harvested gold into more Dairy Cows <em>and</em> wide-moat Dividend Aristocratic FAT Golden Geese (Ep. 15) that raise payouts every year. This is the <strong>ONLY</strong> bucket where Auto-DRIP turns ON.
               </p>
             </div>
           </div>
@@ -752,10 +754,9 @@
     <section id="view-manifesto" class="route-view hidden">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-10">
         <div class="border-b border-charcoal-800 pb-6">
-          <div class="inline-flex items-center gap-2 font-mono text-xs text-mint-400 mb-2">
-            <span>ROUTE: /manifesto</span>
-            <span>•</span>
-            <span>FOUNDING DECLARATION OF THE REPUBLIC OF WE</span>
+          <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs mb-2.5">
+            <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/manifesto</span>
+            <span class="text-slate-400 tracking-wide">FOUNDING DECLARATION OF THE REPUBLIC OF WE</span>
           </div>
           <h1 class="text-3xl sm:text-5xl font-black text-white leading-tight">
             Why Passive Income Shouldn't Just Be for the Ultra-Wealthy.
@@ -813,8 +814,8 @@
                 <span class="text-slate-400 text-xs">The exact tools you need to bypass 2% bank advisors and high fees.</span>
               </div>
               <div class="p-3.5 rounded-xl bg-charcoal-950 border border-charcoal-800">
-                <strong class="text-white block">The Snowball Strategy</strong>
-                <span class="text-slate-400 text-xs">Step-by-step guides to reclaim ghost money and automate your cash flow.</span>
+                <strong class="text-white block">The Milk &amp; Magic Beans Strategy</strong>
+                <span class="text-slate-400 text-xs">Reclaim ghost money to feed Dairy Cows, plant Magic Beans, and grow Golden Geese.</span>
               </div>
             </div>
           </div>
@@ -836,10 +837,9 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
         <div class="border-b border-charcoal-800 pb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
-            <div class="inline-flex items-center gap-2 font-mono text-xs text-mint-400 mb-2">
-              <span>ROUTE: /the-assembly</span>
-              <span>•</span>
-              <span>CITIZEN MILESTONES &amp; OFFICIAL CHANNELS</span>
+            <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs mb-2.5">
+              <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/the-assembly</span>
+              <span class="text-slate-400 tracking-wide">CITIZEN MILESTONES &amp; OFFICIAL CHANNELS</span>
             </div>
             <h1 class="text-3xl sm:text-4xl font-black text-white">The Citizen Assembly</h1>
             <p class="text-slate-300 text-sm sm:text-base mt-1 max-w-2xl">
@@ -858,14 +858,17 @@
               <h2 class="text-base font-bold text-white mb-3">Share a Payout Milestone or Cash-Flow Strategy</h2>
               <form id="assembly-post-form" class="space-y-3">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  <input type="text" id="post-handle" required placeholder="Your Citizen Handle (e.g. @calgary_dividends)" class="px-3.5 py-2 rounded-lg bg-charcoal-950 border border-charcoal-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-mint-400" />
-                  <select id="post-badge" class="px-3.5 py-2 rounded-lg bg-charcoal-950 border border-charcoal-700 text-sm text-white focus:outline-none focus:border-mint-400">
+                  <input type="text" id="post-handle" required placeholder="Your Citizen Handle (e.g. @calgary_dividends)" class="w-full min-w-0 px-3.5 py-2 rounded-lg bg-charcoal-950 border border-charcoal-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-mint-400" />
+                  <select id="post-badge" class="w-full min-w-0 px-3.5 py-2 rounded-lg bg-charcoal-950 border border-charcoal-700 text-sm text-white focus:outline-none focus:border-mint-400">
                     <option value="Payout Milestone">Payout Milestone</option>
-                    <option value="Snowball Strategy">Snowball Strategy</option>
-                    <option value="Book Club: Margin of Safety">Book Club: Margin of Safety</option>
+                    <option value="Milk &amp; Magic Beans">Milk &amp; Magic Beans</option>
+                    <option value="Dairy Cow">Dairy Cow</option>
+                    <option value="Magic Bean">Magic Bean</option>
+                    <option value="Golden Goose">Golden Goose</option>
+                    <option value="Book Club">Book Club</option>
                   </select>
                 </div>
-                <textarea id="post-body" rows="2" required placeholder="What did your dividend snowball cover this month? Or what trading sardine did you dodge?" class="w-full px-3.5 py-2 rounded-lg bg-charcoal-950 border border-charcoal-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-mint-400"></textarea>
+                <textarea id="post-body" rows="2" required placeholder="What did your Dividend Farm cover this month? Or what trading sardine did you dodge?" class="w-full px-3.5 py-2 rounded-lg bg-charcoal-950 border border-charcoal-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-mint-400"></textarea>
                 <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
                   <span class="text-[11px] font-mono text-slate-400 flex items-center gap-1.5">
                     <span class="w-2 h-2 rounded-full bg-mint-400"></span>
@@ -993,10 +996,9 @@
     <section id="view-podcast-accord" class="route-view hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
         <div class="border-b border-charcoal-800 pb-6">
-          <div class="inline-flex items-center gap-2 font-mono text-xs text-mint-400 mb-2">
-            <span>ROUTE: /podcast-&amp;-accord</span>
-            <span>•</span>
-            <span>RADIO-PLAY COMEDY PODCAST &amp; THE WE ACCORD</span>
+          <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs mb-2.5">
+            <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/podcast-&amp;-accord</span>
+            <span class="text-slate-400 tracking-wide">RADIO-PLAY COMEDY PODCAST &amp; THE WE ACCORD</span>
           </div>
           <h1 class="text-3xl sm:text-4xl font-black text-white">The Republic of We Podcast &amp; The We Accord</h1>
           <p class="text-slate-300 text-sm sm:text-base mt-1 max-w-3xl">
@@ -1048,16 +1050,16 @@
             </div>
 
             <div class="mt-5 pt-4 border-t border-charcoal-800 space-y-3">
-              <div id="ep-book-affiliate-box" class="p-3.5 rounded-xl bg-charcoal-950 border border-mint-400/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <div class="min-w-0">
-                  <div class="text-[11px] font-mono text-mint-400 uppercase">Book / Resource Discussed</div>
-                  <div id="ep-book-title" class="text-xs sm:text-sm font-bold text-white break-words">Margin of Safety — Seth A. Klarman (1991 Out-of-Print Cult Classic)</div>
+              <div id="ep-book-affiliate-box" class="p-4 rounded-xl bg-charcoal-950 border border-mint-400/30 flex flex-col gap-3">
+                <div class="space-y-1">
+                  <div class="text-[11px] font-mono text-mint-400 uppercase tracking-wider font-semibold">Book / Resource Discussed</div>
+                  <div id="ep-book-title" class="text-xs sm:text-sm font-bold text-white leading-snug break-words">Margin of Safety — Seth A. Klarman (1991 Out-of-Print Cult Classic)</div>
                 </div>
-                <div class="flex flex-wrap items-center gap-2 shrink-0 max-w-full">
-                  <a id="ep-book-link" href="https://www.amazon.ca/s?k=Margin+of+Safety+Seth+Klarman&amp;tag=republicofwe-20" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-mint-400/15 hover:bg-mint-400 hover:text-charcoal-950 text-mint-400 border border-mint-400/40 font-mono font-bold text-xs text-center transition-all max-w-full break-words">
+                <div class="flex flex-wrap items-center gap-2">
+                  <a id="ep-book-link" href="https://www.amazon.ca/s?k=Margin+of+Safety+Seth+Klarman&amp;tag=republicofwe-20" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-lg bg-mint-400/15 hover:bg-mint-400 hover:text-charcoal-950 text-mint-400 border border-mint-400/40 font-mono font-bold text-xs text-center transition-all whitespace-nowrap">
                     Buy on Amazon ↗
                   </a>
-                  <a id="ep-book-link-2" href="https://www.babypips.com/" target="_blank" rel="noopener noreferrer" class="hidden px-3 py-1.5 rounded-lg bg-charcoal-900 hover:bg-mint-400 hover:text-charcoal-950 text-slate-200 border border-charcoal-700 font-mono font-bold text-xs text-center transition-all max-w-full break-words">
+                  <a id="ep-book-link-2" href="https://www.babypips.com/" target="_blank" rel="noopener noreferrer" class="hidden px-3.5 py-1.5 rounded-lg bg-charcoal-900 hover:bg-mint-400 hover:text-charcoal-950 text-slate-200 border border-charcoal-700 font-mono font-bold text-xs text-center transition-all whitespace-nowrap">
                     Explore BabyPips ↗
                   </a>
                 </div>
@@ -1120,10 +1122,9 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
         <div class="border-b border-charcoal-800 pb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
-            <div class="inline-flex items-center gap-2 font-mono text-xs text-mint-400 mb-2">
-              <span>ROUTE: /the-mint</span>
-              <span>•</span>
-              <span>OFFICIAL MERCH, FOUNDING CITIZEN NIFTS &amp; PERKS</span>
+            <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs mb-2.5">
+              <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/the-mint</span>
+              <span class="text-slate-400 tracking-wide">OFFICIAL MERCH, FOUNDING CITIZEN NIFTS &amp; PERKS</span>
             </div>
             <h1 class="text-3xl sm:text-4xl font-black text-white">The Republic Mint</h1>
             <p class="text-slate-300 text-sm sm:text-base mt-1 max-w-2xl">
@@ -1208,7 +1209,7 @@
             The old social contract said: work 40 years for one company, hand your savings to a guy in a mahogany office charging a 2% annual fee, and hope the market doesn't drop 30% the year you turn 65.
           </p>
           <p>
-            In the <strong class="text-white">Republic of We</strong>, we flip that script. Instead of gambling on trading sardines or paying Wall Street gatekeepers every time the roulette wheel spins, citizens build a transparent, automated <strong class="text-mint-400">dividend snowball</strong>.
+            In the <strong class="text-white">Republic of We</strong>, we flip that script. Instead of gambling on trading sardines or paying Wall Street gatekeepers every time the roulette wheel spins, citizens build a transparent, automated <strong class="text-mint-400">Dividend Farm</strong>.
           </p>
           <p>
             Every dollar you put into cash-flowing assets with a 30,000-pound Margin of Safety goes to work immediately—paying you quarterly and monthly dividends that automatically buy more shares while you sleep.
@@ -1216,7 +1217,7 @@
         </div>
         <div class="pt-2 flex justify-end gap-2">
           <button type="button" id="dispatch-to-blueprint-btn" class="px-4 py-2 rounded-lg bg-mint-400 text-charcoal-950 font-mono font-bold text-xs">
-            Open the Snowball Calculator →
+            Open the Dividend Farm Calculator →
           </button>
         </div>
       </div>
@@ -1268,7 +1269,7 @@
           <span>⚖️ THE NO SH**, SHERLOCK LEGAL DISCLAIMER</span>
         </div>
         <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-          We’re two voices with microphones, a cartoon dragon, and a stack of finance books—<strong class="text-white">not your financial advisors, your accountants, your lawyers, or your psychic mediums.</strong> Everything in the Republic of We is strictly for comedy, book criticism, and plain-English education. You are the captain of your own wallet: do your own homework, make your own decisions, and if you bet your rent money because a podcast made a Scrooge McDuck or whoopee cushion joke, that is between you and the universe. <em>(Affiliate disclosure: Some links, like our <a href="https://www.wealthsimple.com/invite/MOPFYX" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Wealthsimple</a> and <a href="https://coinbase.com/join/FGP2JND?src=android-link" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Coinbase</a> referrals and Amazon Associate book links [ID: republicofwe-20]—as an Amazon Associate we earn from qualifying purchases at zero extra cost to you.)</em>
+          We’re two voices with microphones, a cartoon dragon, and a stack of finance books—<strong class="text-white">not your financial advisors, your accountants, your lawyers, or your psychic mediums.</strong> Everything in the Republic of We is strictly for comedy, book criticism, and plain-English education. You are the captain of your own wallet: do your own homework, make your own decisions, and if you bet your rent money because a podcast made a Scrooge McDuck or whoopee cushion joke, that is between you and the universe. <em>(Affiliate disclosure: Some links, like our <a href="https://www.wealthsimple.com/invite/MOPFYX" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Wealthsimple</a> and <a href="https://coinbase.com/join/FGP2JND?src=android-link" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Coinbase</a> referrals and <a href="https://www.amazon.ca/b?node=916520&amp;tag=republicofwe-20" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline">Amazon Associate book links [ID: republicofwe-20]</a>—as an Amazon Associate we earn from qualifying purchases at zero extra cost to you.)</em>
         </p>
       </div>
     </div>
@@ -1715,21 +1716,21 @@
     const assemblyPosts = [
       {
         handle: '@nick_gold_hq',
-        badge: 'Book Club: Margin of Safety',
+        badge: 'Book Club',
         time: '2 hours ago',
         body: 'All 15 episodes across Season 1 (Ep 1–8) and Season 2 (Ep 9–15 Finale) are officially locked and scripted—plus Transmission 002 and our November 30 TFSA buys (FRU.TO, ARG.TO, DR.TO) are live on /treasury and /podcast-&-accord!'
       },
       {
-        handle: '@alberta_snowball',
+        handle: '@alberta_dividends',
         badge: 'Payout Milestone',
         time: '5 hours ago',
-        body: 'Just crossed $125/month in automated TFSA dividend payouts from CNQ and Fortis. My cell phone and internet bills are officially paid by the Republic snowball forever.'
+        body: 'Just crossed $125/month in automated TFSA dividend payouts from CNQ and Fortis. My cell phone and internet bills are officially paid by the Republic Milk & Magic Beans forever.'
       },
       {
         handle: '@bex_vance',
-        badge: 'Snowball Strategy',
+        badge: 'Milk & Magic Beans',
         time: '1 day ago',
-        body: 'Friendly reminder that Mr. Market is an emotionally unstable neighbor with a megaphone. When he panics, let your automated DRIP scoop up the discount.'
+        body: 'Friendly reminder that Mr. Market is an emotionally unstable neighbor with a megaphone. When he panics, let your automated DRIP scoop up the Golden Goose discounts.'
       }
     ];
 
@@ -1748,7 +1749,7 @@
 
       document.querySelectorAll('.nav-trigger').forEach(btn => {
         const target = btn.getAttribute('data-nav');
-        if (btn.parentElement && btn.parentElement.tagName === 'NAV') {
+        if (btn.closest('nav') || btn.closest('#mobile-menu')) {
           btn.classList.toggle('route-tab-active', target === route);
         }
       });
@@ -1792,7 +1793,40 @@
     });
 
     // ==================== TREASURY TABLE & CHART ====================
+    let selectedTreasuryTicker = 'FRU.TO';
+    let activeTreasurySector = 'ALL';
+
+    function selectTreasuryHolding(item, scrollToCard = false) {
+      if (!item) return;
+      selectedTreasuryTicker = item.ticker;
+      document.getElementById('detail-name').textContent = `${item.name} (${item.ticker})`;
+      document.getElementById('detail-badges').innerHTML = `
+        <span class="px-2 py-0.5 rounded bg-charcoal-800 text-mint-400">${item.sharesDisplay}</span>
+        <span class="px-2 py-0.5 rounded bg-charcoal-800 text-slate-300">${item.growthStreak}</span>
+      `;
+      document.getElementById('detail-thesis').textContent = item.thesis;
+
+      document.querySelectorAll('#treasury-table-body tr').forEach(row => {
+        const isMatch = row.getAttribute('data-ticker') === item.ticker;
+        row.classList.toggle('bg-mint-400/10', isMatch);
+      });
+
+      const card = document.getElementById('holding-detail-card');
+      if (card) {
+        card.classList.add('border-mint-400', 'mint-glow');
+        setTimeout(() => card.classList.remove('border-mint-400', 'mint-glow'), 700);
+        if (scrollToCard) {
+          const rect = card.getBoundingClientRect();
+          const isOffscreen = rect.top < 72 || rect.bottom > window.innerHeight;
+          if (isOffscreen || window.innerWidth < 1024) {
+            card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        }
+      }
+    }
+
     function renderTreasuryTable(sectorFilter = 'ALL') {
+      activeTreasurySector = sectorFilter;
       const tbody = document.getElementById('treasury-table-body');
       tbody.innerHTML = '';
       const filtered = sectorFilter === 'ALL'
@@ -1801,7 +1835,8 @@
 
       filtered.forEach(item => {
         const tr = document.createElement('tr');
-        tr.className = 'hover:bg-charcoal-800/70 cursor-pointer transition-colors';
+        tr.setAttribute('data-ticker', item.ticker);
+        tr.className = 'hover:bg-charcoal-800/70 cursor-pointer transition-colors' + (item.ticker === selectedTreasuryTicker ? ' bg-mint-400/10' : '');
         tr.innerHTML = `
           <td class="py-3.5 px-3 sm:px-4 align-middle">
             <div class="font-mono font-bold text-white whitespace-nowrap">${item.ticker}</div>
@@ -1824,14 +1859,7 @@
             <div class="text-[11px] text-slate-400 whitespace-nowrap">${item.cashflowSub}</div>
           </td>
         `;
-        tr.addEventListener('click', () => {
-          document.getElementById('detail-name').textContent = `${item.name} (${item.ticker})`;
-          document.getElementById('detail-badges').innerHTML = `
-            <span class="px-2 py-0.5 rounded bg-charcoal-800 text-mint-400">${item.sharesDisplay}</span>
-            <span class="px-2 py-0.5 rounded bg-charcoal-800 text-slate-300">${item.growthStreak}</span>
-          `;
-          document.getElementById('detail-thesis').textContent = item.thesis;
-        });
+        tr.addEventListener('click', () => selectTreasuryHolding(item, window.innerWidth < 1024));
         tbody.appendChild(tr);
       });
     }
@@ -1859,15 +1887,38 @@
             data: treasuryHoldings.map(h => h.weight),
             backgroundColor: ['#00E599', '#00B87A', '#14F195', '#2DD4BF', '#38BDF8', '#64748B'],
             borderColor: '#0F1318',
-            borderWidth: 2
+            borderWidth: 2,
+            hoverOffset: 8
           }]
         },
         options: {
           responsive: true,
           maintainAspectRatio: false,
+          onClick: (event, elements) => {
+            if (elements && elements.length > 0) {
+              const idx = elements[0].index;
+              const item = treasuryHoldings[idx];
+              if (item) selectTreasuryHolding(item, true);
+            }
+          },
+          onHover: (event, elements) => {
+            if (event && event.native && event.native.target) {
+              event.native.target.style.cursor = elements && elements.length ? 'pointer' : 'default';
+            }
+          },
           plugins: {
             legend: {
               position: 'bottom',
+              onClick: (e, legendItem) => {
+                const idx = legendItem.index;
+                const item = treasuryHoldings[idx];
+                if (item) selectTreasuryHolding(item, true);
+              },
+              onHover: (event) => {
+                if (event && event.native && event.native.target) {
+                  event.native.target.style.cursor = 'pointer';
+                }
+              },
               labels: { color: '#CBD5E1', font: { family: 'JetBrains Mono', size: 11 } }
             }
           }
@@ -1970,14 +2021,14 @@
       feed.innerHTML = '';
       assemblyPosts.forEach(post => {
         const card = document.createElement('div');
-        card.className = 'bg-charcoal-900 border border-charcoal-800 rounded-xl p-5 space-y-2';
+        card.className = 'bg-charcoal-900 border border-charcoal-800 rounded-xl p-5 space-y-2.5';
         card.innerHTML = `
-          <div class="flex items-center justify-between text-xs font-mono">
-            <span class="text-white font-bold">${post.handle}</span>
-            <div class="flex items-center gap-2">
-              <span class="px-2 py-0.5 rounded bg-mint-400/15 text-mint-400">${post.badge}</span>
-              <span class="text-slate-500">${post.time}</span>
+          <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 text-xs font-mono">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="text-white font-bold truncate">${post.handle}</span>
+              <span class="text-slate-500 whitespace-nowrap">• ${post.time}</span>
             </div>
+            <span class="px-2.5 py-0.5 rounded bg-mint-400/15 border border-mint-400/25 text-mint-400 whitespace-nowrap">${post.badge}</span>
           </div>
           <p class="text-sm text-slate-300 leading-relaxed">${post.body}</p>
         `;
@@ -2622,11 +2673,11 @@
       },
       {
         id: 'snowball-tracker-sheet',
-        title: 'Automated Dividend Snowball Master Sheet',
+        title: 'Milk & Magic Beans Master Sheet',
         category: 'Digital Blueprints',
         price: 'FREE / $5 TIP',
         badge: 'INSTANT DOWNLOAD',
-        desc: 'Plug-and-play Google Sheets & Excel tracker for logging your monthly DRIP payouts, Ghost Money audits, and Magic Formula screens.',
+        desc: 'Plug-and-play Google Sheets & Excel tracker for logging your Dairy Cow payouts, Magic Bean 1-year rotations, Ghost Money audits, and Golden Goose DRIP.',
         options: ['Google Sheets Version', 'Microsoft Excel (.xlsx)', 'Free Citizen Download ($0)', 'Add $5 Coffee Tip for Nick & Bex', 'Include Profit First 4-Plate Tab', 'Include Magic Formula Screener Tab']
       }
     ];
