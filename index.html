@@ -41,11 +41,13 @@
     }
   </script>
   <style>
+    html, body {
+      overflow-x: clip;
+    }
     body {
       background-color: #090B0E;
       color: #F3F6FA;
       font-family: 'Inter', system-ui, sans-serif;
-      overflow-x: hidden;
     }
     .mint-glow {
       box-shadow: 0 0 28px -4px rgba(0, 229, 153, 0.35);
@@ -198,8 +200,8 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-mint-400 selection:text-charcoal-950">
 
-  <!-- Global Right-Aligned Dragon Watermark (Locked Aspect Ratio, 100lvh to prevent mobile URL-bar vertical jitter) -->
-  <div aria-hidden="true" class="fixed top-0 left-0 w-full h-screen h-[100lvh] z-[25] pointer-events-none select-none overflow-hidden" style="transform: translateZ(0); will-change: transform;">
+  <!-- Global Right-Aligned Dragon Watermark (Absolute on Mobile to prevent URL-bar jitter, Fixed on Desktop) -->
+  <div aria-hidden="true" class="absolute md:fixed top-0 left-0 w-full h-[85vh] md:h-screen z-[25] pointer-events-none select-none overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-end">
       <img src="./republicofwe-dragon-logo.png" alt="" decoding="async" class="w-[104.5%] max-w-none h-auto shrink-0 translate-x-[6.5%] -translate-y-[3.1%] opacity-[0.065] sm:opacity-[0.075]" />
     </div>
@@ -316,7 +318,7 @@
                         <span class="w-1.5 h-1.5 rounded-full bg-mint-400 animate-pulse shrink-0"></span>
                         <span>PASSIVE INCOME FOR THE PEOPLE • MONTHLY ACCORD</span>
                       </div>
-                      <h1 class="w-full text-right text-[1.7rem] leading-[1.08] sm:text-5xl lg:text-[3.35rem] font-black tracking-tight text-white md:leading-[1.06]">
+                      <h1 class="text-left text-[1.7rem] leading-[1.08] sm:text-5xl lg:text-[3.35rem] font-black tracking-tight text-white md:leading-[1.06]">
                         Join the Republic.<br />
                         <span class="text-mint-400">Retire the hustle.</span>
                       </h1>
@@ -950,7 +952,7 @@
               Most everyday investors get trapped between two extremes: the <strong class="text-white">SHEER BOREDOM</strong> of watching slow blue-chip stocks grow like paint drying, or <strong class="text-white">KILLING</strong> their pocketbook by strapping their savings to a rocket <strong class="text-white">WILE E. COYOTE</strong> style <strong class="text-white">STRAIGHT TO THE MOON!</strong>
             </p>
             <p>
-              Our 4-part <strong class="text-white">MILK &amp; MAGIC BEANS</strong> engine breaks both traps—keeping your core principal safe in cash-flowing <strong class="text-white">DAIRY COWS</strong> while monthly milk hunts for Clearance-Rack <strong class="text-white">GEMS</strong> and <strong class="text-white">BEANSTALK</strong> Profits buy fortress-grade <strong class="text-white">GOLDEN GEESE</strong>.
+              <strong class="text-white">OUR</strong> 4-part <strong class="text-white">MILK &amp; MAGIC BEANS ENGINE</strong> breaks both traps—keeping your core principal safe in cash-flowing <strong class="text-white">DAIRY COWS</strong> while monthly milk hunts for Clearance-Rack <strong class="text-white">GEMS</strong> and <strong class="text-white">BEANSTALK</strong> Profits buy fortress-grade <strong class="text-white">GOLDEN GEESE</strong>.
             </p>
           </div>
           <div class="grid grid-cols-1 md:flex md:flex-wrap gap-2 md:gap-2.5 pt-1">
@@ -1329,42 +1331,42 @@
               <div class="text-xs font-mono text-mint-400 uppercase font-bold mb-4 text-left">Verified Embassy Directory</div>
 
               <div class="space-y-2 text-xs font-mono">
-                <a href="https://www.wealthsimple.com/invite/MOPFYX" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://www.wealthsimple.com/invite/MOPFYX" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">Canadian Investing Referral</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">Wealthsimple (MOPFYX) ↗</span>
                 </a>
-                <a href="https://coinbase.com/join/FGP2JND?src=android-link" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://coinbase.com/join/FGP2JND?src=android-link" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">Crypto Exchange Referral</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">Coinbase (FGP2JND) ↗</span>
                 </a>
                 <p class="text-[10px] font-sans text-slate-300 leading-snug px-1 pb-1">
                   Referral links above may earn us a bonus at no extra cost to you. Opinions are our own, not Wealthsimple’s (a Canadian fintech &amp; investment dealer, not a bank; CAD stock/ETF trades are commission-free, USD FX fees apply).
                 </p>
-                <a href="https://mint.republicofwe.com" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://mint.republicofwe.com" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">The Republic Mint Store</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">mint.republicofwe.com ↗</span>
                 </a>
-                <a href="mailto:citizens@republicofwe.com" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-amber-400/10 border border-amber-400/45 hover:bg-amber-400/20 hover:border-amber-400 hover:-translate-y-0.5 gold-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="mailto:citizens@republicofwe.com" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 border-l-2 border-l-amber-400/70 hover:bg-amber-400/10 hover:border-amber-400/50 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-100">Citizen Dispatch</span>
                   <span class="ml-auto text-right text-amber-300 font-bold">✉ citizens@republicofwe.com ↗</span>
                 </a>
-                <a href="mailto:themint@republicofwe.com" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-amber-400/10 border border-amber-400/45 hover:bg-amber-400/20 hover:border-amber-400 hover:-translate-y-0.5 gold-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="mailto:themint@republicofwe.com" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 border-l-2 border-l-amber-400/70 hover:bg-amber-400/10 hover:border-amber-400/50 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-100">The Mint Commerce</span>
                   <span class="ml-auto text-right text-amber-300 font-bold">✉ themint@republicofwe.com ↗</span>
                 </a>
-                <a href="https://republicofwe.substack.com" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://republicofwe.substack.com" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">Substack (The We Accord)</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">republicofwe.substack.com ↗</span>
                 </a>
-                <a href="https://www.youtube.com/@republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://www.youtube.com/@republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">YouTube Channel</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">youtube.com/@republicofwe ↗</span>
                 </a>
-                <a href="https://www.tiktok.com/@republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://www.tiktok.com/@republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">TikTok</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">tiktok.com/@republicofwe ↗</span>
                 </a>
-                <a href="https://www.reddit.com/r/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://www.reddit.com/r/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">Reddit Subreddit</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">r/republicofwe (u/republicofwe) ↗</span>
                 </a>
@@ -1372,23 +1374,23 @@
                   <span class="text-slate-300">Discord Server</span>
                   <span class="ml-auto text-right px-2 py-0.5 rounded bg-mint-400/15 border border-mint-400/30 text-mint-400 font-bold">Soon™</span>
                 </div>
-                <a href="https://www.twitch.tv/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://www.twitch.tv/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">Twitch Stream</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">twitch.tv/republicofwe ↗</span>
                 </a>
-                <a href="https://x.com/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://x.com/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">X (Twitter)</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">x.com/republicofwe ↗</span>
                 </a>
-                <a href="https://bsky.app/profile/republicofwe.bsky.social" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://bsky.app/profile/republicofwe.bsky.social" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">Bluesky</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">@republicofwe.bsky.social ↗</span>
                 </a>
-                <a href="https://medium.com/@republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://medium.com/@republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">Medium</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">medium.com/@republicofwe ↗</span>
                 </a>
-                <a href="https://www.patreon.com/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://www.patreon.com/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">Patreon</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">patreon.com/republicofwe ↗</span>
                 </a>
@@ -1396,23 +1398,23 @@
                   <span class="text-slate-300">Spotify</span>
                   <span class="ml-auto text-right px-2 py-0.5 rounded bg-mint-400/15 border border-mint-400/30 text-mint-400 font-bold">Soon™</span>
                 </div>
-                <a href="https://www.facebook.com/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://www.facebook.com/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">Facebook Page</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">facebook.com/republicofwe ↗</span>
                 </a>
-                <a href="https://www.linkedin.com/company/republic-of-we" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://www.linkedin.com/company/republic-of-we" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">LinkedIn Company Page</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">linkedin.com/company/republic-of-we ↗</span>
                 </a>
-                <a href="https://www.pinterest.com/republicofwe/" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://www.pinterest.com/republicofwe/" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">Pinterest Business</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">pinterest.com/republicofwe ↗</span>
                 </a>
-                <a href="https://github.com/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://github.com/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">GitHub Organization</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">github.com/republicofwe ↗</span>
                 </a>
-                <a href="https://linktr.ee/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-[#121A24] border border-mint-400/45 hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow shadow-[0_3px_0_rgba(0,0,0,0.55)] transition-all">
+                <a href="https://linktr.ee/republicofwe" target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-2.5 rounded-lg bg-charcoal-950/90 border border-charcoal-800 hover:bg-[#121A24] hover:border-mint-400/60 hover:-translate-y-0.5 transition-all">
                   <span class="text-slate-200">Linktree Hub</span>
                   <span class="ml-auto text-right text-mint-400 font-bold">linktr.ee/republicofwe ↗</span>
                 </a>
@@ -1798,7 +1800,7 @@
           </div>
 
           <div class="bg-charcoal-950 border border-charcoal-800 rounded-xl p-4 sm:p-6 space-y-4">
-            <div class="flex flex-col md:flex-row md:items-center justify-between gap-2.5 border-b border-charcoal-800 pb-3 font-mono text-xs">
+            <div class="flex flex-col-reverse md:flex-row md:items-center justify-between gap-2.5 border-b border-charcoal-800 pb-3 font-mono text-xs">
               <div class="text-left">
                 <span class="text-slate-300">SUBJECT: </span>
                 <strong id="dispatch-subject" class="text-mint-400">Dispatch #100: Why the 40-Year Hustle Is Dead, and How the Republic Builds Passive Income Instead</strong>
@@ -3274,7 +3276,7 @@
               <span class="text-white font-bold truncate">${post.handle}</span>
               <span class="text-slate-300 whitespace-nowrap">• ${post.time}</span>
             </div>
-            <span class="px-2.5 py-0.5 rounded ${badgeStyle} whitespace-nowrap">${post.badge}</span>
+            <span class="ml-auto px-2.5 py-0.5 rounded ${badgeStyle} whitespace-nowrap">${post.badge}</span>
           </div>
           <p class="text-sm text-slate-200 leading-relaxed">${post.body}</p>
         `;
