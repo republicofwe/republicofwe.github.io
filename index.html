@@ -88,10 +88,42 @@
       border-color: rgba(0, 229, 153, 0.45) !important;
       font-weight: 700 !important;
     }
+    .script-line-nick {
+      background: rgba(0, 229, 153, 0.09);
+      border: 1px solid rgba(0, 229, 153, 0.32);
+      border-left: 3px solid #00E599;
+      border-radius: 0.25rem 0.9rem 0.9rem 0.9rem;
+      padding: 0.75rem 0.95rem;
+      margin-right: 2.25rem;
+    }
+    .script-line-bex {
+      background: rgba(251, 191, 36, 0.09);
+      border: 1px solid rgba(251, 191, 36, 0.32);
+      border-right: 3px solid #FBBF24;
+      border-radius: 0.9rem 0.25rem 0.9rem 0.9rem;
+      padding: 0.75rem 0.95rem;
+      margin-left: 2.25rem;
+    }
+    .script-line-stage {
+      background: rgba(15, 19, 24, 0.9);
+      border: 1px dashed rgba(148, 163, 184, 0.35);
+      border-radius: 0.5rem;
+      padding: 0.55rem 0.75rem;
+      font-size: 12px;
+      color: #94A3B8;
+    }
+    .script-speaker-nick {
+      color: #00E599;
+      font-weight: 800;
+    }
+    .script-speaker-bex {
+      color: #FBBF24;
+      font-weight: 800;
+    }
     @media (max-width: 767px) {
       .manhwa-panel {
-        border: 2px solid #212A36 !important;
-        box-shadow: 0 6px 0 rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.03);
+        border: 2px solid #2B3646 !important;
+        box-shadow: 0 6px 0 rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.04);
         border-radius: 0.9rem;
       }
       .manhwa-panel-mint {
@@ -103,30 +135,6 @@
         border: 2px solid rgba(251, 191, 36, 0.55) !important;
         box-shadow: 0 6px 0 rgba(251, 191, 36, 0.14), 0 12px 24px -10px rgba(0, 0, 0, 0.85);
         border-radius: 0.9rem;
-      }
-      .manhwa-caption {
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-        font-family: 'JetBrains Mono', monospace;
-        font-size: 10px;
-        font-weight: 800;
-        letter-spacing: 0.09em;
-        text-transform: uppercase;
-        color: #00E599;
-        margin-bottom: 0.625rem;
-      }
-      .manhwa-caption::after {
-        content: '';
-        flex: 1;
-        height: 1px;
-        background: linear-gradient(90deg, rgba(0, 229, 153, 0.45), transparent);
-      }
-      .manhwa-caption-gold {
-        color: #FBBF24;
-      }
-      .manhwa-caption-gold::after {
-        background: linear-gradient(90deg, rgba(251, 191, 36, 0.45), transparent);
       }
       .manhwa-gutter {
         height: 14px;
@@ -149,36 +157,16 @@
         height: 22px;
       }
       .script-line-nick {
-        background: rgba(0, 229, 153, 0.09);
-        border: 1px solid rgba(0, 229, 153, 0.3);
-        border-left: 3px solid #00E599;
-        border-radius: 0.25rem 0.9rem 0.9rem 0.9rem;
         padding: 0.625rem 0.75rem;
         margin-right: 0.75rem;
       }
       .script-line-bex {
-        background: rgba(251, 191, 36, 0.09);
-        border: 1px solid rgba(251, 191, 36, 0.3);
-        border-right: 3px solid #FBBF24;
-        border-radius: 0.9rem 0.25rem 0.9rem 0.9rem;
         padding: 0.625rem 0.75rem;
         margin-left: 0.75rem;
       }
       .script-line-stage {
-        background: rgba(15, 19, 24, 0.9);
-        border: 1px dashed rgba(148, 163, 184, 0.35);
-        border-radius: 0.5rem;
         padding: 0.5rem 0.65rem;
         font-size: 11px;
-        color: #94A3B8;
-      }
-      .script-speaker-nick {
-        color: #00E599;
-        font-weight: 800;
-      }
-      .script-speaker-bex {
-        color: #FBBF24;
-        font-weight: 800;
       }
       .dict-filter-btn[data-dict-cat="ALL"] {
         grid-column: span 2 / span 2;
@@ -192,10 +180,6 @@
         padding-right: 0.5rem;
         font-size: 11px;
         line-height: 1.25;
-      }
-      .dispatch-select-btn {
-        text-align: left;
-        width: 100%;
       }
       .motto-pill {
         text-align: center;
@@ -253,8 +237,8 @@
         <button type="button" data-nav="treasury" class="nav-trigger cursor-pointer px-1.5 2xl:px-2.5 py-2 rounded-lg border border-transparent text-slate-300 hover:text-mint-400 hover:bg-mint-400/10 hover:border-mint-400/45 hover:-translate-y-0.5 whitespace-nowrap transition-all">
           /treasury
         </button>
-        <button type="button" data-nav="the-blueprint" class="nav-trigger cursor-pointer px-1.5 2xl:px-2.5 py-2 rounded-lg border border-transparent text-slate-300 hover:text-mint-400 hover:bg-mint-400/10 hover:border-mint-400/45 hover:-translate-y-0.5 whitespace-nowrap transition-all">
-          /the-blueprint
+        <button type="button" data-nav="blueprint" class="nav-trigger cursor-pointer px-1.5 2xl:px-2.5 py-2 rounded-lg border border-transparent text-slate-300 hover:text-mint-400 hover:bg-mint-400/10 hover:border-mint-400/45 hover:-translate-y-0.5 whitespace-nowrap transition-all">
+          /blueprint
         </button>
         <button type="button" data-nav="milk-beans" class="nav-trigger cursor-pointer px-1.5 2xl:px-2.5 py-2 rounded-lg border border-transparent text-slate-300 hover:text-mint-400 hover:bg-mint-400/10 hover:border-mint-400/45 hover:-translate-y-0.5 whitespace-nowrap transition-all">
           /milk-&amp;-beans
@@ -262,8 +246,8 @@
         <button type="button" data-nav="manifesto" class="nav-trigger cursor-pointer px-1.5 2xl:px-2.5 py-2 rounded-lg border border-transparent text-slate-300 hover:text-mint-400 hover:bg-mint-400/10 hover:border-mint-400/45 hover:-translate-y-0.5 whitespace-nowrap transition-all">
           /manifesto
         </button>
-        <button type="button" data-nav="the-assembly" class="nav-trigger cursor-pointer px-1.5 2xl:px-2.5 py-2 rounded-lg border border-transparent text-slate-300 hover:text-mint-400 hover:bg-mint-400/10 hover:border-mint-400/45 hover:-translate-y-0.5 whitespace-nowrap transition-all">
-          /the-assembly
+        <button type="button" data-nav="assembly" class="nav-trigger cursor-pointer px-1.5 2xl:px-2.5 py-2 rounded-lg border border-transparent text-slate-300 hover:text-mint-400 hover:bg-mint-400/10 hover:border-mint-400/45 hover:-translate-y-0.5 whitespace-nowrap transition-all">
+          /assembly
         </button>
         <button type="button" data-nav="accord" class="nav-trigger cursor-pointer px-1.5 2xl:px-2.5 py-2 rounded-lg border border-transparent text-slate-300 hover:text-mint-400 hover:bg-mint-400/10 hover:border-mint-400/45 hover:-translate-y-0.5 whitespace-nowrap transition-all">
           /accord
@@ -291,12 +275,12 @@
 
     <!-- Mobile / Tablet Navigation Drawer -->
     <div id="mobile-menu" class="hidden xl:hidden bg-charcoal-900 border-b border-charcoal-800 px-3 sm:px-4 pt-2 pb-3 space-y-1 font-mono text-xs max-h-[calc(100vh-3.5rem)] overflow-y-auto">
-      <button type="button" data-nav="home" class="nav-trigger w-full text-left px-3 py-2 md:py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block route-tab-active">/home — Overview &amp; Flagship Hook</button>
+      <button type="button" data-nav="home" class="nav-trigger w-full text-left px-3 py-2 md:py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block route-tab-active">/home — Our Flagship Message</button>
       <button type="button" data-nav="treasury" class="nav-trigger w-full text-left px-3 py-2 md:py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/treasury — Live Dividend Holdings</button>
-      <button type="button" data-nav="the-blueprint" class="nav-trigger w-full text-left px-3 py-2 md:py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/the-blueprint — Ghost Money, Calculator &amp; Setup</button>
+      <button type="button" data-nav="blueprint" class="nav-trigger w-full text-left px-3 py-2 md:py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/blueprint — Ghost Money, Calculator &amp; Setup</button>
       <button type="button" data-nav="milk-beans" class="nav-trigger w-full text-left px-3 py-2 md:py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/milk-&amp;-beans — Milk the Cow &amp; Grow Magic Beans</button>
       <button type="button" data-nav="manifesto" class="nav-trigger w-full text-left px-3 py-2 md:py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/manifesto — Why We Exist</button>
-      <button type="button" data-nav="the-assembly" class="nav-trigger w-full text-left px-3 py-2 md:py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/the-assembly — Citizen Community &amp; Payouts</button>
+      <button type="button" data-nav="assembly" class="nav-trigger w-full text-left px-3 py-2 md:py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/assembly — Citizen Community &amp; Payouts</button>
       <button type="button" data-nav="accord" class="nav-trigger w-full text-left px-3 py-2 md:py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/accord — The We Accord Newsletters</button>
       <button type="button" data-nav="show-tell" class="nav-trigger w-full text-left px-3 py-2 md:py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/show-&amp;-tell — Cartoon Show, Podcast &amp; Scripts</button>
       <button type="button" data-nav="the-mint" class="nav-trigger w-full text-left px-3 py-2 md:py-2.5 rounded-lg border border-transparent text-slate-200 hover:bg-charcoal-800 transition-all block">/the-mint — Official Merch, Nifts &amp; Perks</button>
@@ -311,33 +295,34 @@
       <!-- Hero Banner -->
       <div class="relative bg-grid-pattern border-b border-charcoal-800 overflow-hidden">
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-12">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 md:gap-10 items-center">
-            <div class="lg:col-span-7 space-y-4 md:space-y-6">
-              <div class="md:hidden manhwa-caption !mb-0">PANEL 01 // JOIN THE REPUBLIC</div>
-              <!-- Hero Dragon Crest + Headline Lockup -->
-              <div class="flex flex-row items-center gap-3.5 md:gap-5">
-                <div class="relative shrink-0 self-center sm:self-start">
-                  <div class="absolute -inset-1.5 rounded-3xl bg-mint-400/20 blur-xl pointer-events-none"></div>
-                  <img src="./republicofwe-dragon-logo.png" alt="Republic of We Dragon Crest" decoding="async" class="relative w-16 h-16 md:w-28 md:h-28 lg:w-32 lg:h-32 rounded-2xl object-contain bg-charcoal-900/95 p-1.5 border border-mint-400/60 mint-glow" />
-                </div>
-                <div class="space-y-1.5 md:space-y-2.5 min-w-0">
-                  <div class="inline-flex items-center gap-1.5 md:gap-2 px-2 md:px-3 py-0.5 md:py-1 rounded-full bg-mint-400/10 border border-mint-400/30 text-mint-400 font-mono text-[9.5px] sm:text-[11px] md:text-xs font-semibold">
-                    <span class="w-1.5 h-1.5 rounded-full bg-mint-400 animate-pulse shrink-0"></span>
-                    <span>PASSIVE INCOME FOR THE PEOPLE • MONTHLY ACCORD</span>
+          <div class="flex flex-col gap-4 lg:grid lg:grid-cols-12 lg:gap-10 lg:items-center">
+            <div class="contents lg:block lg:col-span-7 lg:space-y-6">
+              <div class="order-1 lg:order-none space-y-4 md:space-y-6">
+                <!-- Hero Dragon Crest + Headline Lockup -->
+                <div class="flex flex-row items-center gap-3.5 md:gap-5">
+                  <div class="relative shrink-0 self-center sm:self-start">
+                    <div class="absolute -inset-1.5 rounded-3xl bg-mint-400/20 blur-xl pointer-events-none"></div>
+                    <img src="./republicofwe-dragon-logo.png" alt="Republic of We Dragon Crest" decoding="async" class="relative w-16 h-16 md:w-28 md:h-28 lg:w-32 lg:h-32 rounded-2xl object-contain bg-charcoal-900/95 p-1.5 border border-mint-400/60 mint-glow" />
                   </div>
-                  <h1 class="text-[1.7rem] leading-[1.08] sm:text-5xl lg:text-[3.35rem] font-black tracking-tight text-white md:leading-[1.06]">
-                    Join the Republic.<br />
-                    <span class="text-mint-400">Retire the hustle.</span>
-                  </h1>
+                  <div class="space-y-1.5 md:space-y-2.5 min-w-0">
+                    <div class="inline-flex items-center gap-1.5 md:gap-2 px-2 md:px-3 py-0.5 md:py-1 rounded-full bg-mint-400/10 border border-mint-400/30 text-mint-400 font-mono text-[9.5px] sm:text-[11px] md:text-xs font-semibold">
+                      <span class="w-1.5 h-1.5 rounded-full bg-mint-400 animate-pulse shrink-0"></span>
+                      <span>PASSIVE INCOME FOR THE PEOPLE • MONTHLY ACCORD</span>
+                    </div>
+                    <h1 class="text-[1.7rem] leading-[1.08] sm:text-5xl lg:text-[3.35rem] font-black tracking-tight text-white md:leading-[1.06]">
+                      Join the Republic.<br />
+                      <span class="text-mint-400">Retire the hustle.</span>
+                    </h1>
+                  </div>
                 </div>
+
+                <p class="text-sm sm:text-lg md:text-xl text-slate-300 max-w-2xl leading-relaxed">
+                  Breaking down financial barriers so everyday people can build automated, stress-free cashflow. Let your money do the heavy lifting—with <strong class="text-white">zero suits, zero gatekeepers, and zero <button type="button" data-dict-egg="confusing legalese" class="font-bold text-white hover:text-mint-400 transition-colors cursor-pointer" title="Psst… curious?">confusing legalese</button>.</strong>
+                </p>
               </div>
 
-              <p class="text-sm sm:text-lg md:text-xl text-slate-300 max-w-2xl leading-relaxed">
-                Breaking down financial barriers so everyday people can build automated, stress-free cashflow. Let your money do the heavy lifting—with <strong class="text-white">zero suits, zero gatekeepers, and zero <button type="button" data-dict-egg="confusing legalese" class="font-bold text-white hover:text-mint-400 transition-colors cursor-pointer" title="Psst… curious?">confusing legalese</button>.</strong>
-              </p>
-
               <!-- Auto-Cycling Republic Creed Card (Click Anywhere to Join the Republic) -->
-              <button type="button" id="motto-join-card" class="group w-full max-w-xl text-left block bg-charcoal-900/90 border border-charcoal-700 hover:border-mint-400/60 mint-border-glow manhwa-panel rounded-xl p-3.5 md:p-4 cursor-pointer focus:outline-none focus:border-mint-400 transition-all">
+              <button type="button" id="motto-join-card" class="order-4 lg:order-none group w-full max-w-xl text-left block bg-charcoal-900/90 border border-charcoal-700 hover:border-mint-400/60 mint-border-glow manhwa-panel rounded-xl p-3.5 md:p-4 cursor-pointer focus:outline-none focus:border-mint-400 transition-all">
                 <div class="flex items-center justify-between text-xs font-mono text-slate-400 mb-1.5">
                   <span class="text-mint-400/90 uppercase tracking-wider font-semibold">The Republic Creeds</span>
                   <span id="motto-index-label" class="text-amber-300 font-bold">1 / 3</span>
@@ -357,7 +342,7 @@
                 </div>
               </button>
 
-              <div class="space-y-3 pt-1 md:pt-2">
+              <div class="order-2 lg:order-none space-y-2.5 md:space-y-3 pt-1 md:pt-2">
                 <div class="grid grid-cols-1 md:flex md:flex-wrap md:items-center gap-2.5 md:gap-4">
                   <button type="button" id="hero-join-btn" class="cursor-pointer px-6 py-3 md:py-3.5 rounded-xl bg-mint-400 hover:bg-mint-300 hover:-translate-y-0.5 text-charcoal-950 font-mono font-extrabold text-sm sm:text-base mint-glow transition-all text-center">
                     [ Join the Republic ]
@@ -368,16 +353,15 @@
                 </div>
                 <div class="inline-flex items-center gap-2 text-xs font-mono text-slate-300">
                   <span class="w-1.5 h-1.5 rounded-full bg-mint-400" aria-hidden="true"></span>
-                  <span><strong class="text-mint-400">100% Free Forever</strong> — Zero Paywalls or Subscriptions</span>
+                  <span><strong class="text-mint-400">Core Education 100% Free Forever</strong> — Zero Paywalls</span>
                 </div>
               </div>
             </div>
 
             <!-- Flagship First Content Hook + THE WE ACCORD Card -->
-            <div class="lg:col-span-5 space-y-4 md:space-y-5">
+            <div class="contents lg:block lg:col-span-5 lg:space-y-5">
               <!-- Flagship Hook Card from Page 4 of Notes -->
-              <div class="bg-charcoal-900 border border-mint-400/40 manhwa-panel-mint rounded-2xl p-4 md:p-6 shadow-2xl relative overflow-hidden">
-                <div class="md:hidden manhwa-caption">PANEL 02 // FLAGSHIP DISPATCH #00</div>
+              <div class="order-3 lg:order-none bg-charcoal-900 border border-mint-400/40 manhwa-panel-mint rounded-2xl p-4 md:p-6 shadow-2xl relative overflow-hidden">
                 <div class="flex items-center justify-between gap-2 mb-3">
                   <span class="px-2.5 py-0.5 rounded bg-mint-400/15 border border-mint-400/35 text-mint-400 font-mono font-bold text-[11px] uppercase">Flagship Dispatch #00</span>
                   <span class="font-mono text-xs text-slate-400">5 min read + Audio</span>
@@ -399,8 +383,7 @@
               </div>
 
               <!-- THE WE ACCORD Box from Page 5 of Notes -->
-              <div class="bg-charcoal-900 border border-charcoal-700 manhwa-panel-gold rounded-2xl p-4 md:p-6">
-                <div class="md:hidden manhwa-caption manhwa-caption-gold">PANEL 03 // THE WE ACCORD</div>
+              <div class="order-5 lg:order-none bg-charcoal-900 border border-charcoal-700 manhwa-panel-gold rounded-2xl p-4 md:p-6">
                 <div class="text-xs font-mono text-mint-400 uppercase tracking-wider mb-1">Official Newsletter</div>
                 <h3 class="text-2xl sm:text-3xl font-black tracking-tight text-white uppercase">THE WE ACCORD</h3>
                 <p class="text-sm sm:text-base font-bold text-slate-200 mt-1">
@@ -424,7 +407,6 @@
 
       <!-- 4 Pillars Architecture Grid (Direct from Handwritten Notes Pages 2 & 3) -->
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-14">
-        <div class="md:hidden manhwa-caption">PANEL 04 // FOUR PILLARS</div>
         <div class="mb-5 md:mb-8">
           <div class="text-xs font-mono text-mint-400 uppercase tracking-widest mb-1">Built for Main Street</div>
           <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Four Pillars of the Republic</h2>
@@ -452,11 +434,11 @@
             </span>
           </div>
 
-          <!-- Pillar 2: /the-blueprint -->
-          <div role="button" tabindex="0" data-nav="the-blueprint" class="nav-trigger group cursor-pointer bg-charcoal-900 border border-charcoal-800 manhwa-panel rounded-2xl p-4 md:p-6 flex flex-col justify-between mint-border-glow hover:-translate-y-0.5 focus:outline-none focus:border-mint-400 transition-all">
+          <!-- Pillar 2: /blueprint -->
+          <div role="button" tabindex="0" data-nav="blueprint" class="nav-trigger group cursor-pointer bg-charcoal-900 border border-charcoal-800 manhwa-panel rounded-2xl p-4 md:p-6 flex flex-col justify-between mint-border-glow hover:-translate-y-0.5 focus:outline-none focus:border-mint-400 transition-all">
             <div>
               <div class="flex items-center justify-between mb-3 md:mb-4">
-                <span class="font-mono font-bold text-sm text-mint-400 bg-mint-400/10 px-2.5 py-1 rounded">/the-blueprint</span>
+                <span class="font-mono font-bold text-sm text-mint-400 bg-mint-400/10 px-2.5 py-1 rounded">/blueprint</span>
                 <span class="w-10 h-10 rounded-xl bg-amber-400/10 border border-amber-400/35 group-hover:bg-amber-400/20 flex items-center justify-center text-amber-300 transition-all" aria-hidden="true">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-9m0 0c0-4.5 3.5-7.5 8-7.5 0 4.5-3 7.5-8 7.5zm0 0c0-3.5-2.5-6-7-6 0 3.5 2.5 6 7 6z"/>
@@ -469,7 +451,7 @@
               </p>
             </div>
             <span class="mt-4 md:mt-6 block text-center w-full py-2.5 rounded-lg bg-charcoal-800 group-hover:bg-mint-400 group-hover:text-charcoal-950 text-mint-400 font-mono font-semibold text-xs transition-all">
-              Launch /the-blueprint →
+              Launch /blueprint →
             </span>
           </div>
 
@@ -523,7 +505,6 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-12 space-y-5 md:space-y-8">
         <!-- Full-Width Stacked Header (Matching /milk-&-beans Layout) -->
         <div class="border-b border-charcoal-800 pb-5 md:pb-6 space-y-3.5 md:space-y-4">
-          <div class="md:hidden manhwa-caption !mb-1">PANEL 01 // LIVE TFSA LEDGER</div>
           <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs">
             <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/treasury</span>
             <span class="text-slate-400 tracking-wide">REAL-WORLD SEED PORTFOLIO • UPDATED MONTHLY</span>
@@ -532,7 +513,7 @@
             The Republic Treasury
           </h1>
           <p class="text-slate-300 text-sm sm:text-base max-w-4xl leading-relaxed">
-            A transparent, ground-level look at the real dividend stocks funding the Republic—built brick by brick so you can watch our Dividend Farm grow from the very beginning.
+            A transparent, ground-level look at the <strong class="text-white">REAL STOCKS</strong> funding the Republic—built brick by brick so you can watch our Dividend Farm grow from the very beginning!
           </p>
           <div class="pt-1">
             <div class="inline-flex w-full justify-center md:w-auto items-center gap-2 md:gap-2.5 px-3 md:px-4 py-2 rounded-xl bg-amber-400/15 border border-amber-400/50 text-amber-300 font-mono text-[11px] sm:text-xs md:text-sm font-extrabold tracking-wide shadow-[0_0_22px_-6px_rgba(251,191,36,0.35)]">
@@ -551,7 +532,6 @@
         <!-- Ground-Zero Transparency Charter Banner (Clicking Any Stage Updates the Main Left Box Directly) -->
         <div id="treasury-stage-banner" class="bg-charcoal-900 border-l-4 border-mint-400 border border-charcoal-800 manhwa-panel-mint rounded-2xl p-4 md:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4 md:gap-6 transition-all duration-300">
           <div class="space-y-2.5 max-w-3xl min-h-0 md:min-h-[120px] flex flex-col justify-center">
-            <div class="md:hidden manhwa-caption !mb-0">PANEL 02 // GROWTH ROADMAP</div>
             <div class="inline-flex items-center gap-2 font-mono text-xs text-mint-400 font-bold uppercase">
               <span id="treasury-stage-dot" class="w-2.5 h-2.5 rounded-full bg-amber-400 shadow-[0_0_10px_rgba(251,191,36,0.95)] animate-pulse" aria-hidden="true"></span>
               <span id="treasury-stage-kicker">PHASE 1: BUILDING IN PUBLIC FROM SCRATCH</span>
@@ -626,7 +606,6 @@
         <!-- Holdings Table + Allocation Chart -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 md:gap-6 items-start">
           <div id="active-positions-card" class="lg:col-span-8 bg-charcoal-900 border border-charcoal-800 manhwa-panel rounded-2xl overflow-hidden transition-all duration-300">
-            <div class="md:hidden manhwa-caption px-3.5 pt-3.5 !mb-0">PANEL 03 // ACTIVE POSITIONS</div>
             <div class="px-4 md:px-5 py-3.5 md:py-4 border-b border-charcoal-800 flex flex-wrap items-center justify-between gap-2">
               <h2 class="font-bold text-white text-sm md:text-base">Active Republic Positions (Dec 3, 2026 TFSA + Dry Powder)</h2>
               <span class="text-[11px] md:text-xs font-mono text-slate-400">USD converted at 1.4270 CAD • <span class="hidden md:inline">Click</span><span class="md:hidden">Tap</span> any row or chart slice</span>
@@ -674,7 +653,6 @@
           <div class="lg:col-span-4 space-y-5">
             <div id="holding-detail-card" class="bg-charcoal-900 border border-mint-400/40 manhwa-panel-mint rounded-2xl p-4 md:p-5 transition-all duration-300 grid">
               <div id="holding-detail-active" class="col-start-1 row-start-1 min-w-0">
-                <div class="md:hidden manhwa-caption">PANEL 04 // HOLDING THESIS</div>
                 <div class="text-xs font-mono text-mint-400 uppercase">Selected Treasury Thesis</div>
                 <h3 id="detail-name" class="text-xl font-bold text-white mt-1">Freehold Royalties Ltd. (FRU.TO)</h3>
                 <div id="detail-shares" class="text-xs font-mono font-semibold text-mint-400/90 mt-0.5">9 shares • C$16.82 avg</div>
@@ -689,7 +667,6 @@
             </div>
 
             <div id="treasury-chart-card" class="bg-charcoal-900 border border-charcoal-800 manhwa-panel rounded-2xl p-4 md:p-5 transition-all duration-300">
-              <div class="md:hidden manhwa-caption manhwa-caption-gold">PANEL 05 // WEIGHT BREAKDOWN</div>
               <div class="flex items-center justify-between gap-2 mb-3">
                 <h3 class="text-sm font-mono font-bold text-slate-200 uppercase">Treasury Weight Breakdown</h3>
               </div>
@@ -709,14 +686,13 @@
       </div>
     </section>
 
-    <!-- ==================== VIEW 3: /the-blueprint ==================== -->
-    <section id="view-the-blueprint" class="route-view hidden">
+    <!-- ==================== VIEW 3: /blueprint ==================== -->
+    <section id="view-blueprint" class="route-view hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-12 space-y-6 md:space-y-10">
         <div class="border-b border-charcoal-800 pb-5 md:pb-6 flex flex-col lg:flex-row lg:items-end justify-between gap-4">
           <div>
-            <div class="md:hidden manhwa-caption">PANEL 01 // DIVIDEND BLUEPRINT</div>
             <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs mb-2.5">
-              <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/the-blueprint</span>
+              <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/blueprint</span>
               <span class="text-slate-400 tracking-wide">JARGON-FREE WALKTHROUGH &amp; DIVIDEND FARM</span>
             </div>
             <h1 class="text-3xl sm:text-4xl font-black text-white">The Hands-Off Dividend Farm</h1>
@@ -740,7 +716,6 @@
 
         <!-- Step 0: The Pocket Liberation (Interactive Ghost Money Finder from First Brainstorm) -->
         <div id="blueprint-ghost-money" class="scroll-mt-20 bg-charcoal-900 border border-mint-400/40 manhwa-panel-mint rounded-2xl p-4 sm:p-6 md:p-8 space-y-5 md:space-y-6 transition-all duration-300">
-          <div class="md:hidden manhwa-caption !mb-0">PANEL 02 // GHOST MONEY RAID</div>
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-charcoal-800 pb-5">
             <div>
               <button type="button" data-dispatch-idx="1" class="px-2.5 py-0.5 rounded bg-mint-400/15 hover:bg-mint-400/25 border border-mint-400/40 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow text-mint-400 font-mono font-bold text-xs uppercase transition-all cursor-pointer">Dispatch #101: The Pocket Liberation →</button>
@@ -797,7 +772,6 @@
         <!-- 4-Step Jargon-Free Walkthrough -->
         <div id="blueprint-walkthrough" class="scroll-mt-20 rounded-2xl border border-transparent p-1 -m-1 space-y-4 transition-all duration-300">
           <div>
-            <div class="md:hidden manhwa-caption">PANEL 03 // 4-STEP SETUP</div>
             <span class="text-xs font-mono text-mint-400 uppercase font-bold">4-Step Setup Checklist</span>
             <h2 class="text-xl sm:text-2xl font-extrabold text-white mt-0.5">How to Set Up Your Dividend Farm</h2>
           </div>
@@ -863,7 +837,6 @@
 
         <!-- Interactive Dividend Farm Simulator -->
         <div id="blueprint-calculator" class="scroll-mt-20 bg-charcoal-900 border border-charcoal-800 manhwa-panel-gold rounded-2xl p-4 sm:p-6 md:p-8 transition-all duration-300">
-          <div class="md:hidden manhwa-caption manhwa-caption-gold">PANEL 04 // COMPOUNDING SIMULATOR</div>
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 md:gap-8 items-center">
             <div class="lg:col-span-5 space-y-5">
               <div>
@@ -945,7 +918,6 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-12 space-y-5 md:space-y-8">
         <!-- Full-Width Un-Smooshed Header -->
         <div class="border-b border-charcoal-800 pb-5 md:pb-6 space-y-3.5 md:space-y-4">
-          <div class="md:hidden manhwa-caption !mb-1">PANEL 01 // STRATEGY ENGINE</div>
           <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs">
             <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/milk-&amp;-beans</span>
             <span class="text-slate-400 tracking-wide">CORE ENGINE • SEASON 2 ARC (<button type="button" data-ep-idx="11" class="text-mint-400 hover:text-mint-300 underline decoration-mint-400/50 hover:decoration-mint-300 underline-offset-2 font-semibold transition-colors cursor-pointer">EPISODES 12–15</button>)</span>
@@ -960,7 +932,7 @@
             <button type="button" data-nav="treasury" class="nav-trigger cursor-pointer px-4 py-2.5 rounded-lg bg-mint-400/15 hover:bg-mint-400 hover:text-charcoal-950 text-mint-400 border border-mint-400/40 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow font-mono font-bold text-xs transition-all text-center">
               See Cows &amp; Beans in /treasury →
             </button>
-            <button type="button" data-nav="the-blueprint" data-scroll-target="blueprint-calculator" class="nav-trigger cursor-pointer px-4 py-2.5 rounded-lg bg-charcoal-800 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 mint-border-glow text-slate-200 border border-charcoal-700 font-mono font-bold text-xs transition-all text-center">
+            <button type="button" data-nav="blueprint" data-scroll-target="blueprint-calculator" class="nav-trigger cursor-pointer px-4 py-2.5 rounded-lg bg-charcoal-800 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 mint-border-glow text-slate-200 border border-charcoal-700 font-mono font-bold text-xs transition-all text-center">
               Open Dividend Calculator →
             </button>
             <button type="button" data-nav="show-tell" data-ep-idx="11" class="nav-trigger cursor-pointer px-4 py-2.5 rounded-lg bg-amber-400/15 hover:bg-amber-400/25 hover:border-amber-400 hover:-translate-y-0.5 gold-border-glow text-amber-300 border border-amber-400/35 font-mono font-bold text-xs transition-all text-center">
@@ -972,7 +944,6 @@
         <div id="strategy-milk-beans" class="bg-charcoal-900 border border-mint-400/40 manhwa-panel-mint rounded-2xl p-4 sm:p-6 md:p-8 space-y-5 md:space-y-7">
           <!-- Visual 4-Stage Cycle Flowchart (Proportional 1fr Nodes + Compact Arrows) -->
           <div class="bg-charcoal-950/90 border border-charcoal-800 rounded-2xl p-4 sm:p-6 space-y-4 sm:space-y-5">
-            <div class="md:hidden manhwa-caption !mb-0">PANEL 02 // THE 4-STAGE ENGINE</div>
             <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-slate-400 uppercase tracking-wider">
               <span class="text-mint-400 font-bold">HOW THE DIVIDEND FARM FEEDS ITSELF</span>
               <span>CORE PRINCIPAL STAYS PROTECTED</span>
@@ -1097,9 +1068,9 @@
                 <span class="text-[11px] text-mint-400 font-bold whitespace-nowrap">02 // MAGIC BEANS</span>
                 <span class="px-2 py-0.5 rounded bg-charcoal-900 border border-charcoal-700 text-slate-400 text-[10px] font-bold uppercase tracking-wider whitespace-nowrap shrink-0">DRIP OFF</span>
               </div>
-              <h3 class="text-base font-bold text-white">Undervalued Upside</h3>
+              <h3 class="text-base font-bold text-white">Clearance-Rack Gems</h3>
               <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Pool monthly milk as cash (Auto-DRIP OFF), then plant it into deeply undervalued bargains—like <strong>ARG.TO</strong>, <strong>DR.TO</strong>, and <strong>SNDL at 0.49x Book Value</strong>—without risking core paychecks.
+                Pool monthly milk as cash (Auto-DRIP OFF), then plant it into deeply undervalued bargains—like <strong>ARG.TO</strong>, <strong>DR.TO</strong>, and <strong>SNDL at 0.49x Book Value</strong>—without risking our rent money!
               </p>
             </div>
 
@@ -1152,7 +1123,6 @@
     <section id="view-manifesto" class="route-view hidden">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-10 space-y-5 md:space-y-6">
         <div class="border-b border-charcoal-800 pb-5 space-y-2.5">
-          <div class="md:hidden manhwa-caption !mb-1">PANEL 01 // FOUNDING DECLARATION</div>
           <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 font-mono text-xs">
             <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/manifesto</span>
             <span class="text-slate-400 tracking-wide">FOUNDING DECLARATION OF THE REPUBLIC OF WE</span>
@@ -1162,7 +1132,7 @@
           </h1>
         </div>
 
-        <!-- Direct Verbatim Pillars (3 Clickable Cards Linking Directly to /show-&-tell, /milk-&-beans, and /the-blueprint) -->
+        <!-- Direct Verbatim Pillars (3 Clickable Cards Linking Directly to /show-&-tell, /milk-&-beans, and /blueprint) -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
           <button type="button" data-nav="show-tell" class="nav-trigger group text-left bg-charcoal-900 border-t-4 border-mint-400 border border-charcoal-800 hover:border-mint-400/60 mint-border-glow manhwa-panel-mint hover:-translate-y-0.5 rounded-2xl p-4 md:p-5 flex flex-col justify-between gap-3 transition-all">
             <div class="space-y-3">
@@ -1194,13 +1164,13 @@
             </div>
           </button>
 
-          <button type="button" data-nav="the-blueprint" class="nav-trigger group text-left bg-charcoal-900 border-t-4 border-mint-400 border border-charcoal-800 hover:border-mint-400/60 mint-border-glow manhwa-panel-mint hover:-translate-y-0.5 rounded-2xl p-4 md:p-5 flex flex-col justify-between gap-3 transition-all">
+          <button type="button" data-nav="blueprint" class="nav-trigger group text-left bg-charcoal-900 border-t-4 border-mint-400 border border-charcoal-800 hover:border-mint-400/60 mint-border-glow manhwa-panel-mint hover:-translate-y-0.5 rounded-2xl p-4 md:p-5 flex flex-col justify-between gap-3 transition-all">
             <div class="space-y-3">
               <div class="flex items-center justify-between gap-2">
                 <div class="w-10 h-10 rounded-xl bg-mint-400/10 border border-mint-400/30 group-hover:bg-mint-400/20 flex items-center justify-center text-mint-400 shrink-0 transition-all" aria-hidden="true">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
                 </div>
-                <span class="font-mono text-[11px] text-mint-400 font-semibold group-hover:translate-x-0.5 transition-transform">/the-blueprint →</span>
+                <span class="font-mono text-[11px] text-mint-400 font-semibold group-hover:translate-x-0.5 transition-transform">/blueprint →</span>
               </div>
               <p class="text-base sm:text-lg text-slate-200 leading-snug">
                 <strong class="text-white group-hover:text-mint-400 transition-colors font-black underline decoration-mint-400 decoration-2 underline-offset-4 block mb-1">The goal?</strong>
@@ -1212,13 +1182,12 @@
 
         <!-- Expanded Narrative Grounded in Notes + Klarman Script -->
         <div class="bg-charcoal-900 border border-charcoal-800 manhwa-panel rounded-2xl p-4 sm:p-6 md:p-8 space-y-4 text-slate-300 leading-relaxed">
-          <div class="md:hidden manhwa-caption !mb-1">PANEL 02 // WHY WE EXIST</div>
           <h2 class="text-xl font-bold text-white">The Mission of the Republic</h2>
           <p>
             For decades, <strong class="text-white">Wall Street has operated like an interplanetary casino</strong>—charging everyday people up-front fees and commissions every time the roulette wheel spins, <strong class="text-white">while hiding simple cash-flow truths behind $3,000 out-of-print books and acronyms like <button type="button" data-dict-egg="EBITDA" data-dict-term="EBITDA" class="font-bold text-white hover:text-mint-400 transition-colors cursor-pointer" title="Wait… what even IS EBITDA?">EBITDA</button>.</strong>
           </p>
           <p>
-            We built the <strong class="text-white">Republic of We</strong>—a parent holding company, comedy-infused book-analysis podcast hosted by <strong class="text-white">Nick Gold</strong> and <strong class="text-white">Barnaby (Bex) Vance</strong>, and <strong class="text-white">The We Accord</strong> newsletter—to tear down those barriers.
+            We built the <strong class="text-white">Republic of We</strong>—a parent holding company, comedy-infused book-analysis podcast/cartoon hosted by <strong class="text-white">Nick Gold</strong> and <strong class="text-white">Barnaby (Bex) Vance</strong>, and <strong class="text-white">The We Accord</strong> newsletter—to tear down those barriers.
           </p>
           <blockquote class="border-l-2 border-amber-400 pl-4 italic text-white my-4">
             "First rule of Value Club: Don't lose money. Second rule of Value Club: Never forget Rule Number One."
@@ -1228,7 +1197,7 @@
           <div class="pt-4 border-t border-charcoal-800">
             <h3 class="text-sm font-mono font-bold text-mint-400 uppercase tracking-wider mb-3">What The We Accord Delivers Every Month</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
-              <button type="button" data-nav="the-blueprint" data-scroll-target="blueprint-ghost-money" class="nav-trigger group text-left p-4 rounded-xl bg-charcoal-950 border border-charcoal-800 hover:border-mint-400/60 mint-border-glow transition-all flex items-start justify-between gap-3">
+              <button type="button" data-nav="blueprint" data-scroll-target="blueprint-ghost-money" class="nav-trigger group text-left p-4 rounded-xl bg-charcoal-950 border border-charcoal-800 hover:border-mint-400/60 mint-border-glow transition-all flex items-start justify-between gap-3">
                 <div>
                   <strong class="text-white group-hover:text-mint-400 transition-colors block">Monthly Payout Blueprints</strong>
                   <span class="text-slate-400 text-xs block mt-0.5">Safe, cash-flowing dividend assets that pay you to own them.</span>
@@ -1242,7 +1211,7 @@
                 </div>
                 <span class="font-mono text-xs text-mint-400 shrink-0 mt-0.5 group-hover:translate-x-0.5 transition-transform">→</span>
               </button>
-              <button type="button" data-nav="the-blueprint" data-scroll-target="blueprint-calculator" class="nav-trigger group text-left p-4 rounded-xl bg-charcoal-950 border border-charcoal-800 hover:border-mint-400/60 mint-border-glow transition-all flex items-start justify-between gap-3">
+              <button type="button" data-nav="blueprint" data-scroll-target="blueprint-calculator" class="nav-trigger group text-left p-4 rounded-xl bg-charcoal-950 border border-charcoal-800 hover:border-mint-400/60 mint-border-glow transition-all flex items-start justify-between gap-3">
                 <div>
                   <strong class="text-white group-hover:text-mint-400 transition-colors block">No Gatekeepers</strong>
                   <span class="text-slate-400 text-xs block mt-0.5">The exact tools you need to bypass 2% bank advisors and high fees.</span>
@@ -1274,14 +1243,13 @@
       </div>
     </section>
 
-    <!-- ==================== VIEW 5: /the-assembly ==================== -->
-    <section id="view-the-assembly" class="route-view hidden">
+    <!-- ==================== VIEW 5: /assembly ==================== -->
+    <section id="view-assembly" class="route-view hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-12 space-y-6 md:space-y-10">
         <div class="border-b border-charcoal-800 pb-5 md:pb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
-            <div class="md:hidden manhwa-caption !mb-1">PANEL 01 // CITIZEN ASSEMBLY</div>
             <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs mb-2.5">
-              <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/the-assembly</span>
+              <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/assembly</span>
               <span class="text-slate-400 tracking-wide">CITIZEN MESSAGE BOARD &amp; MILESTONE WALL</span>
             </div>
             <h1 class="text-3xl sm:text-4xl font-black text-white">The Citizen Assembly</h1>
@@ -1298,7 +1266,6 @@
           <!-- Left: Live Citizen Milestone Feed + Post Form -->
           <div class="lg:col-span-7 space-y-5 md:space-y-6">
             <div class="bg-charcoal-900 border border-charcoal-800 manhwa-panel-mint rounded-2xl p-4 md:p-5">
-              <div class="md:hidden manhwa-caption">PANEL 01 // POST A MILESTONE</div>
               <h2 class="text-base font-bold text-white mb-3">Share a Payout Milestone or Cash-Flow Strategy</h2>
               <form id="assembly-post-form" class="space-y-3">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -1319,7 +1286,7 @@
                     Auto-Civility Filter Active (Blocks profanity, hate speech &amp; spam)
                   </span>
                   <button type="submit" class="w-full md:w-auto px-4 py-2.5 md:py-2 rounded-lg bg-mint-400 hover:bg-mint-300 text-charcoal-950 font-mono font-bold text-xs transition-all">
-                    Post to /the-assembly
+                    Post to /assembly
                   </button>
                 </div>
                 <div id="assembly-filter-alert" class="hidden p-3 rounded-lg bg-red-950/70 border border-red-500/50 text-red-200 text-xs font-mono"></div>
@@ -1334,7 +1301,6 @@
           <!-- Right: Verified Official Republic Directory (From User's Completed Checklist) -->
           <div class="lg:col-span-5 space-y-5">
             <div class="bg-charcoal-900 border border-charcoal-800 manhwa-panel rounded-2xl p-4 md:p-6">
-              <div class="md:hidden manhwa-caption manhwa-caption-gold">PANEL 02 // VERIFIED EMBASSY DIRECTORY</div>
               <div class="text-xs font-mono text-mint-400 uppercase font-bold mb-4">Verified Embassy Directory</div>
 
               <div class="space-y-2 text-xs font-mono">
@@ -1438,33 +1404,248 @@
 
     <!-- ==================== VIEW 6: /show-&-tell (Cartoon Show, Podcast & Video/Scripts) ==================== -->
     <section id="view-show-tell" class="route-view hidden">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-12 space-y-5 md:space-y-10">
-        <div class="border-b border-charcoal-800 pb-5 md:pb-6 space-y-4 md:space-y-5">
-          <div class="md:hidden manhwa-caption !mb-0">PANEL 01 // SHOW &amp; TELL STUDIO</div>
-          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
-            <div>
-              <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs mb-2.5">
-                <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/show-&amp;-tell</span>
-                <span class="text-slate-400 tracking-wide">CARTOON SHOW, PODCAST &amp; SCRIPTS</span>
-              </div>
-              <h1 class="text-3xl sm:text-4xl font-black text-white">Republic of We Show &amp; Tell</h1>
-              <p class="text-slate-300 text-sm sm:text-base mt-1 max-w-3xl">
-                Cracking open <strong class="text-amber-300">$3,000 out-of-print finance books</strong> and translating Wall Street’s nastiest tricks into plain English—bringing the receipts as an upcoming <strong class="text-white">animated cartoon show</strong> and a comedy <strong class="text-white">podcast</strong>.
-              </p>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-12 space-y-5 md:space-y-8">
+        <!-- Compact Header -->
+        <div class="border-b border-charcoal-800 pb-5 md:pb-6 flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+          <div>
+            <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs mb-2.5">
+              <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/show-&amp;-tell</span>
+              <span class="text-slate-400 tracking-wide">CARTOON SHOW, PODCAST &amp; SCRIPTS</span>
             </div>
-            <div class="grid grid-cols-2 md:flex md:flex-wrap gap-2 font-mono text-xs shrink-0 w-full md:w-auto">
-              <button type="button" data-nav="dictionary" class="nav-trigger cursor-pointer px-2.5 md:px-3.5 py-2 rounded-lg bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 hover:border-amber-400 hover:-translate-y-0.5 gold-border-glow text-amber-300 font-bold text-[11px] md:text-xs text-center transition-all">
-                📖 /dictionary (BS Decoder) →
+            <h1 class="text-3xl sm:text-4xl font-black text-white">Republic of We Show &amp; Tell</h1>
+            <p class="text-slate-300 text-sm sm:text-base mt-1 max-w-3xl">
+              Cracking open <strong class="text-amber-300">$3,000 out-of-print finance books</strong> and translating Wall Street’s nastiest tricks into plain English—bringing the receipts as an upcoming <strong class="text-white">animated cartoon show</strong> and a comedy <strong class="text-white">podcast</strong>.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 md:flex md:flex-wrap gap-2 font-mono text-xs shrink-0 w-full md:w-auto">
+            <button type="button" data-nav="dictionary" class="nav-trigger cursor-pointer px-2.5 md:px-3.5 py-2 rounded-lg bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 hover:border-amber-400 hover:-translate-y-0.5 gold-border-glow text-amber-300 font-bold text-[11px] md:text-xs text-center transition-all">
+              📖 /dictionary (BS Decoder) →
+            </button>
+            <button type="button" data-nav="accord" class="nav-trigger cursor-pointer px-2.5 md:px-3.5 py-2 rounded-lg bg-charcoal-900 hover:bg-mint-400/15 border border-mint-400/40 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow text-mint-400 font-bold text-[11px] md:text-xs text-center transition-all">
+              📜 Read /accord Newsletter →
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Compact Episode Picker (Instant Switch Above the Fold on < 1024px) -->
+        <div id="mobile-episode-controls" class="lg:hidden bg-charcoal-900 border border-charcoal-800 manhwa-panel-mint rounded-2xl p-3.5 space-y-2.5">
+          <div class="flex items-center justify-between gap-2 font-mono text-xs">
+            <div class="grid grid-cols-2 gap-1.5 w-full">
+              <button type="button" data-season="1" class="season-tab-btn cursor-pointer px-2.5 py-2 rounded-lg bg-mint-400 border border-mint-400 text-charcoal-950 font-extrabold mint-glow hover:-translate-y-0.5 transition-all text-center">
+                Season 1 (Ep 1–8)
               </button>
-              <button type="button" data-nav="accord" class="nav-trigger cursor-pointer px-2.5 md:px-3.5 py-2 rounded-lg bg-charcoal-900 hover:bg-mint-400/15 border border-mint-400/40 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow text-mint-400 font-bold text-[11px] md:text-xs text-center transition-all">
-                📜 Read /accord Newsletter →
+              <button type="button" data-season="2" class="season-tab-btn cursor-pointer px-2.5 py-2 rounded-lg bg-charcoal-800 border border-charcoal-700 text-slate-300 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 transition-all text-center">
+                Season 2 (Ep 9–15)
               </button>
             </div>
           </div>
 
-          <!-- Studio Hosts Visual Desk Strip (Nick the Dragon & Bex the Fox) -->
+          <div class="space-y-1.5">
+            <label for="mobile-ep-select" class="block text-[11px] font-mono text-mint-400 uppercase tracking-wider font-bold">Jump to Episode</label>
+            <select id="mobile-ep-select" class="w-full px-3.5 py-2.5 rounded-xl bg-charcoal-950 border border-mint-400/50 text-sm font-bold text-white focus:outline-none focus:border-mint-400">
+              <!-- Populated dynamically by JS -->
+            </select>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2 font-mono text-xs">
+            <button type="button" id="mobile-ep-prev" class="cursor-pointer px-2.5 py-2 rounded-lg bg-charcoal-950 border border-charcoal-700 text-slate-200 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:translate-y-0 transition-all">
+              ← Prev
+            </button>
+            <button type="button" id="mobile-ep-drawer-toggle" aria-expanded="false" class="cursor-pointer px-2.5 py-2 rounded-lg bg-charcoal-800 border border-mint-400/40 text-mint-400 font-bold hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 transition-all whitespace-nowrap">
+              List (8) ▾
+            </button>
+            <button type="button" id="mobile-ep-next" class="cursor-pointer px-2.5 py-2 rounded-lg bg-charcoal-950 border border-charcoal-700 text-slate-200 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:translate-y-0 transition-all">
+              Next →
+            </button>
+          </div>
+        </div>
+
+        <!-- BOLD 16:9 CARTOON & PODCAST THEATER STAGE (Watch / Listen First) -->
+        <div id="ep-theater-stage" class="scroll-mt-20 bg-charcoal-900 border border-mint-400/40 manhwa-panel-mint rounded-2xl overflow-hidden shadow-2xl transition-all duration-300">
+          <div class="px-4 py-2.5 border-b border-charcoal-800 bg-charcoal-950/80 flex flex-wrap items-center justify-between gap-2 font-mono text-[11px]">
+            <span id="ep-stage-status" class="font-semibold flex flex-wrap items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" aria-hidden="true"></span>
+              <span class="text-amber-300">ANIMATED CARTOON PREMIERE: SOON™</span>
+              <span class="text-slate-500">—</span>
+              <span class="text-mint-400">PLAY AUDIO CUE OR READ FULL SCRIPT BELOW</span>
+            </span>
+            <div id="ep-media-toggle" class="hidden items-center gap-1">
+              <button type="button" data-media-mode="video" class="ep-mode-btn cursor-pointer px-2.5 py-1 rounded bg-mint-400 border border-mint-400 text-charcoal-950 font-bold text-[10px] transition-all">▶ Watch Video</button>
+              <button type="button" data-media-mode="poster" class="ep-mode-btn cursor-pointer px-2.5 py-1 rounded bg-charcoal-800 border border-charcoal-700 text-slate-300 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 text-[10px] transition-all">🎨 Studio Stage</button>
+            </div>
+          </div>
+
+          <!-- Responsive 16:9 YouTube Embed Container (activates automatically when ep.youtubeId is populated) -->
+          <div id="ep-video-container" class="hidden w-full aspect-video bg-black">
+            <!-- Populated dynamically with youtube-nocookie iframe -->
+          </div>
+
+          <!-- Stylized 16:9 Episode Poster Thumbnail (Shown when ep.youtubeId is empty or toggled) -->
+          <div id="ep-poster-stage" class="relative w-full md:aspect-video md:max-h-[460px] min-h-[280px] bg-charcoal-950 bg-grid-pattern flex flex-col items-center justify-center p-5 sm:p-8 md:p-10 text-center overflow-hidden">
+            <div aria-hidden="true" class="pointer-events-none absolute -left-16 top-1/2 -translate-y-1/2 w-64 h-64 rounded-full bg-mint-400/10 blur-3xl"></div>
+            <div aria-hidden="true" class="pointer-events-none absolute -right-16 top-1/2 -translate-y-1/2 w-64 h-64 rounded-full bg-amber-400/10 blur-3xl"></div>
+
+            <div class="relative z-10 max-w-3xl mx-auto flex flex-col items-center gap-3.5 sm:gap-4">
+              <!-- Top Premiere & Episode Pill -->
+              <div class="flex flex-wrap items-center justify-center gap-2 font-mono text-[10px] sm:text-xs">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-400/15 border border-amber-400/45 text-amber-300 font-bold uppercase">
+                  <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" aria-hidden="true"></span>
+                  Animated Cartoon Premiere: Soon™
+                </span>
+                <span id="theater-ep-badge" class="px-2.5 py-1 rounded-full bg-mint-400/15 border border-mint-400/40 text-mint-400 font-bold uppercase">
+                  Ep 01 • Margin of Safety (Part 1 of 2)
+                </span>
+              </div>
+
+              <!-- Dragon vs. Fox Studio Poster Artwork Lockup -->
+              <div class="flex items-center justify-center gap-3 sm:gap-5 my-0.5">
+                <div class="flex flex-col items-center gap-1">
+                  <img src="./republicofwe-dragon-logo.png" alt="Nick Gold — The Vault Dragon" decoding="async" class="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-2xl bg-charcoal-900 p-1.5 border-2 border-mint-400/60 mint-glow object-contain" />
+                  <span class="font-mono text-[10px] font-bold text-mint-400 uppercase tracking-wider">Nick Gold</span>
+                </div>
+                <div class="px-2.5 py-1 rounded-lg bg-charcoal-900/90 border border-charcoal-700 font-mono text-[11px] sm:text-xs font-black text-slate-200 tracking-widest">
+                  VS.
+                </div>
+                <div class="flex flex-col items-center gap-1">
+                  <div class="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-2xl bg-charcoal-900 p-2.5 border-2 border-amber-400/60 shadow-[0_0_20px_-6px_rgba(251,191,36,0.35)] flex items-center justify-center" aria-hidden="true">
+                    <svg class="w-full h-full" viewBox="0 0 64 64" fill="none">
+                      <polygon points="10,12 24,22 14,34" fill="#F59E0B" stroke="#FCD34D" stroke-width="1.5" stroke-linejoin="round"/>
+                      <polygon points="54,12 40,22 50,34" fill="#F59E0B" stroke="#FCD34D" stroke-width="1.5" stroke-linejoin="round"/>
+                      <polygon points="14,17 21,23 16,29" fill="#0F1318"/>
+                      <polygon points="50,17 43,23 48,29" fill="#0F1318"/>
+                      <polygon points="14,32 32,20 50,32 44,48 32,54 20,48" fill="#D97706" stroke="#FBBF24" stroke-width="1.5" stroke-linejoin="round"/>
+                      <polygon points="20,42 32,54 44,42 38,38 32,42 26,38" fill="#F8FAFC"/>
+                      <circle cx="24" cy="34" r="2.6" fill="#090B0E"/>
+                      <circle cx="40" cy="34" r="2.6" fill="#090B0E"/>
+                      <circle cx="24.8" cy="33.2" r="0.9" fill="#00E599"/>
+                      <circle cx="40.8" cy="33.2" r="0.9" fill="#00E599"/>
+                      <polygon points="29,48 35,48 32,52" fill="#090B0E"/>
+                    </svg>
+                  </div>
+                  <span class="font-mono text-[10px] font-bold text-amber-300 uppercase tracking-wider">Bex Vance</span>
+                </div>
+              </div>
+
+              <!-- Active Episode Title + Resale Pill -->
+              <h2 id="theater-ep-title" class="text-xl sm:text-3xl md:text-4xl font-black text-white leading-tight max-w-2xl">
+                Don't Eat the Trading Sardines (Margin of Safety — Part 1)
+              </h2>
+
+              <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 pt-1">
+                <div id="theater-resale-pill" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-amber-400/15 border border-amber-400/45 font-mono">
+                  <span id="theater-resale-label" class="text-[10px] uppercase tracking-wider text-amber-200 font-bold">OUT-OF-PRINT RESALE:</span>
+                  <span id="theater-resale-price" class="text-sm sm:text-base font-black text-amber-300 leading-none">$2,000–$3,000+</span>
+                </div>
+                <button type="button" id="theater-play-sfx-btn" class="play-cue-trigger cursor-pointer inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-mint-400 hover:bg-mint-300 hover:-translate-y-0.5 text-charcoal-950 font-mono text-xs sm:text-sm font-extrabold mint-glow transition-all">
+                  ▶ Play Audio Intro Cue
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Season 1 (8 Episodes Locked In) & Season 2 (Ep 9–15 Locked) Selector + Reader -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 lg:items-start">
+          <div id="episode-list-panel" class="hidden lg:flex lg:col-span-5 bg-charcoal-900 border border-charcoal-800 rounded-2xl p-5 sm:p-6 flex-col lg:sticky lg:top-20">
+            <!-- Desktop Season Tabs Header -->
+            <div class="hidden lg:flex shrink-0 flex-wrap items-center justify-between gap-2 border-b border-charcoal-800 pb-3 mb-3">
+              <div class="flex items-center gap-1.5 font-mono text-xs">
+                <button type="button" data-season="1" class="season-tab-btn cursor-pointer px-3 py-1.5 rounded-lg bg-mint-400 border border-mint-400 text-charcoal-950 font-extrabold mint-glow hover:-translate-y-0.5 transition-all">
+                  Season 1 (Ep 1–8 Locked)
+                </button>
+                <button type="button" data-season="2" class="season-tab-btn cursor-pointer px-3 py-1.5 rounded-lg bg-charcoal-800 border border-charcoal-700 text-slate-300 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 transition-all">
+                  Season 2 (Ep 9–15 Locked)
+                </button>
+              </div>
+              <span id="season-status-label" class="text-[11px] font-mono text-mint-400">8 Episodes Locked In</span>
+            </div>
+            <!-- Mobile Drawer Header -->
+            <div class="flex lg:hidden items-center justify-between gap-2 border-b border-charcoal-800 pb-2.5 mb-3 font-mono text-xs">
+              <span class="text-mint-400 font-bold uppercase">Tap an Episode to Load Below</span>
+              <button type="button" id="mobile-ep-drawer-close" class="px-2.5 py-1 rounded bg-charcoal-800 text-slate-300 hover:text-white">
+                Close ✕
+              </button>
+            </div>
+            <div class="relative">
+              <div id="episode-list-container" class="max-h-[55vh] lg:max-h-[720px] overflow-y-auto space-y-2.5 pr-1.5">
+                <!-- Populated dynamically by JS for Season 1 (8 eps) and Season 2 (7 eps) -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Script Reader & Show Notes Preview -->
+          <div id="episode-reader-card" class="lg:col-span-7 bg-charcoal-900 border border-charcoal-800 manhwa-panel rounded-2xl p-4 sm:p-8 flex flex-col justify-between scroll-mt-20 transition-all duration-300">
+            <div id="episode-top-grid" class="min-w-0">
+              <div id="episode-top-active" class="min-w-0 flex flex-col">
+                <div class="shrink-0 space-y-3 border-b border-charcoal-800 pb-4 mb-4">
+                  <div class="min-w-0">
+                    <span id="ep-badge" class="text-xs font-mono text-mint-400 uppercase">EPISODE 01 SCRIPT &amp; SHOW NOTES</span>
+                    <h2 id="ep-title" class="text-xl sm:text-2xl font-black text-white mt-0.5 leading-snug">Don't Eat the Trading Sardines</h2>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2.5 md:gap-3">
+                    <div id="ep-resale-pill" class="inline-flex w-full justify-between md:w-auto items-center gap-2 px-3.5 h-[42px] sm:h-[46px] rounded-xl bg-amber-400/15 border border-amber-400/45 font-mono">
+                      <span id="ep-resale-label" class="text-[10px] sm:text-[11px] uppercase tracking-wider text-amber-200 font-bold">BOOK RESALE PRICE:</span>
+                      <span id="ep-resale-price" class="text-lg sm:text-2xl font-black text-amber-300 tracking-tight leading-none">$2,000–$3,000+</span>
+                    </div>
+                    <button type="button" id="play-sfx-btn" class="play-cue-trigger cursor-pointer inline-flex w-full md:w-auto items-center justify-center px-4 h-[42px] sm:h-[46px] rounded-xl bg-mint-400/15 hover:bg-mint-400/25 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow text-mint-400 border border-mint-400/40 font-mono text-xs font-bold transition-all">
+                      ▶ Play Typewriter Intro Cue
+                    </button>
+                  </div>
+                </div>
+
+                <div id="ep-gotcha-box" class="shrink-0 mb-4 p-3.5 rounded-xl bg-mint-400/10 border border-mint-400/35 text-sm text-slate-200 [&_strong]:text-white leading-snug">
+                  <!-- Populated by JS with bold OMG gotcha hook -->
+                </div>
+
+                <div id="ep-takeaways" class="shrink-0 space-y-2.5 mb-5 text-sm text-slate-300 [&_strong]:text-white">
+                  <!-- Populated by JS -->
+                </div>
+
+                <!-- Full-Size Script Excerpt Container (Breathes naturally without cramped inner scroll) -->
+                <div id="ep-transcript-wrap" class="bg-charcoal-950 border border-charcoal-800 rounded-xl overflow-hidden">
+                  <div class="px-4 py-2.5 border-b border-charcoal-800/90 bg-charcoal-900/60 flex flex-wrap items-center justify-between gap-2 font-mono text-[11px]">
+                    <span class="text-mint-400 font-bold uppercase tracking-wider">Full Script Preview • Nick &amp; Bex</span>
+                    <span class="text-slate-400">Plain-English Receipt Breakdown</span>
+                  </div>
+                  <div class="p-4 sm:p-6 font-mono text-xs sm:text-sm space-y-3" id="ep-transcript-box">
+                    <!-- Populated by JS -->
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="shrink-0 mt-5 pt-4 border-t border-charcoal-800 space-y-3">
+              <div id="ep-book-affiliate-box" class="p-4 rounded-xl bg-charcoal-950 border border-mint-400/30 grid">
+                <div id="ep-book-active" class="col-start-1 row-start-1 min-w-0 flex flex-col justify-between gap-3">
+                  <div class="space-y-1">
+                    <div class="text-[11px] font-mono text-mint-400 uppercase tracking-wider font-semibold">Book / Resource Discussed</div>
+                    <div id="ep-book-title" class="text-xs sm:text-sm font-bold text-white leading-snug break-words">Margin of Safety — Seth A. Klarman (1991 Out-of-Print Cult Classic)</div>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <a id="ep-book-link" href="https://www.amazon.ca/s?k=Margin+of+Safety+Seth+Klarman&amp;tag=republicofwe-20" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-3.5 py-2 sm:py-1.5 rounded-lg bg-mint-400/15 hover:bg-mint-400 hover:text-charcoal-950 text-mint-400 border border-mint-400/40 font-mono font-bold text-xs text-center transition-all whitespace-nowrap">
+                      Buy on Amazon ↗
+                    </a>
+                    <a id="ep-book-link-2" href="https://www.babypips.com/" target="_blank" rel="noopener noreferrer" class="hidden w-full sm:w-auto px-3.5 py-2 sm:py-1.5 rounded-lg bg-charcoal-900 hover:bg-mint-400 hover:text-charcoal-950 text-slate-200 border border-charcoal-700 font-mono font-bold text-xs text-center transition-all whitespace-nowrap">
+                      Explore BabyPips ↗
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center justify-end gap-2 text-xs font-mono">
+                <span class="px-2.5 py-1 rounded bg-mint-400/15 border border-mint-400/30 text-mint-400 font-bold">Animated Cartoon &amp; Spotify: Soon™</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Meet Your Hosts Strip (Bottom of /show-&-tell) -->
+        <div class="pt-4 border-t border-charcoal-800 space-y-3.5">
+          <div class="flex items-center justify-between font-mono text-xs">
+            <span class="text-mint-400 font-bold uppercase tracking-wider">Meet Your Hosts • Inside the Vault Studio</span>
+            <span class="text-slate-400 hidden sm:inline">Two Voices • Zero Wall Street Suits</span>
+          </div>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 md:gap-4">
-            <!-- Host 1: Nick Gold (Dragon • 15% Left) -->
+            <!-- Host 1: Nick Gold (Dragon • Left Mic) -->
             <div class="bg-charcoal-900 border border-mint-400/35 manhwa-panel-mint rounded-2xl p-3.5 md:p-4 flex items-center gap-3.5 md:gap-4">
               <img src="./republicofwe-dragon-logo.png" alt="Nick Gold — The Vault Dragon" loading="lazy" decoding="async" class="w-14 h-14 sm:w-20 sm:h-20 rounded-xl bg-charcoal-950 p-1 border border-mint-400/50 object-contain shrink-0" />
               <div class="min-w-0 flex-1">
@@ -1484,11 +1665,10 @@
               </div>
             </div>
 
-            <!-- Host 2: Barnaby (Bex) Vance (Fox • 15% Right) -->
+            <!-- Host 2: Barnaby (Bex) Vance (Fox • Right Mic) -->
             <div class="bg-charcoal-900 border border-amber-400/35 manhwa-panel-gold rounded-2xl p-3.5 md:p-4 flex items-center gap-3.5 md:gap-4">
               <div class="w-14 h-14 sm:w-20 sm:h-20 rounded-xl bg-charcoal-950 p-2 border border-amber-400/45 flex items-center justify-center shrink-0" aria-hidden="true">
                 <svg class="w-full h-full" viewBox="0 0 64 64" fill="none">
-                  <!-- Geometric Cartoon Fox Crest -->
                   <polygon points="10,12 24,22 14,34" fill="#F59E0B" stroke="#FCD34D" stroke-width="1.5" stroke-linejoin="round"/>
                   <polygon points="54,12 40,22 50,34" fill="#F59E0B" stroke="#FCD34D" stroke-width="1.5" stroke-linejoin="round"/>
                   <polygon points="14,17 21,23 16,29" fill="#0F1318"/>
@@ -1521,150 +1701,6 @@
           </div>
         </div>
 
-        <!-- Mobile Compact Episode Picker (Instant Switch Above the Fold on < 1024px) -->
-        <div id="mobile-episode-controls" class="lg:hidden bg-charcoal-900 border border-charcoal-800 manhwa-panel-mint rounded-2xl p-3.5 space-y-2.5">
-          <div class="md:hidden manhwa-caption !mb-0">PANEL 02 // EPISODE SELECTOR</div>
-          <div class="flex items-center justify-between gap-2 font-mono text-xs">
-            <div class="grid grid-cols-2 gap-1.5 w-full">
-              <button type="button" data-season="1" class="season-tab-btn cursor-pointer px-2.5 py-2 rounded-lg bg-mint-400 border border-mint-400 text-charcoal-950 font-extrabold mint-glow hover:-translate-y-0.5 transition-all text-center">
-                Season 1 (Ep 1–8)
-              </button>
-              <button type="button" data-season="2" class="season-tab-btn cursor-pointer px-2.5 py-2 rounded-lg bg-charcoal-800 border border-charcoal-700 text-slate-300 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 transition-all text-center">
-                Season 2 (Ep 9–15)
-              </button>
-            </div>
-          </div>
-
-          <div class="space-y-1.5">
-            <label for="mobile-ep-select" class="block text-[11px] font-mono text-mint-400 uppercase tracking-wider font-bold">Jump to Episode</label>
-            <select id="mobile-ep-select" class="w-full px-3.5 py-2.5 rounded-xl bg-charcoal-950 border border-mint-400/50 text-sm font-bold text-white focus:outline-none focus:border-mint-400">
-              <!-- Populated dynamically by JS -->
-            </select>
-          </div>
-
-          <div class="grid grid-cols-3 gap-2 font-mono text-xs">
-            <button type="button" id="mobile-ep-prev" class="cursor-pointer px-2.5 py-2 rounded-lg bg-charcoal-950 border border-charcoal-700 text-slate-200 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:translate-y-0 transition-all">
-              ← Prev
-            </button>
-            <button type="button" id="mobile-ep-drawer-toggle" aria-expanded="false" class="cursor-pointer px-2.5 py-2 rounded-lg bg-charcoal-800 border border-mint-400/40 text-mint-400 font-bold hover:bg-mint-400/15 hover:border-mint-400 hover:-translate-y-0.5 transition-all whitespace-nowrap">
-              List (8) ▾
-            </button>
-            <button type="button" id="mobile-ep-next" class="cursor-pointer px-2.5 py-2 rounded-lg bg-charcoal-950 border border-charcoal-700 text-slate-200 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:translate-y-0 transition-all">
-              Next →
-            </button>
-          </div>
-        </div>
-
-        <!-- Season 1 (8 Episodes Locked In) & Season 2 (Ep 9–15 Locked) Selector + Reader -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 lg:items-stretch">
-          <div id="episode-list-panel" class="hidden lg:flex lg:col-span-5 bg-charcoal-900 border border-charcoal-800 rounded-2xl p-5 sm:p-6 flex-col">
-            <!-- Desktop Season Tabs Header -->
-            <div class="hidden lg:flex shrink-0 flex-wrap items-center justify-between gap-2 border-b border-charcoal-800 pb-3 mb-3">
-              <div class="flex items-center gap-1.5 font-mono text-xs">
-                <button type="button" data-season="1" class="season-tab-btn cursor-pointer px-3 py-1.5 rounded-lg bg-mint-400 border border-mint-400 text-charcoal-950 font-extrabold mint-glow hover:-translate-y-0.5 transition-all">
-                  Season 1 (Ep 1–8 Locked)
-                </button>
-                <button type="button" data-season="2" class="season-tab-btn cursor-pointer px-3 py-1.5 rounded-lg bg-charcoal-800 border border-charcoal-700 text-slate-300 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 transition-all">
-                  Season 2 (Ep 9–15 Locked)
-                </button>
-              </div>
-              <span id="season-status-label" class="text-[11px] font-mono text-mint-400">8 Episodes Locked In</span>
-            </div>
-            <!-- Mobile Drawer Header -->
-            <div class="flex lg:hidden items-center justify-between gap-2 border-b border-charcoal-800 pb-2.5 mb-3 font-mono text-xs">
-              <span class="text-mint-400 font-bold uppercase">Tap an Episode to Load Below</span>
-              <button type="button" id="mobile-ep-drawer-close" class="px-2.5 py-1 rounded bg-charcoal-800 text-slate-300 hover:text-white">
-                Close ✕
-              </button>
-            </div>
-            <div class="relative lg:flex-1 lg:min-h-[480px]">
-              <div id="episode-list-container" class="max-h-[55vh] lg:max-h-none lg:absolute lg:inset-0 overflow-y-auto space-y-2.5 pr-1.5">
-                <!-- Populated dynamically by JS for Season 1 (8 eps) and Season 2 (7 eps) -->
-              </div>
-            </div>
-          </div>
-
-          <!-- Interactive Script Reader & Show Notes Preview -->
-          <div id="episode-reader-card" class="lg:col-span-7 bg-charcoal-900 border border-charcoal-800 manhwa-panel rounded-2xl p-4 sm:p-8 flex flex-col justify-between scroll-mt-20 transition-all duration-300">
-            <div id="episode-top-grid" class="flex-1 grid min-w-0">
-              <div id="episode-top-active" class="col-start-1 row-start-1 min-w-0 flex flex-col">
-                <div class="md:hidden manhwa-caption">PANEL 03 // EPISODE SCRIPT &amp; SHOW NOTES</div>
-                <div class="shrink-0 space-y-3 border-b border-charcoal-800 pb-4 mb-4">
-                  <div class="min-w-0">
-                    <span id="ep-badge" class="text-xs font-mono text-mint-400 uppercase">EPISODE 01 SCRIPT &amp; SHOW NOTES</span>
-                    <h2 id="ep-title" class="text-xl sm:text-2xl font-black text-white mt-0.5 leading-snug">Don't Eat the Trading Sardines</h2>
-                  </div>
-                  <div class="flex flex-wrap items-center justify-between gap-2.5 md:gap-3">
-                    <div id="ep-resale-pill" class="inline-flex w-full justify-between md:w-auto items-center gap-2 px-3.5 h-[42px] sm:h-[46px] rounded-xl bg-amber-400/15 border border-amber-400/45 font-mono">
-                      <span id="ep-resale-label" class="text-[10px] sm:text-[11px] uppercase tracking-wider text-amber-200 font-bold">BOOK RESALE PRICE:</span>
-                      <span id="ep-resale-price" class="text-lg sm:text-2xl font-black text-amber-300 tracking-tight leading-none">$2,000–$3,000+</span>
-                    </div>
-                    <button type="button" id="play-sfx-btn" class="cursor-pointer inline-flex w-full md:w-auto items-center justify-center px-4 h-[42px] sm:h-[46px] rounded-xl bg-mint-400/15 hover:bg-mint-400/25 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow text-mint-400 border border-mint-400/40 font-mono text-xs font-bold transition-all">
-                      ▶ Play Typewriter Intro Cue
-                    </button>
-                  </div>
-                </div>
-
-                <div id="ep-gotcha-box" class="shrink-0 mb-4 p-3.5 rounded-xl bg-mint-400/10 border border-mint-400/35 text-sm text-slate-200 [&_strong]:text-white leading-snug">
-                  <!-- Populated by JS with bold OMG gotcha hook -->
-                </div>
-
-                <div id="ep-takeaways" class="shrink-0 space-y-2.5 mb-5 text-sm text-slate-300 [&_strong]:text-white">
-                  <!-- Populated by JS -->
-                </div>
-
-                <!-- Episode Media Stage: Automatically renders 16:9 YouTube Embed when ep.youtubeId is set, or Script Preview beforehand -->
-                <div id="ep-media-stage" class="flex-1 flex flex-col min-h-[280px] sm:min-h-[310px] bg-charcoal-950 border border-charcoal-800 rounded-xl overflow-hidden">
-                  <div class="shrink-0 px-4 py-2 border-b border-charcoal-800/90 bg-charcoal-900/60 flex flex-wrap items-center justify-between gap-2 font-mono text-[11px]">
-                    <span id="ep-stage-status" class="font-semibold flex flex-wrap items-center gap-1.5">
-                      <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" aria-hidden="true"></span>
-                      <span class="text-amber-300">ANIMATED VIDEO DROPPING SOON</span>
-                      <span class="text-slate-500">—</span>
-                      <span class="text-mint-400">PREVIEW SCRIPT BELOW</span>
-                    </span>
-                    <div id="ep-media-toggle" class="hidden items-center gap-1">
-                      <button type="button" data-media-mode="video" class="ep-mode-btn cursor-pointer px-2 py-0.5 rounded bg-mint-400 border border-mint-400 text-charcoal-950 font-bold text-[10px] transition-all">▶ Watch Episode</button>
-                      <button type="button" data-media-mode="script" class="ep-mode-btn cursor-pointer px-2 py-0.5 rounded bg-charcoal-800 border border-charcoal-700 text-slate-300 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 text-[10px] transition-all">📄 Script</button>
-                    </div>
-                  </div>
-                  <!-- Responsive 16:9 YouTube Embed Container (activates automatically when ep.youtubeId is populated) -->
-                  <div id="ep-video-container" class="hidden w-full aspect-video bg-black">
-                    <!-- Populated dynamically with youtube-nocookie iframe -->
-                  </div>
-                  <!-- Scrollable Script Excerpt Box -->
-                  <div class="relative flex-1 min-h-[240px]" id="ep-transcript-wrap">
-                    <div class="absolute inset-0 p-5 font-mono text-xs sm:text-sm space-y-3 overflow-y-auto" id="ep-transcript-box">
-                      <!-- Populated by JS -->
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="shrink-0 mt-5 pt-4 border-t border-charcoal-800 space-y-3">
-              <div id="ep-book-affiliate-box" class="p-4 rounded-xl bg-charcoal-950 border border-mint-400/30 grid">
-                <div id="ep-book-active" class="col-start-1 row-start-1 min-w-0 flex flex-col justify-between gap-3">
-                  <div class="space-y-1">
-                    <div class="text-[11px] font-mono text-mint-400 uppercase tracking-wider font-semibold">Book / Resource Discussed</div>
-                    <div id="ep-book-title" class="text-xs sm:text-sm font-bold text-white leading-snug break-words">Margin of Safety — Seth A. Klarman (1991 Out-of-Print Cult Classic)</div>
-                  </div>
-                  <div class="flex flex-wrap items-center gap-2">
-                    <a id="ep-book-link" href="https://www.amazon.ca/s?k=Margin+of+Safety+Seth+Klarman&amp;tag=republicofwe-20" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-3.5 py-2 sm:py-1.5 rounded-lg bg-mint-400/15 hover:bg-mint-400 hover:text-charcoal-950 text-mint-400 border border-mint-400/40 font-mono font-bold text-xs text-center transition-all whitespace-nowrap">
-                      Buy on Amazon ↗
-                    </a>
-                    <a id="ep-book-link-2" href="https://www.babypips.com/" target="_blank" rel="noopener noreferrer" class="hidden w-full sm:w-auto px-3.5 py-2 sm:py-1.5 rounded-lg bg-charcoal-900 hover:bg-mint-400 hover:text-charcoal-950 text-slate-200 border border-charcoal-700 font-mono font-bold text-xs text-center transition-all whitespace-nowrap">
-                      Explore BabyPips ↗
-                    </a>
-                  </div>
-                </div>
-              </div>
-              <div class="flex flex-wrap items-center justify-end gap-2 text-xs font-mono">
-                <span class="px-2.5 py-1 rounded bg-mint-400/15 border border-mint-400/30 text-mint-400 font-bold">Animated Cartoon &amp; Spotify: Soon™</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
@@ -1673,7 +1709,6 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-12 space-y-5 md:space-y-8">
         <div class="border-b border-charcoal-800 pb-5 md:pb-6 flex flex-col lg:flex-row lg:items-end justify-between gap-4">
           <div>
-            <div class="md:hidden manhwa-caption !mb-1">PANEL 01 // THE WE ACCORD</div>
             <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs mb-2.5">
               <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/accord</span>
               <span class="text-slate-400 tracking-wide">THE WE ACCORD • WRITTEN FOR THE STREET, NOT THE BOARDROOM</span>
@@ -1690,29 +1725,47 @@
           </div>
         </div>
 
-        <!-- THE WE ACCORD: Live Dispatches Vault (Front & Center — Zero Scrolling Required) -->
+        <!-- THE WE ACCORD: Live Dispatches Vault (Traditional Blog Navigator) -->
         <div id="accord-vault" class="bg-charcoal-900 border border-mint-400/40 manhwa-panel-mint rounded-2xl p-4 sm:p-6 md:p-8 space-y-5 md:space-y-6">
-          <div class="md:hidden manhwa-caption !mb-0">PANEL 02 // DISPATCH ARCHIVE</div>
           <div class="space-y-3 border-b border-charcoal-800 pb-4">
-            <div class="flex flex-wrap items-center justify-between gap-2.5 md:gap-3">
-              <div class="text-xs font-mono text-mint-400 uppercase tracking-wider font-bold">SELECT AN ISSUE TO READ (START AT #100):</div>
-              <button type="button" id="latest-dispatch-btn" class="w-full md:w-auto text-center px-3.5 py-1.5 rounded-lg bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 hover:border-amber-400 hover:-translate-y-0.5 gold-border-glow text-amber-300 font-mono font-bold text-xs transition-all cursor-pointer">
+            <!-- Row 1: Search Dispatches Bar -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+              <div class="text-xs font-mono text-mint-400 uppercase tracking-wider font-bold">DISPATCH ARCHIVE NAVIGATOR</div>
+              <div class="relative w-full sm:w-96">
+                <svg class="w-4 h-4 text-mint-400 pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                </svg>
+                <input type="search" id="accord-search" placeholder="Search dispatches (e.g. Anthropic, TFSA, Ghost Money)..." class="w-full pl-10 pr-16 py-2.5 rounded-xl bg-charcoal-800 border-2 border-charcoal-600 focus:border-mint-400 text-xs sm:text-sm font-mono text-white placeholder-slate-300 focus:outline-none transition-colors" aria-label="Search The We Accord Dispatches" />
+                <button type="button" id="accord-search-clear" class="hidden absolute right-2 top-1/2 -translate-y-1/2 px-2 py-1 rounded bg-charcoal-950 border border-charcoal-600 text-[10px] font-mono text-slate-200 hover:text-mint-400 cursor-pointer">
+                  Clear
+                </button>
+              </div>
+            </div>
+
+            <!-- Dynamic Search Match Strip -->
+            <div id="accord-search-results" class="hidden p-3 rounded-xl bg-charcoal-950 border border-mint-400/35 space-y-2">
+              <!-- Populated by JS -->
+            </div>
+
+            <!-- Row 2: Blog Prev / Issue Dropdown / Next / Jump to Latest -->
+            <div class="flex flex-col lg:flex-row lg:items-center gap-2.5 font-mono text-xs">
+              <div class="grid grid-cols-2 lg:flex items-center gap-2 lg:flex-1">
+                <button type="button" id="accord-prev-btn" class="cursor-pointer px-3.5 py-2.5 rounded-xl bg-charcoal-800 hover:bg-mint-400/15 border border-charcoal-600 hover:border-mint-400 text-slate-200 hover:text-mint-400 font-bold disabled:opacity-40 disabled:cursor-not-allowed transition-all text-center whitespace-nowrap">
+                  ← Prev Dispatch
+                </button>
+                <button type="button" id="accord-next-btn" class="cursor-pointer lg:order-3 px-3.5 py-2.5 rounded-xl bg-charcoal-800 hover:bg-mint-400/15 border border-charcoal-600 hover:border-mint-400 text-slate-200 hover:text-mint-400 font-bold disabled:opacity-40 disabled:cursor-not-allowed transition-all text-center whitespace-nowrap">
+                  Next Dispatch →
+                </button>
+                <select id="accord-issue-select" aria-label="Select Dispatch Issue" class="col-span-2 lg:order-2 lg:flex-1 w-full px-3.5 py-2.5 rounded-xl bg-charcoal-950 border-2 border-mint-400/50 focus:border-mint-400 text-white font-mono text-xs sm:text-sm font-bold focus:outline-none">
+                  <option value="0">Dispatch #100: The 40-Year Hustle Is Dead (Flagship)</option>
+                  <option value="1">Dispatch #101: The Pocket Liberation ($0 Ghost Money)</option>
+                  <option value="2">Dispatch #102: Dairy Cows, Magic Beans &amp; ANT IPO (Dec 1)</option>
+                  <option value="upcoming" disabled>Dispatch #103: Jan 1, 2027 (Soon™)</option>
+                </select>
+              </div>
+              <button type="button" id="latest-dispatch-btn" class="w-full lg:w-auto text-center px-4 py-2.5 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 hover:border-amber-400 hover:-translate-y-0.5 gold-border-glow text-amber-300 font-mono font-bold text-xs transition-all cursor-pointer whitespace-nowrap">
                 Jump to Latest Dispatch (#102) →
               </button>
-            </div>
-            <div class="grid grid-cols-1 md:flex md:flex-wrap gap-2 font-mono text-xs">
-              <button type="button" data-dispatch="0" class="dispatch-select-btn cursor-pointer px-3.5 py-2 rounded-lg bg-mint-400 border border-mint-400 text-charcoal-950 font-bold mint-glow hover:-translate-y-0.5 transition-all">
-                Dispatch #100: The 40-Year Hustle Is Dead
-              </button>
-              <button type="button" data-dispatch="1" class="dispatch-select-btn cursor-pointer px-3.5 py-2 rounded-lg bg-charcoal-800 border border-charcoal-700 text-slate-300 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 transition-all">
-                Dispatch #101: The Pocket Liberation
-              </button>
-              <button type="button" data-dispatch="2" class="dispatch-select-btn cursor-pointer px-3.5 py-2 rounded-lg bg-charcoal-800 border border-charcoal-700 text-slate-300 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 transition-all">
-                Dispatch #102: Dairy Cows, Magic Beans &amp; ANT IPO (Dec 1)
-              </button>
-              <span class="px-3.5 py-2 rounded-lg bg-charcoal-950 text-slate-400 border border-charcoal-800">
-                Dispatch #103: Jan 1, 2027 (Soon™)
-              </span>
             </div>
           </div>
 
@@ -1744,7 +1797,6 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-12 space-y-6 md:space-y-10">
         <div class="border-b border-charcoal-800 pb-5 md:pb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
-            <div class="md:hidden manhwa-caption !mb-1">PANEL 01 // THE REPUBLIC MINT</div>
             <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs mb-2.5">
               <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/the-mint</span>
               <span class="text-slate-400 tracking-wide">OFFICIAL MERCH, FOUNDING CITIZEN NIFTS &amp; PERKS</span>
@@ -1795,7 +1847,6 @@
     <section id="view-dictionary" class="route-view hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-12 space-y-5 md:space-y-8">
         <div class="border-b border-charcoal-800 pb-5 md:pb-6 space-y-4">
-          <div class="md:hidden manhwa-caption !mb-1">PANEL 01 // BS DECODER</div>
           <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-xs">
             <span class="px-2 py-0.5 rounded bg-mint-400/10 border border-mint-400/30 text-mint-400 font-bold whitespace-nowrap">/dictionary</span>
             <span class="text-slate-400 tracking-wide">THE REPUBLIC BS DECODER • SUIT SPEAK → MAIN STREET ENGLISH</span>
@@ -1827,8 +1878,11 @@
               <button type="button" data-dict-cat="Accounts &amp; Fees" class="dict-filter-btn cursor-pointer px-3.5 py-2 rounded-lg bg-charcoal-800 border border-charcoal-700 text-slate-300 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 transition-all">Accounts &amp; Fees</button>
               <button type="button" data-dict-cat="Market Weirdness" class="dict-filter-btn cursor-pointer px-3.5 py-2 rounded-lg bg-charcoal-800 border border-charcoal-700 text-slate-300 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 transition-all">Market Weirdness</button>
             </div>
-            <div class="w-full lg:w-80 shrink-0">
-              <input type="search" id="dictionary-search" placeholder="Search a suit word (e.g. EBITDA, DRIP, Cow)..." class="w-full px-3.5 py-2 rounded-lg bg-charcoal-950 border border-charcoal-700 text-xs sm:text-sm font-mono text-white placeholder-slate-500 focus:outline-none focus:border-mint-400" aria-label="Search Plain-English Dictionary" />
+            <div class="relative w-full lg:w-96 shrink-0">
+              <svg class="w-4 h-4 text-mint-400 pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/>
+              </svg>
+              <input type="search" id="dictionary-search" placeholder="Search a suit word (e.g. EBITDA, DRIP, Cow)..." class="w-full pl-10 pr-3.5 py-2.5 rounded-xl bg-charcoal-800 border-2 border-mint-400/50 focus:border-mint-400 text-xs sm:text-sm font-mono text-white placeholder-slate-300 focus:outline-none transition-colors" aria-label="Search Plain-English Dictionary" />
             </div>
           </div>
         </div>
@@ -1838,22 +1892,22 @@
           <!-- Populated dynamically via JS -->
         </div>
 
-        <div id="dictionary-empty" class="hidden bg-charcoal-900 border border-charcoal-800 manhwa-panel rounded-2xl p-6 md:p-8 text-center space-y-3">
+        <div id="dictionary-empty" class="hidden bg-charcoal-900 border border-charcoal-600/80 manhwa-panel rounded-2xl p-6 md:p-8 text-center space-y-3">
           <div class="text-sm font-mono text-amber-300 font-bold">No matching suit words found in the Vault yet!</div>
-          <p class="text-xs sm:text-sm text-slate-400">Heard a pretentious Wall Street buzzword we haven’t roasted yet? Drop it in /the-assembly and Nick &amp; Bex will translate it.</p>
+          <p class="text-xs sm:text-sm text-slate-300">Heard a pretentious Wall Street buzzword we haven’t roasted yet? Drop it in /assembly and Nick &amp; Bex will translate it.</p>
         </div>
 
         <!-- Pitch a Suit Word Callout -->
-        <div class="bg-charcoal-900 border border-mint-400/35 manhwa-panel-mint rounded-2xl p-4 md:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="bg-charcoal-900 border border-mint-400/45 manhwa-panel-mint rounded-2xl p-4 md:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div class="space-y-1">
             <div class="text-xs font-mono text-mint-400 font-bold uppercase">GOT A CONFUSING BUZZWORD?</div>
             <p class="text-sm text-slate-300">
-              If a bank brochure or TikTok guru threw a fancy acronym at you, pitch it in <strong class="text-white">/the-assembly</strong> so we can roast it in plain English.
+              If a bank brochure or TikTok guru threw a fancy acronym at you, pitch it in <strong class="text-white">/assembly</strong> so we can roast it in plain English.
             </p>
           </div>
           <div class="grid grid-cols-1 md:flex md:flex-wrap gap-2 md:gap-2.5 shrink-0 font-mono text-xs w-full md:w-auto">
-            <button type="button" data-nav="the-assembly" class="nav-trigger cursor-pointer px-4 py-2.5 rounded-lg bg-mint-400 hover:bg-mint-300 hover:-translate-y-0.5 text-charcoal-950 font-bold mint-glow transition-all text-center">
-              Pitch a Word in /the-assembly →
+            <button type="button" data-nav="assembly" class="nav-trigger cursor-pointer px-4 py-2.5 rounded-lg bg-mint-400 hover:bg-mint-300 hover:-translate-y-0.5 text-charcoal-950 font-bold mint-glow transition-all text-center">
+              Pitch a Word in /assembly →
             </button>
             <button type="button" data-nav="show-tell" class="nav-trigger cursor-pointer px-4 py-2.5 rounded-lg bg-charcoal-800 hover:bg-mint-400/15 border border-charcoal-700 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 text-slate-200 font-bold transition-all text-center">
               Watch /show-&amp;-tell →
@@ -1957,19 +2011,19 @@
   </div>
 
   <!-- Cheeky "No Shit!" Legal & Financial Disclaimer Banner -->
-  <section class="bg-charcoal-900 border-t border-charcoal-800 py-5 md:py-6 px-3 md:px-4">
-    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4 bg-charcoal-950 border border-amber-400/25 manhwa-panel-gold rounded-2xl p-4 md:p-5">
+  <section class="bg-charcoal-900 border-t border-charcoal-800 py-4 md:py-6 px-3 md:px-4">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-3 md:gap-4 bg-charcoal-950 border border-amber-400/25 manhwa-panel-gold rounded-2xl p-3.5 md:p-5">
       <div class="space-y-1">
         <div class="inline-flex items-center gap-2 font-mono text-xs text-amber-300 font-bold uppercase">
           <span>⚖️ THE NO SH**, SHERLOCK LEGAL DISCLAIMER</span>
         </div>
         <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-          We’re two voices with microphones, a cartoon dragon, and a stack of finance books—<strong class="text-white">not your financial advisors, your accountants, your lawyers, or your psychic mediums.</strong> Everything in the Republic of We is strictly for comedy, book criticism, and plain-English education. You are the captain of your own wallet: do your own homework, make your own decisions, and if you bet your rent money because a podcast made a Scrooge McDuck or whoopee cushion joke, that is between you and the universe. <button type="button" data-nav="dictionary" class="nav-trigger cursor-pointer inline-flex items-center gap-1 ml-1 text-amber-300 hover:text-amber-200 font-mono font-bold transition-colors" title="Confused by Wall Street suit talk? Open the BS Decoder!">📖 /dictionary (BS Decoder)</button>
+          We’re two voices with microphones, a cartoon dragon, and a stack of finance books—<strong class="text-white">not your financial advisors, your accountants, your lawyers, or your psychic mediums.</strong> Everything in the Republic of We is strictly for comedy, book criticism, and plain-English education. You are the captain of your own wallet: do your own homework, make your own decisions, and if you bet your rent money because a podcast made a Scrooge McDuck or whoopee cushion joke, that is between you and the universe. <button type="button" data-nav="dictionary" class="nav-trigger cursor-pointer inline ml-1 text-amber-300 hover:text-amber-200 font-mono font-bold transition-colors" title="Confused by Wall Street suit talk? Open the BS Decoder!">BS Decoder 📖</button>
         </p>
-        <p class="text-xs text-slate-400 italic leading-relaxed pt-2.5 mt-2.5 border-t border-charcoal-800">
+        <p class="text-xs text-slate-400 italic leading-relaxed pt-2 mt-2 md:pt-2.5 md:mt-2.5 border-t border-charcoal-800">
           <strong class="text-slate-200">Affiliate &amp; Referral Disclosure:</strong> We may earn a bonus or commission from referral links like <a href="https://www.wealthsimple.com/invite/MOPFYX" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline hover:text-mint-300">Wealthsimple</a> and <a href="https://coinbase.com/join/FGP2JND?src=android-link" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline hover:text-mint-300">Coinbase</a> at <strong class="text-slate-200">zero extra cost to you</strong>. As an Amazon Associate, we earn from qualifying purchases via our <a href="https://www.amazon.ca/b?node=916520&amp;tag=republicofwe-20" target="_blank" rel="noopener noreferrer" class="text-mint-400 underline hover:text-mint-300">Amazon</a> book links.
         </p>
-        <p class="text-[11px] text-slate-400 italic leading-relaxed pt-1.5">
+        <p class="text-[11px] text-slate-400 italic leading-relaxed pt-1 md:pt-1.5">
           <strong class="text-slate-300">Wealthsimple Notice:</strong> All opinions here are solely our own and do not represent the views of Wealthsimple. Wealthsimple is a regulated Canadian fintech and investment dealer, not a bank. Commission-free trading applies to Canadian-dollar stocks and ETFs; foreign-exchange fees apply to U.S.-dollar trades (always check their current fee schedule before investing).
         </p>
       </div>
@@ -1977,7 +2031,7 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-charcoal-950 border-t border-charcoal-800 py-6 md:py-8 px-4 text-xs text-slate-400 font-mono">
+  <footer class="bg-charcoal-950 border-t border-charcoal-800 py-5 md:py-7 px-4 text-xs text-slate-400 font-mono">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
       <div>
         <span class="text-white font-bold">REPUBLIC OF WE</span> — Registered in Alberta, Canada • <span class="text-mint-400">republicofwe.com</span> &amp; <span class="text-mint-400">republicofwe.ca</span>
@@ -2508,10 +2562,24 @@
       }
     ];
 
-    // ==================== NAVIGATION ====================
-    const views = ['home', 'treasury', 'the-blueprint', 'milk-beans', 'manifesto', 'the-assembly', 'accord', 'show-tell', 'the-mint', 'dictionary'];
+    // ==================== NAVIGATION & HASH ROUTING ====================
+    const views = ['home', 'treasury', 'blueprint', 'milk-beans', 'manifesto', 'assembly', 'accord', 'show-tell', 'the-mint', 'dictionary'];
+    const routeAliases = {
+      'the-blueprint': 'blueprint',
+      'the-assembly': 'assembly',
+      'milk-&-beans': 'milk-beans',
+      'show-&-tell': 'show-tell'
+    };
+    let currentRoute = null;
     let treasuryChartInstance = null;
     let dividendFarmChartInstance = null;
+
+    function resolveRouteFromHash(rawHash) {
+      const cleaned = (rawHash || '').replace(/^#\/?/, '').trim().toLowerCase();
+      if (!cleaned) return 'home';
+      const aliased = routeAliases[cleaned] || cleaned;
+      return views.includes(aliased) ? aliased : 'home';
+    }
 
     // Scroll helper: instant exact top-of-page positioning on cross-tab load, smooth scroll on same-page jumps
     function scrollToSectionAndFlash(targetId, instant = false) {
@@ -2532,29 +2600,42 @@
       setTimeout(() => el.classList.remove('border-mint-400', 'mint-glow'), 900);
     }
 
-    function switchRoute(route, scrollTargetId = null) {
+    function switchRoute(route, scrollTargetId = null, opts = {}) {
+      const normalized = routeAliases[route] || route;
+      const activeRoute = views.includes(normalized) ? normalized : 'home';
+      currentRoute = activeRoute;
+
       views.forEach(v => {
         const el = document.getElementById('view-' + v);
         if (el) {
-          el.classList.toggle('hidden', v !== route);
+          el.classList.toggle('hidden', v !== activeRoute);
         }
       });
 
       document.querySelectorAll('.nav-trigger').forEach(btn => {
         const target = btn.getAttribute('data-nav');
         if (btn.closest('nav') || btn.closest('#mobile-menu')) {
-          btn.classList.toggle('route-tab-active', target === route);
+          btn.classList.toggle('route-tab-active', target === activeRoute);
         }
       });
 
       const mobileMenu = document.getElementById('mobile-menu');
       if (mobileMenu) mobileMenu.classList.add('hidden');
 
-      if (route === 'treasury') {
+      const targetHash = '#' + activeRoute;
+      if (!opts.fromHash && window.location.hash !== targetHash) {
+        if (opts.replaceHash) {
+          history.replaceState(null, '', targetHash);
+        } else {
+          window.location.hash = targetHash;
+        }
+      }
+
+      if (activeRoute === 'treasury') {
         renderTreasuryChart();
-      } else if (route === 'the-blueprint') {
+      } else if (activeRoute === 'blueprint') {
         updateDividendFarmSimulation();
-      } else if (route === 'dictionary' && !window._openingDictFromEgg) {
+      } else if (activeRoute === 'dictionary' && !window._openingDictFromEgg) {
         const eggBanner = document.getElementById('dictionary-egg-banner');
         if (eggBanner) eggBanner.classList.add('hidden');
         const searchEl = document.getElementById('dictionary-search');
@@ -2569,15 +2650,28 @@
           scrollToSectionAndFlash(scrollTargetId, true);
           setTimeout(() => scrollToSectionAndFlash(scrollTargetId, true), 90);
         });
+      } else if (opts.instantScroll) {
+        const root = document.documentElement;
+        const prevBehavior = root.style.scrollBehavior;
+        root.style.scrollBehavior = 'auto';
+        window.scrollTo(0, 0);
+        root.style.scrollBehavior = prevBehavior;
       } else {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
     }
 
+    window.addEventListener('hashchange', () => {
+      const nextRoute = resolveRouteFromHash(window.location.hash);
+      if (nextRoute !== currentRoute) {
+        switchRoute(nextRoute, null, { fromHash: true });
+      }
+    });
+
     function jumpToEpisode(epIdx) {
       if (Number.isNaN(epIdx) || epIdx < 0 || epIdx >= episodes.length) return;
       selectEpisode(epIdx, { userAction: true });
-      switchRoute('show-tell', 'episode-reader-card');
+      switchRoute('show-tell', 'ep-theater-stage');
     }
 
     function jumpToDispatch(dispatchIdx) {
@@ -3168,7 +3262,7 @@
       const bodyText = bodyInput.value.trim();
 
       if (hardBlockPatterns.test(rawHandle) || hardBlockPatterns.test(bodyText)) {
-        alertBox.textContent = '🛡️ Citizen Civility Shield: Your post was blocked by our automated filter. We keep /the-assembly 100% free of hate speech, sexism, racism, and personal attacks.';
+        alertBox.textContent = '🛡️ Citizen Civility Shield: Your post was blocked by our automated filter. We keep /assembly 100% free of hate speech, sexism, racism, and personal attacks.';
         alertBox.classList.remove('hidden');
         return;
       }
@@ -3277,12 +3371,12 @@
       if (seasonNum === 1) {
         roadmapCard.innerHTML = `
           <div class="font-mono text-mint-400 font-bold uppercase">Season 1 Locked (Ep 1–8) • Recording Room Open</div>
-          <p>We’re tuning <strong>THE MACHINE</strong> right now to keep every episode sounding spiffy and consistent. Have a gatekept book from the vault you want Nick &amp; Bex to unpack in Season 3? Drop it in <strong>/the-assembly</strong>!</p>
+          <p>We’re tuning <strong>THE MACHINE</strong> right now to keep every episode sounding spiffy and consistent. Have a gatekept book from the vault you want Nick &amp; Bex to unpack in Season 3? Drop it in <strong>/assembly</strong>!</p>
         `;
       } else {
         roadmapCard.innerHTML = `
           <div class="font-mono text-mint-400 font-bold uppercase">Season 2 Locked (Ep 9–15 Finale) • Season 3 Writing Room Open</div>
-          <p>All 15 episodes across Seasons 1 &amp; 2 are scripted and locked ahead of launch. Have a gatekept book from the vault you want Nick &amp; Bex to unpack in Season 3? Drop it in <strong>/the-assembly</strong>!</p>
+          <p>All 15 episodes across Seasons 1 &amp; 2 are scripted and locked ahead of launch. Have a gatekept book from the vault you want Nick &amp; Bex to unpack in Season 3? Drop it in <strong>/assembly</strong>!</p>
         `;
       }
       container.appendChild(roadmapCard);
@@ -3295,15 +3389,15 @@
 
     function setEpisodeMediaMode(mode) {
       const videoBox = document.getElementById('ep-video-container');
-      const scriptWrap = document.getElementById('ep-transcript-wrap');
+      const posterBox = document.getElementById('ep-poster-stage');
       const showVideo = mode === 'video';
       if (videoBox) videoBox.classList.toggle('hidden', !showVideo);
-      if (scriptWrap) scriptWrap.classList.toggle('hidden', showVideo);
+      if (posterBox) posterBox.classList.toggle('hidden', showVideo);
       document.querySelectorAll('.ep-mode-btn').forEach(btn => {
         const isActive = btn.getAttribute('data-media-mode') === mode;
         btn.className = isActive
-          ? 'ep-mode-btn cursor-pointer px-2 py-0.5 rounded bg-mint-400 border border-mint-400 text-charcoal-950 font-bold text-[10px] transition-all'
-          : 'ep-mode-btn cursor-pointer px-2 py-0.5 rounded bg-charcoal-800 border border-charcoal-700 text-slate-300 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 text-[10px] transition-all';
+          ? 'ep-mode-btn cursor-pointer px-2.5 py-1 rounded bg-mint-400 border border-mint-400 text-charcoal-950 font-bold text-[10px] transition-all'
+          : 'ep-mode-btn cursor-pointer px-2.5 py-1 rounded bg-charcoal-800 border border-charcoal-700 text-slate-300 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 text-[10px] transition-all';
       });
     }
 
@@ -3311,7 +3405,7 @@
       const statusEl = document.getElementById('ep-stage-status');
       const toggleEl = document.getElementById('ep-media-toggle');
       const videoBox = document.getElementById('ep-video-container');
-      const scriptWrap = document.getElementById('ep-transcript-wrap');
+      const posterBox = document.getElementById('ep-poster-stage');
       const ytId = (ep.youtubeId || '').trim();
       const safeTitle = (ep.shortTitle || '').split('"').join('&quot;');
 
@@ -3330,7 +3424,7 @@
         setEpisodeMediaMode('video');
       } else {
         if (statusEl) {
-          statusEl.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" aria-hidden="true"></span><span class="text-amber-300">ANIMATED VIDEO DROPPING SOON</span><span class="text-slate-500">—</span><span class="text-mint-400">PREVIEW SCRIPT BELOW</span>';
+          statusEl.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" aria-hidden="true"></span><span class="text-amber-300">ANIMATED CARTOON PREMIERE: SOON™</span><span class="text-slate-500">—</span><span class="text-mint-400">PLAY AUDIO CUE OR READ FULL SCRIPT BELOW</span>';
         }
         if (toggleEl) {
           toggleEl.classList.add('hidden');
@@ -3340,8 +3434,8 @@
           videoBox.innerHTML = '';
           videoBox.classList.add('hidden');
         }
-        if (scriptWrap) {
-          scriptWrap.classList.remove('hidden');
+        if (posterBox) {
+          posterBox.classList.remove('hidden');
         }
       }
     }
@@ -3364,18 +3458,25 @@
       document.getElementById('ep-badge').textContent = ep.badge;
       document.getElementById('ep-title').textContent = ep.title;
 
-      const resalePill = document.getElementById('ep-resale-pill');
-      const resaleLabel = document.getElementById('ep-resale-label');
-      const resalePrice = document.getElementById('ep-resale-price');
-      if (resalePill && resaleLabel && resalePrice) {
+      const theaterBadge = document.getElementById('theater-ep-badge');
+      const theaterTitle = document.getElementById('theater-ep-title');
+      if (theaterBadge) theaterBadge.textContent = `${ep.epNum} • ${ep.seriesTag}`;
+      if (theaterTitle) theaterTitle.textContent = ep.title;
+
+      const resalePairs = [
+        [document.getElementById('ep-resale-pill'), document.getElementById('ep-resale-label'), document.getElementById('ep-resale-price')],
+        [document.getElementById('theater-resale-pill'), document.getElementById('theater-resale-label'), document.getElementById('theater-resale-price')]
+      ];
+      resalePairs.forEach(([pillEl, lblEl, priceEl]) => {
+        if (!pillEl || !lblEl || !priceEl) return;
         if (ep.resalePrice) {
-          resaleLabel.textContent = ep.resaleLabel || 'BOOK RESALE PRICE:';
-          resalePrice.textContent = ep.resalePrice;
-          resalePill.classList.remove('hidden');
+          lblEl.textContent = ep.resaleLabel || 'BOOK RESALE PRICE:';
+          priceEl.textContent = ep.resalePrice;
+          pillEl.classList.remove('hidden');
         } else {
-          resalePill.classList.add('hidden');
+          pillEl.classList.add('hidden');
         }
-      }
+      });
 
       const gotchaEl = document.getElementById('ep-gotcha-box');
       if (gotchaEl) {
@@ -3482,7 +3583,7 @@
     }
 
     // Web Audio API Typewriter + Upright Bass Jazz Chord Intro Cue
-    document.getElementById('play-sfx-btn').addEventListener('click', () => {
+    function playIntroCue(triggerBtn) {
       try {
         const AudioCtx = window.AudioContext || window.webkitAudioContext;
         const ctx = new AudioCtx();
@@ -3517,14 +3618,23 @@
           osc.stop(now + 1.55);
         });
 
-        const btn = document.getElementById('play-sfx-btn');
-        btn.textContent = '♫ Playing Intro Cue...';
+        const cueBtns = document.querySelectorAll('.play-cue-trigger');
+        cueBtns.forEach(b => {
+          if (!b.dataset.defaultLabel) b.dataset.defaultLabel = b.textContent.trim();
+          b.textContent = '♫ Playing Intro Cue...';
+        });
         setTimeout(() => {
-          btn.textContent = '▶ Play Typewriter Intro Cue';
+          cueBtns.forEach(b => {
+            b.textContent = b.dataset.defaultLabel || '▶ Play Typewriter Intro Cue';
+          });
         }, 1500);
       } catch (err) {
         // Fallback if audio context is blocked
       }
+    }
+
+    document.querySelectorAll('.play-cue-trigger').forEach(btn => {
+      btn.addEventListener('click', () => playIntroCue(btn));
     });
 
     // ==================== MODALS & FORMS ====================
@@ -3583,7 +3693,7 @@
 
     document.getElementById('dispatch-to-blueprint-btn').addEventListener('click', () => {
       modal.classList.add('hidden');
-      switchRoute('the-blueprint');
+      switchRoute('blueprint');
     });
 
     // ==================== WE ACCORD SIGNUP WEBHOOK (GOOGLE SHEETS / GMASS) ====================
@@ -3740,7 +3850,7 @@
               <strong class="text-white">The old social contract said:</strong> work 40 years for one company, hand your savings to a guy in a mahogany office charging a 2% annual fee, and hope the market doesn’t drop 30% the year you turn 65.
             </p>
             <p class="text-slate-300">
-              In the <strong class="text-white">Republic of We</strong>, we flip that script. Instead of gambling on trading sardines or paying Wall Street gatekeepers every time the roulette wheel spins, citizens build a transparent, automated <button type="button" data-nav="the-blueprint" class="nav-trigger text-mint-400 hover:text-mint-300 underline decoration-mint-400/50 hover:decoration-mint-300 underline-offset-2 font-bold transition-colors cursor-pointer">Dividend Farm</button>.
+              In the <strong class="text-white">Republic of We</strong>, we flip that script. Instead of gambling on trading sardines or paying Wall Street gatekeepers every time the roulette wheel spins, citizens build a transparent, automated <button type="button" data-nav="blueprint" class="nav-trigger text-mint-400 hover:text-mint-300 underline decoration-mint-400/50 hover:decoration-mint-300 underline-offset-2 font-bold transition-colors cursor-pointer">Dividend Farm</button>.
             </p>
             <p class="text-slate-300">
               Every dollar you put into cash-flowing assets with a 30,000-pound Margin of Safety goes to work immediately—fueling our <button type="button" data-nav="milk-beans" class="nav-trigger text-mint-400 hover:text-mint-300 underline decoration-mint-400/50 hover:decoration-mint-300 underline-offset-2 font-bold transition-colors cursor-pointer">Milk &amp; Magic Beans</button> engine, where monthly dividend milk plants undervalued Magic Beans and eventually buys fortress-grade Golden Geese while you sleep.
@@ -3751,7 +3861,7 @@
                 <span class="text-slate-400">Run your numbers in the calculator, inspect the Milk &amp; Magic Beans engine, or continue to Dispatch #101.</span>
               </div>
               <div class="grid grid-cols-1 md:flex md:flex-wrap gap-2 shrink-0">
-                <button type="button" data-nav="the-blueprint" data-scroll-target="blueprint-calculator" class="nav-trigger cursor-pointer px-4 py-2 rounded-lg bg-mint-400 hover:bg-mint-300 hover:-translate-y-0.5 text-charcoal-950 font-mono font-bold text-xs whitespace-nowrap transition-all text-center">
+                <button type="button" data-nav="blueprint" data-scroll-target="blueprint-calculator" class="nav-trigger cursor-pointer px-4 py-2 rounded-lg bg-mint-400 hover:bg-mint-300 hover:-translate-y-0.5 text-charcoal-950 font-mono font-bold text-xs whitespace-nowrap transition-all text-center">
                   Open Dividend Calculator →
                 </button>
                 <button type="button" data-nav="milk-beans" class="nav-trigger cursor-pointer px-4 py-2 rounded-lg bg-mint-400/15 hover:bg-mint-400/25 border border-mint-400/40 hover:border-mint-400 hover:-translate-y-0.5 mint-border-glow text-mint-400 font-mono font-bold text-xs whitespace-nowrap transition-all text-center">
@@ -3775,7 +3885,7 @@
             </p>
 
             <div class="p-4 rounded-xl bg-charcoal-900 border-l-4 border-mint-400 text-xs sm:text-sm text-slate-300">
-              <strong class="text-white">The Republic Rule of Seed Capital:</strong> We are not here to complain about the system — we are here to bypass it. All the dividend strategies in the world won’t help if your pockets are empty, so Dispatch #101 isn’t about stocks at all. It’s about reclaiming the <button type="button" data-nav="the-blueprint" data-scroll-target="blueprint-ghost-money" class="nav-trigger text-mint-400 hover:text-mint-300 underline decoration-mint-400/50 hover:decoration-mint-300 underline-offset-2 font-bold transition-colors cursor-pointer">ghost money</button> already leaking out of your bank statement into corporate pockets.
+              <strong class="text-white">The Republic Rule of Seed Capital:</strong> We are not here to complain about the system — we are here to bypass it. All the dividend strategies in the world won’t help if your pockets are empty, so Dispatch #101 isn’t about stocks at all. It’s about reclaiming the <button type="button" data-nav="blueprint" data-scroll-target="blueprint-ghost-money" class="nav-trigger text-mint-400 hover:text-mint-300 underline decoration-mint-400/50 hover:decoration-mint-300 underline-offset-2 font-bold transition-colors cursor-pointer">ghost money</button> already leaking out of your bank statement into corporate pockets.
             </div>
 
             <div class="space-y-3">
@@ -3878,7 +3988,7 @@
                   <strong class="text-white block">What is YOUR Ghost Money number?</strong>
                   <span class="text-slate-400">Plug your numbers into our live interactive Ghost Money Finder &amp; watch what it compounds into.</span>
                 </div>
-                <button type="button" data-nav="the-blueprint" data-scroll-target="blueprint-ghost-money" class="nav-trigger px-4 py-2 rounded-lg bg-mint-400 hover:bg-mint-300 text-charcoal-950 font-mono font-bold text-xs whitespace-nowrap transition-all">
+                <button type="button" data-nav="blueprint" data-scroll-target="blueprint-ghost-money" class="nav-trigger px-4 py-2 rounded-lg bg-mint-400 hover:bg-mint-300 text-charcoal-950 font-mono font-bold text-xs whitespace-nowrap transition-all">
                   Open Ghost Money Finder →
                 </button>
               </div>
@@ -4138,9 +4248,12 @@
       }
     ];
 
+    let activeDispatchIdx = 0;
+
     function selectDispatch(idx) {
       const dispatch = accordDispatches[idx];
       if (!dispatch) return;
+      activeDispatchIdx = idx;
       document.getElementById('dispatch-subject').textContent = dispatch.subject;
       document.getElementById('dispatch-tag').textContent = dispatch.tag;
       const bodyEl = document.getElementById('dispatch-body');
@@ -4149,38 +4262,122 @@
       } else {
         bodyEl.innerHTML = dispatch.body.map(p => `<p>${p}</p>`).join('');
       }
-      document.querySelectorAll('.dispatch-select-btn').forEach(btn => {
-        const btnIdx = parseInt(btn.getAttribute('data-dispatch'), 10);
-        if (btnIdx === idx) {
-          btn.className = 'dispatch-select-btn cursor-pointer px-3.5 py-2 rounded-lg bg-mint-400 border border-mint-400 text-charcoal-950 font-bold mint-glow hover:-translate-y-0.5 transition-all';
-        } else {
-          btn.className = 'dispatch-select-btn cursor-pointer px-3.5 py-2 rounded-lg bg-charcoal-800 border border-charcoal-700 text-slate-300 hover:bg-mint-400/15 hover:border-mint-400 hover:text-mint-400 hover:-translate-y-0.5 transition-all';
-        }
-      });
+      const issueSelect = document.getElementById('accord-issue-select');
+      if (issueSelect) {
+        issueSelect.value = String(idx);
+      }
+      const prevBtn = document.getElementById('accord-prev-btn');
+      const nextBtn = document.getElementById('accord-next-btn');
+      if (prevBtn) prevBtn.disabled = idx <= 0;
+      if (nextBtn) nextBtn.disabled = idx >= accordDispatches.length - 1;
+
       const latestIdx = accordDispatches.length - 1;
       const latestBtn = document.getElementById('latest-dispatch-btn');
       if (latestBtn) {
         const latestNum = 100 + latestIdx;
         if (idx === latestIdx) {
           latestBtn.textContent = `✓ Viewing Latest Dispatch (#${latestNum})`;
-          latestBtn.className = 'w-full md:w-auto text-center px-3.5 py-1.5 rounded-lg bg-charcoal-950 border border-charcoal-700 text-slate-400 font-mono font-semibold text-xs transition-all cursor-default';
+          latestBtn.className = 'w-full lg:w-auto text-center px-4 py-2.5 rounded-xl bg-charcoal-950 border border-charcoal-700 text-slate-400 font-mono font-semibold text-xs transition-all cursor-default whitespace-nowrap';
         } else {
           latestBtn.textContent = `Jump to Latest Dispatch (#${latestNum}) →`;
-          latestBtn.className = 'w-full md:w-auto text-center px-3.5 py-1.5 rounded-lg bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 hover:border-amber-400 hover:-translate-y-0.5 gold-border-glow text-amber-300 font-mono font-bold text-xs transition-all cursor-pointer';
+          latestBtn.className = 'w-full lg:w-auto text-center px-4 py-2.5 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 hover:border-amber-400 hover:-translate-y-0.5 gold-border-glow text-amber-300 font-mono font-bold text-xs transition-all cursor-pointer whitespace-nowrap';
         }
       }
     }
 
-    document.querySelectorAll('.dispatch-select-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        selectDispatch(parseInt(btn.getAttribute('data-dispatch'), 10));
+    const accordPrevBtn = document.getElementById('accord-prev-btn');
+    if (accordPrevBtn) {
+      accordPrevBtn.addEventListener('click', () => {
+        if (activeDispatchIdx > 0) selectDispatch(activeDispatchIdx - 1);
       });
-    });
+    }
+
+    const accordNextBtn = document.getElementById('accord-next-btn');
+    if (accordNextBtn) {
+      accordNextBtn.addEventListener('click', () => {
+        if (activeDispatchIdx < accordDispatches.length - 1) selectDispatch(activeDispatchIdx + 1);
+      });
+    }
+
+    const accordIssueSelect = document.getElementById('accord-issue-select');
+    if (accordIssueSelect) {
+      accordIssueSelect.addEventListener('change', e => {
+        const idx = parseInt(e.target.value, 10);
+        if (!Number.isNaN(idx)) selectDispatch(idx);
+      });
+    }
 
     const latestDispatchBtn = document.getElementById('latest-dispatch-btn');
     if (latestDispatchBtn) {
       latestDispatchBtn.addEventListener('click', () => {
         selectDispatch(accordDispatches.length - 1);
+      });
+    }
+
+    const accordSearchInput = document.getElementById('accord-search');
+    const accordSearchResults = document.getElementById('accord-search-results');
+    const accordSearchClear = document.getElementById('accord-search-clear');
+    const accordSearchCorpus = accordDispatches.map((d, idx) => {
+      const tmp = document.createElement('div');
+      tmp.innerHTML = d.html || (d.body || []).join(' ');
+      return {
+        idx,
+        subject: d.subject,
+        tag: d.tag,
+        searchable: (d.subject + ' ' + d.tag + ' ' + (tmp.textContent || '')).toLowerCase()
+      };
+    });
+
+    function runAccordSearch(rawQuery) {
+      if (!accordSearchResults) return;
+      const q = (rawQuery || '').trim().toLowerCase();
+      if (accordSearchClear) accordSearchClear.classList.toggle('hidden', !q);
+      if (!q) {
+        accordSearchResults.classList.add('hidden');
+        accordSearchResults.innerHTML = '';
+        return;
+      }
+      const matches = accordSearchCorpus.filter(item => item.searchable.includes(q));
+      accordSearchResults.classList.remove('hidden');
+      if (matches.length === 0) {
+        accordSearchResults.innerHTML = `<div class="text-xs font-mono text-amber-300">No dispatches matched "${rawQuery.replace(/[<>&"]/g, '')}". Try searching "TFSA", "Ghost Money", or "Anthropic".</div>`;
+        return;
+      }
+      accordSearchResults.innerHTML = `
+        <div class="text-[11px] font-mono text-mint-400 font-bold uppercase">${matches.length} Matching Dispatch${matches.length === 1 ? '' : 'es'} — Tap to Load:</div>
+        <div class="flex flex-wrap gap-2">
+          ${matches.map(m => `
+            <button type="button" data-accord-hit="${m.idx}" class="cursor-pointer text-left px-3 py-1.5 rounded-lg bg-charcoal-800 hover:bg-mint-400 hover:text-charcoal-950 border border-mint-400/40 text-xs font-mono font-semibold text-white transition-all">
+              ${m.subject} →
+            </button>
+          `).join('')}
+        </div>
+      `;
+      accordSearchResults.querySelectorAll('[data-accord-hit]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const hitIdx = parseInt(btn.getAttribute('data-accord-hit'), 10);
+          if (!Number.isNaN(hitIdx)) selectDispatch(hitIdx);
+        });
+      });
+    }
+
+    if (accordSearchInput) {
+      accordSearchInput.addEventListener('input', e => runAccordSearch(e.target.value));
+      accordSearchInput.addEventListener('keydown', e => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const q = (accordSearchInput.value || '').trim().toLowerCase();
+          const firstHit = accordSearchCorpus.find(item => item.searchable.includes(q));
+          if (firstHit) selectDispatch(firstHit.idx);
+        }
+      });
+    }
+
+    if (accordSearchClear && accordSearchInput) {
+      accordSearchClear.addEventListener('click', () => {
+        accordSearchInput.value = '';
+        runAccordSearch('');
+        accordSearchInput.focus();
       });
     }
 
@@ -4448,50 +4645,7 @@
     }
 
     function renderEpisodeReaderSizers() {
-      const topGrid = document.getElementById('episode-top-grid');
       const bookBox = document.getElementById('ep-book-affiliate-box');
-
-      if (topGrid) {
-        topGrid.querySelectorAll('.episode-top-sizer').forEach(el => el.remove());
-        episodes.forEach(ep => {
-          const sizer = document.createElement('div');
-          sizer.className = 'episode-top-sizer hidden md:flex col-start-1 row-start-1 min-w-0 invisible pointer-events-none select-none flex flex-col';
-          sizer.setAttribute('aria-hidden', 'true');
-          const takeawaysHtml = ep.takeaways.map(t => `
-            <div class="flex items-start gap-2">
-              <span class="text-mint-400 font-mono font-bold">→</span>
-              <span>${t}</span>
-            </div>
-          `).join('');
-          const resaleSizerHtml = ep.resalePrice
-            ? `<div class="inline-flex items-center gap-2 px-3.5 h-[42px] sm:h-[46px] rounded-xl bg-amber-400/15 border border-amber-400/45 font-mono">
-                 <span class="text-[10px] sm:text-[11px] uppercase tracking-wider text-amber-200 font-bold">${ep.resaleLabel || 'BOOK RESALE PRICE:'}</span>
-                 <span class="text-lg sm:text-2xl font-black text-amber-300 tracking-tight leading-none">${ep.resalePrice}</span>
-               </div>`
-            : '';
-          const gotchaSizerHtml = ep.gotchaHook
-            ? `<div class="shrink-0 mb-4 p-3.5 rounded-xl bg-mint-400/10 border border-mint-400/35 text-sm text-slate-100 leading-snug">${ep.gotchaHook}</div>`
-            : '';
-          sizer.innerHTML = `
-            <div class="shrink-0 space-y-3 border-b border-charcoal-800 pb-4 mb-4">
-              <div class="min-w-0">
-                <span class="text-xs font-mono text-mint-400 uppercase">${ep.badge}</span>
-                <h2 class="text-xl sm:text-2xl font-black text-white mt-0.5 leading-snug">${ep.title}</h2>
-              </div>
-              <div class="flex flex-wrap items-center justify-between gap-3">
-                ${resaleSizerHtml}
-                <span class="inline-flex items-center justify-center px-4 h-[42px] sm:h-[46px] rounded-xl bg-mint-400/15 text-mint-400 border border-mint-400/40 font-mono text-xs font-bold">
-                  ▶ Play Typewriter Intro Cue
-                </span>
-              </div>
-            </div>
-            ${gotchaSizerHtml}
-            <div class="shrink-0 space-y-2.5 mb-5 text-sm text-slate-300">${takeawaysHtml}</div>
-            <div class="h-[280px] sm:h-[310px] shrink-0"></div>
-          `;
-          topGrid.appendChild(sizer);
-        });
-      }
 
       if (bookBox) {
         bookBox.querySelectorAll('.ep-book-sizer').forEach(el => el.remove());
@@ -4677,7 +4831,7 @@
         const card = document.createElement('div');
         card.className = isHighlighted
           ? 'bg-charcoal-900 border border-amber-400 manhwa-panel-gold rounded-2xl p-4 md:p-6 flex flex-col justify-between gap-4 shadow-[0_0_24px_-6px_rgba(251,191,36,0.45)] transition-all'
-          : 'bg-charcoal-900 border border-charcoal-800 manhwa-panel rounded-2xl p-4 md:p-6 flex flex-col justify-between gap-4 mint-border-glow transition-all';
+          : 'bg-charcoal-900 border border-charcoal-600/80 manhwa-panel rounded-2xl p-4 md:p-6 flex flex-col justify-between gap-4 mint-border-glow transition-all';
         const epBtnHtml = typeof item.epIdx === 'number'
           ? `<button type="button" data-ep-idx="${item.epIdx}" class="cursor-pointer px-2.5 py-1 rounded-lg bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 hover:border-amber-400 hover:-translate-y-0.5 text-amber-300 font-mono font-bold text-[11px] whitespace-nowrap transition-all">Hear in ${item.epLabel} →</button>`
           : '';
@@ -4685,11 +4839,11 @@
           <div class="space-y-3.5">
             <div class="flex flex-wrap items-start justify-between gap-2">
               <h2 class="text-lg sm:text-xl font-black text-white leading-snug">${item.term}</h2>
-              <span class="px-2 py-0.5 rounded bg-charcoal-800 border border-charcoal-700 text-slate-300 font-mono text-[10px] uppercase tracking-wider whitespace-nowrap">${item.category}</span>
+              <span class="px-2 py-0.5 rounded bg-charcoal-800 border border-charcoal-600 text-slate-200 font-mono text-[10px] uppercase tracking-wider whitespace-nowrap">${item.category}</span>
             </div>
-            <div class="p-3 rounded-xl bg-charcoal-950 border border-charcoal-800 space-y-1">
-              <div class="text-[10px] font-mono text-slate-500 uppercase tracking-wider font-bold">🎩 WALL STREET SAYS:</div>
-              <p class="text-xs sm:text-sm text-slate-400 italic leading-relaxed">${item.suitSpeak}</p>
+            <div class="p-3.5 rounded-xl bg-charcoal-800/85 border border-charcoal-600/80 space-y-1">
+              <div class="text-[10px] font-mono text-slate-300 uppercase tracking-wider font-bold">🎩 WALL STREET SAYS:</div>
+              <p class="text-xs sm:text-sm text-slate-200 italic leading-relaxed">${item.suitSpeak}</p>
             </div>
             <div class="p-3.5 rounded-xl bg-mint-400/10 border border-mint-400/30 space-y-1">
               <div class="text-[10px] font-mono text-mint-400 uppercase tracking-wider font-bold">🐉 NICK &amp; BEX SAY:</div>
@@ -4770,7 +4924,7 @@
       });
     }
 
-    // Initial render
+    // Initial render + Hash route restore
     renderTreasuryThesisSizers();
     renderTreasuryTable('ALL');
     renderAssemblyFeed();
@@ -4780,6 +4934,11 @@
     selectDispatch(0);
     renderMintCatalog('ALL');
     renderDictionary('ALL', '');
+    const initialRoute = resolveRouteFromHash(window.location.hash);
+    if (!window.location.hash) {
+      history.replaceState(null, '', '#' + initialRoute);
+    }
+    switchRoute(initialRoute, null, { fromHash: true, instantScroll: true });
   </script>
 </body>
 </html>
